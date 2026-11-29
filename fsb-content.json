@@ -25881,52 +25881,52 @@
        "number": 8,
        "paragraphs": [
         "Bildad: Ask the Ancestors · 8:1–10",
-        "Then Bildad the Shuhite answers,",
-        "“How long will you speak these things?",
-        "Will the words of your mouth be a mighty wind?",
-        "Does God pervert justice?",
-        "Or does the Almighty pervert righteousness?",
-        "If your children have sinned against him,",
-        "He has delivered them into the hand of their disobedience.",
-        "If you want to seek God diligently,",
-        "make your supplication to the Almighty.",
-        "If you were pure and upright,",
-        "surely now he would awaken for you,",
-        "and make the habitation of your righteousness prosperous.",
-        "Though your beginning was small,",
-        "yet your latter end would greatly increase.",
-        "“Please inquire of past generations.",
-        "Find out about the learning of their fathers.",
-        "(For we are but of yesterday, and know nothing,",
-        "because our days on earth are a shadow.)",
-        "Will they not teach you, tell you,",
-        "and utter words out of their heart?",
+        "Then Bildad the Shuhite answers:",
+        "How long will you go on talking like this?",
+        "The words out of your mouth are a howling wind.",
+        "Does God bend justice?",
+        "Does the Almighty twist what is right?",
+        "If your children sinned against him,",
+        "he handed them over to the power of their own wrongdoing.",
+        "But if you will go looking for God,",
+        "and plead with the Almighty for mercy,",
+        "if you are pure and upright,",
+        "he will rouse himself for you even now,",
+        "and restore the home where your righteousness lives.",
+        "Your beginnings will look small then,",
+        "so great will your latter days grow.",
+        "Ask the generations of long ago, please.",
+        "Pay attention to what their fathers found out.",
+        "We were only born yesterday, and we know nothing.",
+        "Our time on earth is a passing shadow.",
+        "Won’t they teach you and tell you,",
+        "and bring out words from their hearts?",
         "Bildad: the Reed and the Papyrus · 8:11–19",
-        "“Can the papyrus grow up without mire?",
-        "Can the rushes grow without water?",
-        "While it is yet in its greenness, not cut down,",
-        "it withers before any other reed.",
-        "So are the paths of all who forget God.",
-        "The hope of the godless man will perish,",
-        "Whose confidence will break apart,",
-        "Whose trust is a spider’s web.",
-        "He will lean on his house, but it will not stand.",
-        "He will cling to it, but it will not endure.",
-        "He is green before the sun.",
-        "His shoots go out along his garden.",
-        "His roots are wrapped around the rock pile.",
-        "He sees the place of stones.",
-        "If he is destroyed from his place,",
-        "then it will deny him, saying, ‘I have not seen you.’",
-        "Look, this is the joy of his way:",
-        "out of the earth, others will spring.",
+        "Can papyrus grow tall where there is no marsh?",
+        "Can reeds flourish without water?",
+        "While it is still green and not yet cut,",
+        "it withers faster than any grass.",
+        "That is how it goes for all who forget God.",
+        "The hope of the godless will perish.",
+        "What he trusts in snaps like a thread.",
+        "What he leans on is a spider’s house.",
+        "He leans on his house, but it won’t stand.",
+        "He grabs hold of it, but it won’t hold up.",
+        "He is a lush green plant in the sun,",
+        "his shoots spreading out over his garden.",
+        "His roots wrap around a heap of stones.",
+        "He looks for a home among the rocks.",
+        "But when he is torn out of his place,",
+        "that place disowns him: “I never saw you.”",
+        "Look, that is the joy his way comes to,",
+        "and out of the dust others will spring up.",
         "Bildad: God Will Not Reject the Blameless · 8:20–22",
-        "“Look, God will not cast away a blameless man,",
-        "neither will he uphold the evildoers.",
-        "He will still fill your mouth with laughter,",
-        "your lips with shouting.",
-        "Those who hate you will be clothed with shame.",
-        "The tent of the wicked will be no more.”"
+        "Look, God will not throw away a blameless man,",
+        "and he won’t take evildoers by the hand.",
+        "He will fill your mouth with laughter again,",
+        "and put a glad shout on your lips.",
+        "Those who hate you will be clothed in shame,",
+        "and the tent of the wicked will be gone."
        ],
        "kinds": [
         "heading",
@@ -25976,91 +25976,201 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         2,
+         0,
+         2
+        ],
+        [
+         4,
+         0,
+         3
+        ],
+        [
+         6,
+         0,
+         4
+        ],
+        [
+         8,
+         0,
+         5
+        ],
+        [
+         10,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         22,
+         0,
+         11
+        ],
+        [
+         24,
+         0,
+         12
+        ],
+        [
+         26,
+         0,
+         13
+        ],
+        [
+         28,
+         0,
+         14
+        ],
+        [
+         30,
+         0,
+         15
+        ],
+        [
+         32,
+         0,
+         16
+        ],
+        [
+         34,
+         0,
+         17
+        ],
+        [
+         36,
+         0,
+         18
+        ],
+        [
+         38,
+         0,
+         19
+        ],
+        [
+         41,
+         0,
+         20
+        ],
+        [
+         43,
+         0,
+         21
+        ],
+        [
+         45,
+         0,
+         22
+        ]
        ]
       },
       {
        "number": 9,
        "paragraphs": [
         "Job: No One Can Contend with God · 9:1–13",
-        "Then Job answers,",
-        "“Truly I know that it is so,",
-        "but how can man be just with God?",
-        "If he is pleased to contend with him,",
-        "he can’t answer him one time in a thousand.",
-        "God who is wise in heart, and mighty in strength:",
-        "who has hardened himself against him, and prospered?",
-        "He removes the mountains, and they don’t know it,",
-        "when he overturns them in his anger.",
-        "He shakes the earth out of its place.",
-        "Its pillars tremble.",
-        "He commands the sun, and it doesn’t rise,",
-        "and seals up the stars.",
-        "He alone stretches out the heavens,",
-        "and treads on the waves of the sea.",
-        "He makes the Bear, Orion, and the Pleiades,",
-        "and the rooms of the south.",
-        "He does great things past finding out;",
-        "yes, marvelous things without number.",
-        "Look, he goes by me, and I don’t see him.",
-        "He passes on also, but I don’t perceive him.",
-        "Look, he snatches away.",
-        "Who can hinder him?",
-        "Who will ask him, ‘What are you doing?’",
-        "“God will not withdraw his anger.",
-        "The helpers of Rahab stoop under him.",
+        "Then Job answers:",
+        "Yes, I know it is so.",
+        "But how can a mortal win his case against God?",
+        "If someone wanted to take him to court,",
+        "he couldn’t answer him once in a thousand times.",
+        "He is wise in heart and mighty in strength.",
+        "Who has ever stood up to him and come out whole?",
+        "He moves mountains before they know it,",
+        "and overturns them in his anger.",
+        "He shakes the earth out of its place,",
+        "and its pillars shudder.",
+        "He gives the sun its orders, and it doesn’t rise.",
+        "He puts the stars under seal.",
+        "By himself he spreads out the sky,",
+        "and walks on the backs of the sea.",
+        "He made the Bear and Orion,",
+        "the Pleiades and the hidden chambers of the south.",
+        "He does great things too deep to search out,",
+        "wonders beyond all counting.",
+        "Look, he goes right past me, and I don’t see him.",
+        "He slips by, and I don’t notice him.",
+        "Look, he snatches something away. Who can turn him back?",
+        "Who will say to him, “What are you doing?”",
+        "God won’t turn back his anger.",
+        "The helpers of Rahab, the sea dragon, crouch beneath him.",
         "Job: I Cannot Argue My Case · 9:14–24",
-        "How much less should I answer him,",
-        "And choose my words to argue with him?",
-        "Though I were righteous, yet I wouldn’t answer him.",
-        "I would make supplication to my judge.",
-        "If I had called, and he had answered me,",
-        "yet I wouldn’t believe that he listened to my voice.",
-        "For he breaks me with a storm,",
-        "and multiplies my wounds without cause.",
-        "He will not allow me to catch my breath,",
-        "but fills me with bitterness.",
-        "If it is a matter of strength, look, he is mighty!",
-        "If of justice, ‘Who,’ says he, ‘will summon me?’",
-        "Though I am righteous, my own mouth will condemn me.",
-        "Though I am blameless, it will prove me perverse.",
+        "How much less could I answer him,",
+        "or pick out my words to argue with him!",
+        "Even if I were in the right, I couldn’t answer him.",
+        "I would have to beg my judge for mercy.",
+        "If I called and he answered me,",
+        "I still wouldn’t believe he was listening to my voice.",
+        "He crushes me with a storm,",
+        "and piles up my wounds for nothing.",
+        "He won’t even let me catch my breath,",
+        "but fills me full of bitterness.",
+        "If it’s a question of strength, look: he is the mighty one.",
+        "If it’s a question of justice, who can summon him to court?",
+        "Even if I am in the right, my own mouth will condemn me.",
+        "Even if I am blameless, it will prove me crooked.",
         "I am blameless.",
-        "I don’t respect myself.",
-        "I despise my life.",
-        "“It is all the same.",
-        "Therefore I say he destroys the blameless and the wicked.",
-        "If the scourge kills suddenly,",
-        "he will mock at the trial of the innocent.",
-        "The earth is given into the hand of the wicked.",
-        "He covers the faces of its judges.",
-        "If not he, then who is it?",
+        "I don’t care about myself anymore.",
+        "I am sick of my life.",
+        "It is all one, and so I say it:",
+        "he finishes off the blameless and the wicked alike.",
+        "When the whip brings sudden death,",
+        "he laughs at the despair of the innocent.",
+        "The earth is handed over to the wicked.",
+        "He covers the eyes of its judges.",
+        "If it isn’t him, then who is it?",
         "Job: If Only There Were an Arbiter · 9:25–35",
-        "“Now my days are swifter than a runner.",
-        "They flee away, they see no good.",
-        "They have passed away as the swift ships,",
-        "as the eagle that swoops on the prey.",
-        "If I say, ‘I will forget my complaint,",
-        "I will put off my sad face, and cheer up;’",
-        "I am afraid of all my sorrows,",
-        "I know that you will not hold me innocent.",
-        "I will be condemned.",
-        "Why then do I labor in vain?",
-        "If I wash myself with snow,",
-        "and cleanse my hands with lye,",
-        "yet you will plunge me in the ditch.",
-        "My own clothes will abhor me.",
-        "For he is not a man, as I am, that I should answer him,",
-        "that we should come together in judgment.",
-        "There is no umpire between us,",
-        "that might lay his hand on us both.",
-        "Let him take his rod away from me.",
-        "Let his terror not make me afraid;",
-        "then I would speak, and not fear him,",
-        "for I am not so in myself."
+        "My days run faster than a runner.",
+        "They race away without seeing anything good.",
+        "They skim past like boats made of reeds,",
+        "like an eagle swooping down on its food.",
+        "If I say, “I will forget my complaint.",
+        "I will drop my sad face and put on a smile,”",
+        "I still shrink from all my pains.",
+        "I know you won’t count me innocent.",
+        "I am going to be found guilty anyway.",
+        "So why should I wear myself out for nothing?",
+        "If I washed myself with snow",
+        "and scrubbed my hands clean with lye,",
+        "you would still plunge me into the mud pit,",
+        "and my own clothes would recoil from me.",
+        "For he is not a man like me, that I could answer him,",
+        "that we could go to court together.",
+        "There is no one to stand between us,",
+        "to put a hand on each of us.",
+        "Let him take his rod off me,",
+        "and stop terrifying me with his dread.",
+        "Then I would speak and not be afraid of him.",
+        "But as things stand with me, I can’t."
        ],
        "kinds": [
         "heading",
         "prose",
-        "poetry",
         "poetry",
         "poetry",
         "poetry",
@@ -26133,66 +26243,241 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         2,
+         0,
+         2
+        ],
+        [
+         4,
+         0,
+         3
+        ],
+        [
+         6,
+         0,
+         4
+        ],
+        [
+         8,
+         0,
+         5
+        ],
+        [
+         10,
+         0,
+         6
+        ],
+        [
+         12,
+         0,
+         7
+        ],
+        [
+         14,
+         0,
+         8
+        ],
+        [
+         16,
+         0,
+         9
+        ],
+        [
+         18,
+         0,
+         10
+        ],
+        [
+         20,
+         0,
+         11
+        ],
+        [
+         22,
+         0,
+         12
+        ],
+        [
+         24,
+         0,
+         13
+        ],
+        [
+         27,
+         0,
+         14
+        ],
+        [
+         29,
+         0,
+         15
+        ],
+        [
+         31,
+         0,
+         16
+        ],
+        [
+         33,
+         0,
+         17
+        ],
+        [
+         35,
+         0,
+         18
+        ],
+        [
+         37,
+         0,
+         19
+        ],
+        [
+         39,
+         0,
+         20
+        ],
+        [
+         41,
+         0,
+         21
+        ],
+        [
+         44,
+         0,
+         22
+        ],
+        [
+         46,
+         0,
+         23
+        ],
+        [
+         48,
+         0,
+         24
+        ],
+        [
+         52,
+         0,
+         25
+        ],
+        [
+         54,
+         0,
+         26
+        ],
+        [
+         56,
+         0,
+         27
+        ],
+        [
+         58,
+         0,
+         28
+        ],
+        [
+         60,
+         0,
+         29
+        ],
+        [
+         62,
+         0,
+         30
+        ],
+        [
+         64,
+         0,
+         31
+        ],
+        [
+         66,
+         0,
+         32
+        ],
+        [
+         68,
+         0,
+         33
+        ],
+        [
+         70,
+         0,
+         34
+        ],
+        [
+         72,
+         0,
+         35
+        ]
        ]
       },
       {
        "number": 10,
        "paragraphs": [
         "Job: I Will Speak in My Bitterness · 10:1–7",
-        "“My soul is weary of my life.",
-        "I will give free course to my complaint.",
-        "I will speak in the bitterness of my soul.",
-        "I will tell God, ‘Do not condemn me.",
-        "Show me why you contend with me.",
-        "Is it good to you that you should oppress,",
-        "that you should despise the work of your hands,",
-        "and smile on the counsel of the wicked?",
+        "I am sick to death of my life.",
+        "I will let my complaint run free.",
+        "I will speak out of my bitter soul.",
+        "I will say to God, “Don’t condemn me.",
+        "Tell me why you are taking me to court.",
+        "Does it do you good to crush me,",
+        "to throw away what your own hands worked so hard to make,",
+        "and to smile on the schemes of the wicked?",
         "Do you have eyes of flesh?",
-        "Or do you see as man sees?",
-        "Are your days as the days of mortals,",
-        "or your years as man’s years,",
-        "that you inquire after my iniquity,",
-        "and search after my sin?",
-        "Although you know that I am not wicked,",
-        "there is no one who can deliver out of your hand.",
+        "Do you see the way a human being sees?",
+        "Are your days like the days of a mortal,",
+        "your years like a man’s years,",
+        "that you go hunting for my guilt",
+        "and searching out my sin,",
+        "when you know I am not guilty,",
+        "and there is no one who can rescue me from your hand?",
         "Job: Your Hands Fashioned Me · 10:8–17",
-        "“‘Your hands have framed me and fashioned me altogether,",
-        "yet you destroy me.",
-        "Remember, I beg you, that you have fashioned me as clay.",
-        "Will you bring me into dust again?",
-        "Haven’t you poured me out like milk,",
-        "and curdled me like cheese?",
-        "You have clothed me with skin and flesh,",
-        "and knit me together with bones and sinews.",
-        "You have granted me life and steadfast love.",
-        "Your visitation has preserved my spirit.",
-        "Yet you hid these things in your heart.",
-        "I know that this is with you:",
-        "if I sin, then you mark me.",
-        "You will not acquit me from my iniquity.",
-        "If I am wicked, woe to me.",
-        "If I am righteous, I still will not lift up my head,",
-        "being filled with disgrace,",
-        "and conscious of my affliction.",
-        "If my head is held high, you hunt me like a lion.",
-        "Again you show yourself powerful to me.",
-        "You renew your witnesses against me,",
-        "and increase your indignation on me.",
-        "Changes and warfare are with me.",
+        "Your hands formed me and fashioned me,",
+        "all of me, all around,",
+        "and now you turn and swallow me up.",
+        "Remember, please: you shaped me like clay.",
+        "Will you turn me back into dust?",
+        "Didn’t you pour me out like milk",
+        "and let me set like cheese?",
+        "You dressed me in skin and flesh,",
+        "and wove me together out of bones and sinews.",
+        "You gave me life, and steadfast love with it,",
+        "and your watching over me kept my spirit safe.",
+        "Yet this is what you hid away in your heart.",
+        "I know this was in your mind:",
+        "if I sinned, you would be watching me,",
+        "and you would never clear me of my guilt.",
+        "If I am guilty, woe to me!",
+        "And if I am in the right, I still can’t lift my head.",
+        "I am soaked in shame and drowning in my misery.",
+        "If I raise my head, you hunt me like a lion,",
+        "and come back to show off your wonders against me.",
+        "You bring fresh witnesses against me",
+        "and pile up your anger toward me.",
+        "Wave after wave of troops comes at me.",
         "Job: Let Me Have a Little Comfort Before I Go · 10:18–22",
-        "“‘Why, then, have you brought me out of the womb?",
-        "I wish I had given up the spirit, and no eye had seen me.",
-        "I should have been as though I had not been.",
-        "I should have been carried from the womb to the grave.",
-        "Aren’t my days few?",
-        "Cease then.",
-        "Leave me alone, that I may find a little comfort,",
-        "before I go where I will not return from,",
-        "to the land of darkness and of the shadow of death;",
-        "the land dark as midnight,",
-        "of the shadow of death,",
-        "without any order,",
-        "where the light is as midnight.’”"
+        "Why did you bring me out of the womb?",
+        "I should have breathed my last, and no eye would have seen me.",
+        "I would be as if I had never been,",
+        "carried straight from the womb to the grave.",
+        "Aren’t my days few? Stop, then.",
+        "Leave me alone, so I can smile a little,",
+        "before I go where there is no coming back,",
+        "to the land of darkness and deep shadow,",
+        "a land as black as the dead of night,",
+        "of deep shadow and no order,",
+        "where even the light is like midnight.”"
        ],
        "kinds": [
         "heading",
@@ -26247,57 +26532,167 @@
         "poetry",
         "poetry",
         "poetry",
-        "poetry",
-        "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         4,
+         0,
+         2
+        ],
+        [
+         6,
+         0,
+         3
+        ],
+        [
+         9,
+         0,
+         4
+        ],
+        [
+         11,
+         0,
+         5
+        ],
+        [
+         13,
+         0,
+         6
+        ],
+        [
+         15,
+         0,
+         7
+        ],
+        [
+         18,
+         0,
+         8
+        ],
+        [
+         21,
+         0,
+         9
+        ],
+        [
+         23,
+         0,
+         10
+        ],
+        [
+         25,
+         0,
+         11
+        ],
+        [
+         27,
+         0,
+         12
+        ],
+        [
+         29,
+         0,
+         13
+        ],
+        [
+         31,
+         0,
+         14
+        ],
+        [
+         33,
+         0,
+         15
+        ],
+        [
+         36,
+         0,
+         16
+        ],
+        [
+         38,
+         0,
+         17
+        ],
+        [
+         42,
+         0,
+         18
+        ],
+        [
+         44,
+         0,
+         19
+        ],
+        [
+         46,
+         0,
+         20
+        ],
+        [
+         48,
+         0,
+         21
+        ],
+        [
+         50,
+         0,
+         22
+        ]
        ]
       },
       {
        "number": 11,
        "paragraphs": [
         "Zophar: Your Iniquity is Greater Than You Know · 11:1–12",
-        "Then Zophar, the Naamathite, answers,",
-        "“Shouldn’t the multitude of words be answered?",
-        "Should a man full of talk be justified?",
-        "Should your boastings make men hold their peace?",
-        "When you mock, will no man make you ashamed?",
-        "For you say, ‘My doctrine is pure.",
-        "I am clean in your eyes.’",
-        "But oh that God would speak,",
+        "Then Zophar the Naamathite answers:",
+        "Should all these words go unanswered?",
+        "Should a man be proved right because he talks a lot?",
+        "Should your babbling make people fall silent?",
+        "Should you mock, and no one put you to shame?",
+        "For you say, “My teaching is pure,",
+        "and I am clean in your sight.”",
+        "But oh, if only God would speak,",
         "and open his lips against you,",
-        "that he would show you the secrets of wisdom!",
-        "For true wisdom has two sides.",
-        "Know therefore that God exacts of you less than your iniquity deserves.",
-        "“Can you fathom the mystery of God?",
-        "Or can you probe the limits of the Almighty?",
-        "They are high as heaven. What can you do?",
-        "They are deeper than Sheol. What can you know?",
-        "Its measure is longer than the earth,",
-        "and broader than the sea.",
-        "If he passes by, or confines,",
-        "or convenes a court, then who can oppose him?",
-        "For he knows false men.",
-        "He sees iniquity also, even though he doesn’t consider it.",
-        "An empty-headed man becomes wise",
-        "when a man is born as a wild donkey’s colt.",
+        "and tell you the secrets of wisdom,",
+        "for true wisdom has two sides!",
+        "Then you would know that God is letting some of your guilt go unpaid.",
+        "Can you search out the depths of God?",
+        "Can you reach the far edge of the Almighty?",
+        "It is higher than the heavens. What can you do?",
+        "It is deeper than Sheol. What can you know?",
+        "Its measure is longer than the earth",
+        "and wider than the sea.",
+        "If he sweeps through and arrests someone",
+        "and calls the court to order, who can stop him?",
+        "For he knows worthless people.",
+        "He sees wickedness without even having to look.",
+        "But an empty-headed man will get some sense",
+        "when a wild donkey’s colt is born a human being.",
         "Zophar: Repent and Be Restored · 11:13–20",
-        "“If you set your heart aright,",
-        "stretch out your hands toward him.",
-        "If iniquity is in your hand, put it far away.",
-        "Don’t let unrighteousness dwell in your tents.",
-        "Surely then you will lift up your face without spot;",
-        "Yes, you will be steadfast, and will not fear:",
-        "for you will forget your misery.",
-        "You will remember it like waters that have passed away.",
-        "Life will be clearer than the noonday.",
-        "Though there is darkness, it will be as the morning.",
-        "You will be secure, because there is hope.",
-        "Yes, you will search, and will take your rest in safety.",
-        "Also you will lie down, and no one will make you afraid.",
-        "Yes, many will court your favor.",
+        "If you set your heart right,",
+        "and spread out your hands to him,",
+        "if there is wickedness in your hand, put it far away,",
+        "and don’t let injustice live in your tents.",
+        "Then you will lift up your face, with no stain on it.",
+        "You will stand firm and have nothing to fear.",
+        "You will forget your misery,",
+        "and remember it like water that has flowed on by.",
+        "Your life will rise brighter than noon.",
+        "Its darkness will be like the morning.",
+        "You will feel safe, because there is hope.",
+        "You will look around you and lie down in safety.",
+        "You will lie down, and no one will make you afraid.",
+        "Many will come seeking your favor.",
         "But the eyes of the wicked will fail.",
-        "They will have no way to flee.",
-        "Their hope will be the giving up of the spirit.”"
+        "Every way of escape is gone for them,",
+        "and their hope is to breathe their last."
        ],
        "kinds": [
         "heading",
@@ -26343,66 +26738,168 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         2,
+         0,
+         2
+        ],
+        [
+         4,
+         0,
+         3
+        ],
+        [
+         6,
+         0,
+         4
+        ],
+        [
+         8,
+         0,
+         5
+        ],
+        [
+         10,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         21,
+         0,
+         11
+        ],
+        [
+         23,
+         0,
+         12
+        ],
+        [
+         26,
+         0,
+         13
+        ],
+        [
+         28,
+         0,
+         14
+        ],
+        [
+         30,
+         0,
+         15
+        ],
+        [
+         32,
+         0,
+         16
+        ],
+        [
+         34,
+         0,
+         17
+        ],
+        [
+         36,
+         0,
+         18
+        ],
+        [
+         38,
+         0,
+         19
+        ],
+        [
+         40,
+         0,
+         20
+        ]
        ]
       },
       {
        "number": 12,
        "paragraphs": [
         "Job: You are the People and Wisdom Will Die with You · 12:1–6",
-        "Then Job answers,",
-        "“No doubt, but you are the people,",
-        "and wisdom will die with you.",
-        "But I have understanding as well as you;",
-        "I am not inferior to you.",
-        "Yes, who doesn’t know such things as these?",
-        "I am like one who is a joke to his neighbor,",
-        "I, who called on God, and he answered.",
-        "The just, the blameless man is a joke.",
-        "In the thought of him who is at ease there is contempt for misfortune.",
-        "It is ready for them whose foot slips.",
-        "The tents of robbers prosper.",
-        "Those who provoke God are secure,",
-        "who carry their God in their hands.",
+        "Then Job answers:",
+        "No doubt about it, you are the people,",
+        "and wisdom will die when you do!",
+        "But I have a mind as well as you.",
+        "I am not beneath you.",
+        "Who doesn’t know things like these?",
+        "I have become a laughingstock to my friends,",
+        "I, who called on God and he answered me.",
+        "The righteous, blameless man is a laughingstock.",
+        "Those who are at ease look down on bad luck.",
+        "They think a push is what’s coming to the one whose foot slips.",
+        "The tents of robbers live in peace,",
+        "and those who provoke God are safe,",
+        "those who carry their god in their own fist.",
         "Job: Ask the Animals — All Life is in His Hand · 12:7–12",
-        "“But ask the animals, now, and they will teach you;",
-        "the birds of the sky, and they will tell you.",
-        "Or speak to the earth, and it will teach you.",
-        "The fish of the sea will declare to you.",
-        "Who doesn’t know that in all these,",
-        "YHWH’s hand has done this,",
-        "in whose hand is the life of every living thing,",
-        "and the breath of all mankind?",
-        "Doesn’t the ear try words,",
-        "even as the palate tastes its food?",
-        "With aged men is wisdom,",
-        "in length of days understanding.",
+        "But go and ask the animals; let them teach you.",
+        "Ask the birds of the sky; let them tell you.",
+        "Or talk to the earth, and it will teach you,",
+        "and the fish of the sea will lay it out for you.",
+        "Which of all these doesn’t know",
+        "that the hand of YHWH has done this?",
+        "Every living thing has its life in his hand,",
+        "and every human body its breath.",
+        "Doesn’t the ear test words",
+        "the way the tongue tastes food?",
+        "Wisdom is with the aged, you say,",
+        "and understanding comes with long life.",
         "Job: with God are Wisdom and Might · 12:13–25",
-        "“With God is wisdom and might.",
-        "He has counsel and understanding.",
-        "Look, he breaks down, and it can’t be built again.",
-        "He imprisons a man, and there can be no release.",
-        "Look, he withholds the waters, and they dry up.",
-        "Again, he sends them out, and they overturn the earth.",
-        "With him is strength and wisdom.",
-        "The deceived and the deceiver are his.",
-        "He leads counselors away stripped.",
-        "He makes judges fools.",
-        "He loosens the bond of kings.",
-        "He binds their waist with a belt.",
-        "He leads priests away stripped,",
-        "and overthrows the mighty.",
-        "He removes the speech of those who are trusted,",
-        "and takes away the understanding of the elders.",
-        "He pours contempt on princes,",
+        "Wisdom and might are with him.",
+        "Counsel and understanding belong to him.",
+        "Look, what he tears down can’t be rebuilt.",
+        "The one he shuts in, no one can let out.",
+        "Look, he holds back the waters, and they dry up.",
+        "He lets them loose, and they turn the earth upside down.",
+        "Strength and success are with him.",
+        "The one who is led astray and the one who leads him astray are both his.",
+        "He leads counselors away barefoot",
+        "and makes fools of judges.",
+        "He undoes the belts of kings",
+        "and ties a rope around their waists.",
+        "He leads priests away barefoot",
+        "and topples those who are firmly in place.",
+        "He takes away the speech of trusted advisers",
+        "and removes the good judgment of the elders.",
+        "He pours contempt on nobles",
         "and loosens the belt of the strong.",
-        "He uncovers deep things out of darkness,",
-        "and brings out to light the shadow of death.",
-        "He increases the nations, and he destroys them.",
-        "He enlarges the nations, and he leads them captive.",
-        "He takes away understanding from the chiefs of the people of the earth,",
-        "and causes them to wander in a wilderness where there is no way.",
-        "They grope in the dark without light.",
-        "He makes them stagger like a drunken man."
+        "He uncovers deep things out of the darkness",
+        "and brings deep shadow out into the light.",
+        "He makes nations great, and he destroys them.",
+        "He spreads nations out, and he leads them away.",
+        "He takes away the wits of the leaders of the earth",
+        "and sends them wandering in a trackless waste.",
+        "They grope in the dark with no light,",
+        "and he makes them stagger like a drunk."
        ],
        "kinds": [
         "heading",
@@ -26460,72 +26957,198 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         2,
+         0,
+         2
+        ],
+        [
+         4,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         10,
+         0,
+         5
+        ],
+        [
+         12,
+         0,
+         6
+        ],
+        [
+         16,
+         0,
+         7
+        ],
+        [
+         18,
+         0,
+         8
+        ],
+        [
+         20,
+         0,
+         9
+        ],
+        [
+         22,
+         0,
+         10
+        ],
+        [
+         24,
+         0,
+         11
+        ],
+        [
+         26,
+         0,
+         12
+        ],
+        [
+         29,
+         0,
+         13
+        ],
+        [
+         31,
+         0,
+         14
+        ],
+        [
+         33,
+         0,
+         15
+        ],
+        [
+         35,
+         0,
+         16
+        ],
+        [
+         37,
+         0,
+         17
+        ],
+        [
+         39,
+         0,
+         18
+        ],
+        [
+         41,
+         0,
+         19
+        ],
+        [
+         43,
+         0,
+         20
+        ],
+        [
+         45,
+         0,
+         21
+        ],
+        [
+         47,
+         0,
+         22
+        ],
+        [
+         49,
+         0,
+         23
+        ],
+        [
+         51,
+         0,
+         24
+        ],
+        [
+         53,
+         0,
+         25
+        ]
        ]
       },
       {
        "number": 13,
        "paragraphs": [
         "Job: You are Worthless Physicians · 13:1–12",
-        "“Look, my eye has seen all this.",
-        "My ear has heard and understood it.",
-        "What you know, I know also.",
-        "I am not inferior to you.",
-        "“Surely I would speak to the Almighty.",
-        "I desire to reason with God.",
-        "But you are forgers of lies.",
-        "You are all physicians of no value.",
-        "Oh that you would be completely silent!",
-        "Then you would be wise.",
-        "Hear now my reasoning.",
-        "Listen to the pleadings of my lips.",
-        "Will you speak unrighteously for God,",
-        "and talk deceitfully for him?",
-        "Will you show partiality to him?",
-        "Will you contend for God?",
-        "Is it good that he should search you out?",
-        "Or as one deceives a man, will you deceive him?",
-        "He will surely reprove you,",
-        "if you secretly show partiality.",
-        "Will not his majesty make you afraid,",
-        "And his dread fall on you?",
-        "Your memorable sayings are proverbs of ashes,",
-        "Your defenses are defenses of clay.",
+        "Look, my eye has seen all of this.",
+        "My ear has heard it and understood it.",
+        "What you know, I know too.",
+        "I am not beneath you.",
+        "But I want to speak to the Almighty.",
+        "I want to argue my case with God.",
+        "But you, you smear on lies like plaster.",
+        "You are doctors who heal nothing, all of you.",
+        "Oh, if only you would keep completely quiet!",
+        "That would be your wisdom.",
+        "Hear my argument, please.",
+        "Listen to the case my lips are making.",
+        "Will you tell lies on God’s behalf?",
+        "Will you deceive for his sake?",
+        "Will you take his side?",
+        "Will you argue God’s case for him?",
+        "Would it go well for you if he examined you?",
+        "Can you fool him the way you fool a man?",
+        "He will surely call you to account",
+        "if you secretly take sides.",
+        "Won’t his majesty terrify you,",
+        "and dread of him fall on you?",
+        "Your old sayings are proverbs made of ashes,",
+        "your defenses are defenses made of clay.",
         "Job: Though He Slay Me · 13:13–22",
-        "“Be silent, leave me alone, that I may speak.",
-        "Let come on me what will.",
-        "Why should I take my flesh in my teeth,",
-        "and put my life in my hand?",
-        "Look, he will kill me.",
-        "I have no hope.",
-        "Nevertheless, I will maintain my ways before him.",
-        "This also will be my salvation,",
-        "that a godless man will not come before him.",
-        "Hear diligently my speech.",
-        "Let my declaration be in your ears.",
-        "See now, I have set my cause in order.",
-        "I know that I am righteous.",
-        "Who is he who will contend with me?",
-        "For then would I hold my peace and give up the spirit.",
-        "“Only don’t do two things to me;",
-        "then I will not hide myself from your face:",
-        "withdraw your hand far from me;",
-        "and don’t let your terror make me afraid.",
-        "Then call, and I will answer;",
-        "or let me speak, and you answer me.",
+        "Be quiet and let me speak,",
+        "and let come on me whatever may.",
+        "Why do I carry my own flesh in my teeth",
+        "and take my life in my hands?",
+        "Though he slay me, yet I will hope in him.",
+        "But I will still plead my ways before his face.",
+        "This, too, will be my rescue:",
+        "no godless man can come before him.",
+        "Listen closely to what I say.",
+        "Let my words ring in your ears.",
+        "Look now, I have laid out my case.",
+        "I know that I will be proved right.",
+        "Who is there who will bring charges against me?",
+        "If there is, I will be quiet and breathe my last.",
+        "Only grant me two things, God,",
+        "and then I won’t hide from your face:",
+        "take your hand far away from me,",
+        "and stop terrifying me with your dread.",
+        "Then call, and I will answer,",
+        "or let me speak, and you reply to me.",
         "Job: How Many Iniquities? · 13:23–28",
-        "How many are my iniquities and sins?",
-        "Make me know my disobedience and my sin.",
-        "Why hide you your face,",
-        "and hold me for your enemy?",
-        "Will you harass a driven leaf?",
-        "Will you pursue the dry stubble?",
-        "For you write bitter things against me,",
-        "and make me inherit the iniquities of my youth:",
-        "You also put my feet in the stocks,",
-        "and mark all my paths.",
-        "You set a bound to the soles of my feet,",
-        "though I am decaying like a rotten thing,",
-        "like a garment that is moth-eaten."
+        "How many wrongs and sins do I have?",
+        "Show me my wrongdoing and my sin.",
+        "Why do you hide your face from me",
+        "and treat me like your enemy?",
+        "Will you frighten a leaf blown by the wind?",
+        "Will you chase dry straw?",
+        "For you write bitter charges against me",
+        "and make me inherit the sins of my youth.",
+        "You put my feet in the stocks",
+        "and keep watch on all my paths.",
+        "You trace a line around the soles of my feet.",
+        "And man wastes away like something rotten,",
+        "like a garment the moths have eaten."
        ],
        "kinds": [
         "heading",
@@ -26574,7 +27197,6 @@
         "poetry",
         "poetry",
         "poetry",
-        "poetry",
         "heading",
         "poetry",
         "poetry",
@@ -26589,64 +27211,206 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         21,
+         0,
+         11
+        ],
+        [
+         23,
+         0,
+         12
+        ],
+        [
+         26,
+         0,
+         13
+        ],
+        [
+         28,
+         0,
+         14
+        ],
+        [
+         30,
+         0,
+         15
+        ],
+        [
+         32,
+         0,
+         16
+        ],
+        [
+         34,
+         0,
+         17
+        ],
+        [
+         36,
+         0,
+         18
+        ],
+        [
+         38,
+         0,
+         19
+        ],
+        [
+         40,
+         0,
+         20
+        ],
+        [
+         42,
+         0,
+         21
+        ],
+        [
+         44,
+         0,
+         22
+        ],
+        [
+         47,
+         0,
+         23
+        ],
+        [
+         49,
+         0,
+         24
+        ],
+        [
+         51,
+         0,
+         25
+        ],
+        [
+         53,
+         0,
+         26
+        ],
+        [
+         55,
+         0,
+         27
+        ],
+        [
+         58,
+         0,
+         28
+        ]
        ]
       },
       {
        "number": 14,
        "paragraphs": [
         "Job: Short of Days and Full of Trouble · 14:1–6",
-        "“Man, who is born of a woman,",
-        "is of few days, and full of trouble.",
-        "He grows up like a flower, and is cut down.",
-        "He also flees like a shadow, and doesn’t continue.",
-        "Do you open your eyes on such a one,",
-        "and bring me into judgment with you?",
-        "Who can bring a clean thing out of an unclean?",
-        "Not one.",
-        "Seeing his days are determined,",
-        "the number of his months is with you,",
-        "and you have appointed his bounds that he can’t pass;",
-        "Look away from him, that he may rest,",
-        "until he will accomplish, as a hireling, his day.",
+        "A human being, born of a woman,",
+        "is short of days and full of trouble.",
+        "He blooms like a flower and fades.",
+        "He runs off like a shadow and is gone.",
+        "And do you fix your eyes on someone like that,",
+        "and bring me into court with you?",
+        "Who can bring something clean out of something unclean?",
+        "No one.",
+        "Since his days are measured out,",
+        "and the count of his months is with you,",
+        "and you have set limits he can’t cross,",
+        "look away from him, and let him rest,",
+        "until he has finished his day like a hired worker.",
         "Job: a Tree Has More Hope Than a Man · 14:7–12",
-        "“For there is hope for a tree,",
-        "If it is cut down, that it will sprout again,",
-        "that the tender branch of it will not cease.",
-        "Though its root grows old in the earth,",
-        "and its stock dies in the ground,",
-        "yet through the scent of water it will bud,",
-        "and sprout boughs like a plant.",
-        "But man dies, and is laid low.",
-        "Yes, man gives up the spirit, and where is he?",
-        "As the waters fail from the sea,",
-        "and the river wastes and dries up,",
-        "so man lies down and doesn’t rise.",
-        "Until the heavens are no more, they will not awake,",
-        "nor be roused out of their sleep.",
+        "Even a tree has hope.",
+        "Cut it down, and it puts out new growth,",
+        "and its young shoots keep coming.",
+        "Though its root grows old in the ground,",
+        "and its stump dies in the dust,",
+        "one whiff of water, and it buds",
+        "and sends out branches like a sapling.",
+        "But a man dies and lies there, worn out.",
+        "A human being breathes his last, and where is he?",
+        "As water drains out of a lake,",
+        "and a river dries up and is gone,",
+        "so a man lies down and doesn’t rise.",
+        "Until the sky is gone, they won’t wake up",
+        "or be roused from their sleep.",
         "Job: If Only You Would Hide Me in Sheol · 14:13–22",
-        "“Oh that you would hide me in Sheol,",
-        "that you would keep me secret, until your wrath is past,",
-        "that you would appoint me a set time, and remember me!",
+        "Oh, if only you would hide me in Sheol,",
+        "and keep me hidden until your anger passes,",
+        "and set me a time, and then remember me!",
         "If a man dies, will he live again?",
-        "All the days of my warfare would I wait,",
-        "until my release should come.",
+        "Through every day of my hard service I would wait",
+        "for my relief to come.",
         "You would call, and I would answer you.",
-        "You would have a desire to the work of your hands.",
-        "But now you count my steps.",
-        "Don’t you watch over my sin?",
-        "My disobedience is sealed up in a bag.",
-        "You fasten up my iniquity.",
-        "“But the mountain falling comes to nothing.",
-        "The rock is removed out of its place;",
-        "The waters wear the stones.",
-        "The torrents of it wash away the dust of the earth.",
-        "So you destroy the hope of man.",
-        "You forever prevail against him, and he departs.",
-        "You change his face, and send him away.",
-        "His sons come to honor, and he doesn’t know it.",
-        "They are brought low, but he doesn’t perceive it of them.",
-        "But his flesh on him has pain,",
-        "and his soul within him mourns.”"
+        "You would long for the work of your hands.",
+        "But now you count my every step.",
+        "Don’t you keep watch over my sin?",
+        "My wrongdoing is sealed up in a bag,",
+        "and you plaster over my guilt.",
+        "But as a mountain falls and crumbles away,",
+        "and a rock is moved from its place,",
+        "as water grinds stones down",
+        "and its floods carry off the soil,",
+        "so you wipe out a mortal’s hope.",
+        "You overpower him once and for all, and he goes.",
+        "You change his face and send him away.",
+        "His sons are honored, and he doesn’t know it.",
+        "They are brought low, and he never hears of it.",
+        "He feels only the pain of his own body,",
+        "and mourns only for himself."
        ],
        "kinds": [
         "heading",
@@ -26702,6 +27466,118 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         12,
+         0,
+         6
+        ],
+        [
+         15,
+         0,
+         7
+        ],
+        [
+         18,
+         0,
+         8
+        ],
+        [
+         20,
+         0,
+         9
+        ],
+        [
+         22,
+         0,
+         10
+        ],
+        [
+         24,
+         0,
+         11
+        ],
+        [
+         26,
+         0,
+         12
+        ],
+        [
+         30,
+         0,
+         13
+        ],
+        [
+         33,
+         0,
+         14
+        ],
+        [
+         36,
+         0,
+         15
+        ],
+        [
+         38,
+         0,
+         16
+        ],
+        [
+         40,
+         0,
+         17
+        ],
+        [
+         42,
+         0,
+         18
+        ],
+        [
+         44,
+         0,
+         19
+        ],
+        [
+         47,
+         0,
+         20
+        ],
+        [
+         49,
+         0,
+         21
+        ],
+        [
+         51,
+         0,
+         22
+        ]
        ]
       },
       {
