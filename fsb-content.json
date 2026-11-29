@@ -16655,27 +16655,25 @@
        "number": 1,
        "paragraphs": [
         "The Man from Uz · 1:1–5",
-        "There is a man in the land of Uz, whose name is Job. That man is blameless and upright, and one who fears God, and turns away from evil. There are born to him seven sons and three daughters. His possessions also are seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a very great household; so that this man is the greatest of all the children of the east. His sons go and hold a feast in the house of each one on his birthday; and they send and call for their three sisters to eat and to drink with them. It is so, when the days of their feasting have run their course, that Job sends and sanctifies them, and rises up early in the morning, and offers burnt offerings according to the number of them all. For Job says, “It may be that my sons have sinned, and renounced God in their hearts.” Job does so continually.",
+        "There is a man in the land of Uz, and his name is Job. That man is blameless and upright. He fears God, and he turns away from evil. Seven sons are born to him, and three daughters. And here is what he owns: seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred female donkeys, and a great crowd of servants besides. This man is the greatest of all the people of the east.",
+        "His sons have a custom. Each one in turn throws a feast at his house on his day, and they send for their three sisters to come and eat and drink with them. And whenever the round of feasting days has come full circle, Job sends for them and makes them holy. He gets up early in the morning and offers a burnt offering for every one of them. “Maybe my sons have sinned,” Job says, “and cursed God in their hearts.” (The Hebrew says “blessed God” here; the storyteller can’t bear to write the other word.) Job does this every time.",
         "The First Heavenly Council · 1:6–12",
-        "Now on the day when God’s sons come to present themselves before YHWH, Satan also comes among them. YHWH says to Satan, “Where have you come from?”",
-        "Then Satan answers YHWH, and says, “From going back and forth in the earth, and from walking up and down in it.”",
-        "YHWH says to Satan, “Have you considered my servant, Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil.”",
-        "Then Satan answers YHWH, and says, “Does Job fear God for nothing? Haven’t you made a hedge around him, and around his house, and around all that he has, on every side? You have blessed the work of his hands, and his substance is increased in the land. But stretch out your hand now, and touch all that he has, and he will renounce you to your face.”",
-        "YHWH says to Satan, “Look, all that he has is in your power. Only on himself don’t stretch out your hand.”",
-        "So Satan goes out from the presence of YHWH.",
+        "Now one day the sons of God come to present themselves before YHWH, and among them comes the Adversary too, the one whose work in the heavenly court is to accuse. YHWH says to the Adversary, “Where have you come from?” The Adversary answers YHWH, “From roaming the earth, walking back and forth across it.”",
+        "YHWH says to the Adversary, “Have you set your mind on my servant Job? There is no one like him on the earth: a blameless and upright man, who fears God and turns away from evil.”",
+        "The Adversary answers YHWH, “Is it for nothing that Job fears God? Haven’t you put a fence around him, around his house, around everything he has, on every side? You have blessed the work of his hands, and his herds have burst out across the land. But just reach out your hand and touch everything he has, and see if he doesn’t curse you to your face.”",
+        "YHWH says to the Adversary, “Look, everything he has is in your hand. Only don’t lay your hand on the man himself.” So the Adversary goes out from YHWH’s presence.",
         "The Catastrophe · 1:13–22",
-        "It falls on a day when his sons and his daughters are eating and drinking wine in their oldest brother’s house, that there comes a messenger to Job, and says, “The oxen were plowing, and the donkeys feeding beside them, and the Sabeans attacked, and took them away. Yes, they have killed the servants with the edge of the sword, and I alone have escaped to tell you.”",
-        "While he is still speaking, there also comes another, and says, “The fire of God has fallen from the sky, and has burned up the sheep and the servants, and consumed them, and I alone have escaped to tell you.”",
-        "While he is still speaking, there comes also another, and says, “The Chaldeans made three bands, and swept down on the camels, and have taken them away, yes, and killed the servants with the edge of the sword; and I alone have escaped to tell you.”",
-        "While he is still speaking, there comes also another, and says, “Your sons and your daughters were eating and drinking wine in their oldest brother’s house, and look, there came a great wind from the wilderness, and struck the four corners of the house, and it fell on the young men, and they are dead. I alone have escaped to tell you.”",
-        "Then Job arises, and tears his robe, and shaves his head, and falls down on the ground, and worships. He says, “Naked I came out of my mother’s womb, and naked should I return there. YHWH gave, and YHWH has taken away. Blessed be YHWH’s name.” In all this, Job does not sin, nor charge God with wrongdoing."
+        "One day, while his sons and daughters are eating and drinking wine in the house of their oldest brother, a messenger comes running to Job. “The oxen were plowing,” he says, “and the donkeys were grazing beside them, and Sheba swooped down and carried them off. They put the servants to the sword, and I’m the only one who got away to tell you.”",
+        "He is still speaking when another one comes. “The fire of God fell out of the sky,” he says. “It burned up the sheep and the servants and ate them up, and I’m the only one who got away to tell you.”",
+        "He is still speaking when another one comes. “The Chaldeans formed three raiding parties,” he says. “They fell on the camels and carried them off. They put the servants to the sword, and I’m the only one who got away to tell you.”",
+        "He is still speaking when another one comes. “Your sons and your daughters were eating and drinking wine in the house of their oldest brother,” he says, “and look, a great wind came in from across the desert and struck the four corners of the house. It fell on the young people, and they are dead. And I’m the only one who got away to tell you.”",
+        "Then Job gets up. He tears his robe and shaves his head, and he falls to the ground and worships. “Naked I came out of my mother’s womb,” he says, “and naked I will go back there. YHWH gave, and YHWH has taken away. Blessed be the name of YHWH.” In all this Job does not sin, and he lays nothing unseemly at God’s door."
        ],
        "kinds": [
         "heading",
         "prose",
+        "prose",
         "heading",
-        "prose",
-        "prose",
         "prose",
         "prose",
         "prose",
@@ -16686,23 +16684,133 @@
         "prose",
         "prose",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         133,
+         2
+        ],
+        [
+         1,
+         182,
+         3
+        ],
+        [
+         2,
+         0,
+         4
+        ],
+        [
+         2,
+         156,
+         5
+        ],
+        [
+         4,
+         0,
+         6
+        ],
+        [
+         4,
+         163,
+         7
+        ],
+        [
+         5,
+         0,
+         8
+        ],
+        [
+         6,
+         0,
+         9
+        ],
+        [
+         6,
+         67,
+         10
+        ],
+        [
+         6,
+         248,
+         11
+        ],
+        [
+         7,
+         0,
+         12
+        ],
+        [
+         9,
+         0,
+         13
+        ],
+        [
+         9,
+         105,
+         14
+        ],
+        [
+         9,
+         216,
+         15
+        ],
+        [
+         10,
+         0,
+         16
+        ],
+        [
+         11,
+         0,
+         17
+        ],
+        [
+         12,
+         0,
+         18
+        ],
+        [
+         12,
+         153,
+         19
+        ],
+        [
+         13,
+         0,
+         20
+        ],
+        [
+         13,
+         98,
+         21
+        ],
+        [
+         13,
+         246,
+         22
+        ]
        ]
       },
       {
        "number": 2,
        "paragraphs": [
         "The Second Heavenly Council · 2:1–6",
-        "Again, on the day when the God’s sons come to present themselves before YHWH, Satan comes also among them to present himself before YHWH. YHWH says to Satan, “Where have you come from?”",
-        "Satan answers YHWH, and says, “From going back and forth in the earth, and from walking up and down in it.”",
-        "YHWH says to Satan, “Have you considered my servant Job? For there is no one like him in the earth, a blameless and an upright man, one who fears God, and turns away from evil. He still maintains his integrity, although you incited me against him, to ruin him without cause.”",
-        "Satan answers YHWH, and says, “Skin for skin. Yes, all that a man has he will give for his life. But stretch out your hand now, and touch his bone and his flesh, and he will renounce you to your face.”",
-        "YHWH says to Satan, “Look, he is in your hand. Only spare his life.”",
+        "Again one day the sons of God come to present themselves before YHWH, and among them comes the Adversary too, to present himself before YHWH. YHWH says to the Adversary, “Where do you come from?” The Adversary answers YHWH, “From roaming the earth, walking back and forth across it.”",
+        "YHWH says to the Adversary, “Have you set your mind on my servant Job? There is no one like him on the earth: a blameless and upright man, who fears God and turns away from evil. He is still holding fast to his integrity, though you stirred me up against him to swallow him up for nothing.”",
+        "The Adversary answers YHWH, “Skin for skin! A man will hand over everything he has to keep his life. But just reach out your hand and touch his bone and his flesh, and see if he doesn’t curse you to your face.”",
+        "YHWH says to the Adversary, “There he is, in your hand. Only spare his life.”",
         "Job Struck with Sores · 2:7–10",
-        "So Satan goes out from the presence of YHWH, and strikes Job with painful sores from the sole of his foot to his head. He takes for himself a potsherd to scrape himself with, and he sits among the ashes. Then his wife says to him, “Do you still maintain your integrity? Renounce God, and die.”",
-        "But he says to her, “You speak as one of the foolish women would speak. What? Should we receive good at the hand of God, and should we not receive evil?”",
-        "In all this Job doesn’t sin with his lips.",
+        "So the Adversary goes out from YHWH’s presence, and he strikes Job with angry sores from the sole of his foot to the crown of his head. Job takes a shard of broken pottery to scrape himself with, and he sits down in the ashes. Then his wife says to him, “Are you still holding fast to your integrity? Curse God, and die.”",
+        "But he says to her, “You’re talking like one of the foolish women. We take the good from God’s hand, and we won’t take the bad?” In all this Job does not sin with his lips.",
         "The Three Friends Arrive · 2:11–13",
-        "Now when Job’s three friends heard of all this evil that has come on him, they each come from his own place: Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite; and they make an appointment together to come to sympathize with him and to comfort him. When they lift up their eyes from a distance, and don’t recognize him, they raise their voices, and weep; and they each tear his robe, and sprinkle dust on their heads toward the sky. So they sit down with him on the ground seven days and seven nights, and no one speaks a word to him, for they see that his grief is very great."
+        "Now Job’s three friends hear about all this trouble that has come on him, and each one sets out from his own place: Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite. They agree to meet and go together, to sit with him in his grief and to comfort him. When they catch sight of him from far off, they don’t know him. They lift up their voices and weep. Each of them tears his robe, and they throw dust up toward the sky so that it falls on their heads. Then they sit down on the ground with him seven days and seven nights. No one says a word to him, because they see how very great his pain is."
        ],
        "kinds": [
         "heading",
@@ -16710,74 +16818,139 @@
         "prose",
         "prose",
         "prose",
-        "prose",
         "heading",
-        "prose",
         "prose",
         "prose",
         "heading",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         142,
+         2
+        ],
+        [
+         2,
+         0,
+         3
+        ],
+        [
+         3,
+         0,
+         4
+        ],
+        [
+         3,
+         101,
+         5
+        ],
+        [
+         4,
+         0,
+         6
+        ],
+        [
+         6,
+         0,
+         7
+        ],
+        [
+         6,
+         136,
+         8
+        ],
+        [
+         6,
+         227,
+         9
+        ],
+        [
+         7,
+         0,
+         10
+        ],
+        [
+         9,
+         0,
+         11
+        ],
+        [
+         9,
+         270,
+         12
+        ],
+        [
+         9,
+         470,
+         13
+        ]
        ]
       },
       {
        "number": 3,
        "paragraphs": [
         "Job Curses the Day of His Birth · 3:1–10",
-        "After this Job opens his mouth, and curses the day of his birth. Job answers:",
-        "“Let the day perish in which I was born,",
-        "the night which said, ‘There is a boy conceived.’",
-        "Let that day be darkness.",
-        "Don’t let God from above seek for it,",
-        "neither let the light shine on it.",
-        "Let darkness and the shadow of death claim it for their own.",
-        "Let a cloud dwell on it.",
-        "Let all that makes black the day terrify it.",
-        "As for that night, let thick darkness seize on it.",
-        "Let it not rejoice among the days of the year.",
-        "Let it not come into the number of the months.",
-        "Look, let that night be barren.",
-        "Let no joyful voice come therein.",
-        "Let them curse it who curse the day,",
-        "who are ready to rouse up leviathan.",
-        "Let the stars of its twilight be dark.",
-        "Let it look for light, but have none,",
-        "neither let it see the eyelids of the morning,",
-        "because it didn’t shut up the doors of my mother’s womb,",
-        "nor did it hide trouble from my eyes.",
+        "After this, Job opens his mouth and curses his day. Job says:",
+        "Wipe out the day I was born,",
+        "and the night that told the news: “A boy is conceived.”",
+        "That day: let it be darkness.",
+        "Let God up above never come looking for it,",
+        "and let no light shine on it.",
+        "Let darkness and deep shadow claim it back.",
+        "Let a cloud settle over it.",
+        "Let everything that blackens the day terrify it.",
+        "That night: let thick darkness carry it off.",
+        "Let it have no joy among the days of the year.",
+        "Let it never come into the count of the months.",
+        "Yes, that night: let it be barren,",
+        "and let no cry of joy come into it.",
+        "Let those who curse days lay their curse on it,",
+        "the ones who know how to wake Leviathan, the dragon of the deep.",
+        "Let the stars of its dawn go dark.",
+        "Let it wait for light and get none,",
+        "and never see the eyelids of the morning,",
+        "because it didn’t shut the doors of my mother’s womb,",
+        "and it didn’t hide trouble from my eyes.",
         "Why Was I Not Stillborn? · 3:11–19",
-        "“Why didn’t I die from the womb?",
-        "Why didn’t I give up the spirit when my mother bore me?",
-        "Why did the knees receive me?",
-        "Or why the breast, that I should nurse?",
-        "For now should I have lain down and been quiet.",
-        "I should have slept, then I would have been at rest,",
+        "Why didn’t I die at birth,",
+        "come out of the womb and breathe my last?",
+        "Why did knees come out to meet me,",
+        "and breasts, to give me milk?",
+        "For by now I would be lying down in quiet.",
+        "I would be asleep and at rest,",
         "with kings and counselors of the earth,",
-        "who built up waste places for themselves;",
+        "who built themselves what is rubble now,",
         "or with princes who had gold,",
-        "who filled their houses with silver:",
-        "or as a hidden untimely birth I had not been,",
-        "as infants who never saw light.",
-        "There the wicked cease from troubling.",
-        "There the weary are at rest.",
+        "who filled their houses with silver.",
+        "Or why wasn’t I hidden away like a stillborn child,",
+        "like little ones who never saw the light?",
+        "There the wicked stop their raging,",
+        "and there the worn-out lie at rest.",
         "There the prisoners are at ease together.",
-        "They don’t hear the voice of the taskmaster.",
-        "The small and the great are there.",
-        "The servant is free from his master.",
+        "They don’t hear the slave driver’s shout.",
+        "Small and great are there alike,",
+        "and the slave is free of his master.",
         "Why is Light Given to the Miserable? · 3:20–26",
-        "“Why is light given to him who is in misery,",
-        "life to the bitter in soul,",
-        "Who long for death, but it doesn’t come;",
-        "and dig for it more than for hidden treasures,",
-        "who rejoice exceedingly,",
-        "and are glad, when they can find the grave?",
-        "Why is light given to a man whose way is hidden,",
-        "whom God has hedged in?",
-        "For my sighing comes before I eat.",
-        "My groanings are poured out like water.",
-        "For the thing which I fear comes on me,",
-        "That which I am afraid of comes to me.",
-        "I am not at ease, neither am I quiet, neither have I rest;",
-        "but trouble comes.”"
+        "Why does he give light to the one in misery,",
+        "and life to the bitter in soul,",
+        "to those who long for death, and it doesn’t come,",
+        "who dig for it more than for buried treasure,",
+        "who would dance for joy,",
+        "glad when they find the grave?",
+        "Why give light to a man whose way is hidden,",
+        "whom God has fenced in?",
+        "My sighing comes before my bread,",
+        "and my groans pour out like water.",
+        "The fear I feared has come for me,",
+        "and the thing I shrank from has arrived.",
+        "I have no ease, I have no quiet,",
+        "I have no rest, and still the trouble comes."
        ],
        "kinds": [
         "heading",
@@ -16836,6 +17009,138 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         52,
+         2
+        ],
+        [
+         2,
+         0,
+         3
+        ],
+        [
+         4,
+         0,
+         4
+        ],
+        [
+         7,
+         0,
+         5
+        ],
+        [
+         10,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         20,
+         0,
+         10
+        ],
+        [
+         23,
+         0,
+         11
+        ],
+        [
+         25,
+         0,
+         12
+        ],
+        [
+         27,
+         0,
+         13
+        ],
+        [
+         29,
+         0,
+         14
+        ],
+        [
+         31,
+         0,
+         15
+        ],
+        [
+         33,
+         0,
+         16
+        ],
+        [
+         35,
+         0,
+         17
+        ],
+        [
+         37,
+         0,
+         18
+        ],
+        [
+         39,
+         0,
+         19
+        ],
+        [
+         42,
+         0,
+         20
+        ],
+        [
+         44,
+         0,
+         21
+        ],
+        [
+         46,
+         0,
+         22
+        ],
+        [
+         48,
+         0,
+         23
+        ],
+        [
+         50,
+         0,
+         24
+        ],
+        [
+         52,
+         0,
+         25
+        ],
+        [
+         54,
+         0,
+         26
+        ]
        ]
       },
       {
