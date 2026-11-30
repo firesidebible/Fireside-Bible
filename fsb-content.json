@@ -56594,35 +56594,203 @@
        "number": 1,
        "paragraphs": [
         "Title and Motto · 1:1–2",
-        "The words of the Preacher, the son of David, king in Jerusalem:",
-        "“Vanity of vanities,” says the Preacher; “Vanity of vanities, all is vanity.”",
+        "The words of the Gatherer (Qohelet, as the Hebrew calls him, the one who gathers), the son of David, king in Jerusalem.",
+        "“Empty breath, nothing but empty breath,” says the Gatherer,",
+        "“empty breath, nothing but empty breath.",
+        "It is all empty breath.”",
         "The Weary Round of Nature · 1:3–11",
-        "What does man gain from all his labor in which he labors under the sun? One generation goes, and another generation comes; but the earth remains forever. The sun also rises, and the sun goes down, and hurries to its place where it rises. The wind goes toward the south, and turns around to the north. It turns around continually as it goes, and the wind returns again to its courses. All the rivers run into the sea, yet the sea is not full. To the place where the rivers flow, there they flow again. All things are full of weariness beyond uttering. The eye is not satisfied with seeing, nor the ear filled with hearing. That which has been is that which will be; and that which has been done is that which will be done: and there is no new thing under the sun. Is there a thing of which it may be said, “Look, this is new?” It has been long ago, in the ages which were before us. There is no memory of the former; neither will there be any memory of the latter that are to come, among those that will come after.",
+        "What does a person have left over from all his toil,",
+        "all the toil he toils under the sun?",
+        "One generation goes off and another comes along,",
+        "and the earth just stands there forever.",
+        "The sun comes up, and the sun goes down,",
+        "and it pants its way back to its place,",
+        "and there it comes up again.",
+        "Going to the south,",
+        "then circling around to the north,",
+        "round and round goes the wind,",
+        "and back on its rounds the wind comes again.",
+        "Every stream runs down to the sea,",
+        "and still the sea is never full;",
+        "to the place where the streams run,",
+        "there they keep on running.",
+        "Everything is weary,",
+        "more than anyone can tell.",
+        "The eye never has its fill of seeing,",
+        "and the ear is never filled up with hearing.",
+        "Whatever has been is what will be,",
+        "and whatever has been done will be done again;",
+        "there’s nothing new under the sun, not a thing.",
+        "Is there something someone points to and says,",
+        "“Look at this, it’s new”?",
+        "It was already here, ages ago,",
+        "long before our time.",
+        "No one remembers the ones who came first,",
+        "and the ones still to come,",
+        "there will be no remembering them either",
+        "among those who come after them.",
         "The Experiment of Wisdom · 1:12–18",
-        "I, the Preacher, was king over Israel in Jerusalem. I applied my heart to seek and to search out by wisdom concerning all that is done under the sky. It is a heavy burden that God has given to the sons of men to be afflicted with. I have seen all the works that are done under the sun; and look, all is vanity and a chasing after wind. That which is crooked can’t be made straight; and that which is lacking can’t be counted. I said to myself, “Look, I have obtained for myself great wisdom above all who were before me in Jerusalem. Yes, my heart has had great experience of wisdom and knowledge.” I applied my heart to know wisdom, and to know madness and folly. I perceived that this also was a chasing after wind. For in much wisdom is much grief; and he who increases knowledge increases sorrow."
+        "I, the Gatherer, am king over Israel in Jerusalem. And I set my heart to seek and to scout out, by wisdom, everything that is done under the sky. It is a miserable business that God has given the children of Adam to keep them busy. I see all the works that are done under the sun, and look: it is all empty breath, and herding the wind.",
+        "What is bent won’t come straight,",
+        "and what isn’t there can’t be counted.",
+        "I talk it over with my own heart: “Look at me. I have grown great, and I have added wisdom beyond everyone who was over Jerusalem before me, and my heart has seen a great deal of wisdom and knowledge.” So I set my heart to know wisdom, and to know madness and foolishness, and I come to know that this too is herding the wind.",
+        "For where there is much wisdom, there is much aggravation,",
+        "and whoever adds knowledge adds pain."
        ],
        "kinds": [
         "heading",
         "prose",
-        "prose",
+        "poetry",
+        "poetry",
+        "poetry",
+        "heading",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
         "heading",
         "prose",
-        "heading",
-        "prose"
+        "poetry",
+        "poetry",
+        "prose",
+        "poetry",
+        "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         2,
+         0,
+         2
+        ],
+        [
+         6,
+         0,
+         3
+        ],
+        [
+         8,
+         0,
+         4
+        ],
+        [
+         10,
+         0,
+         5
+        ],
+        [
+         13,
+         0,
+         6
+        ],
+        [
+         17,
+         0,
+         7
+        ],
+        [
+         21,
+         0,
+         8
+        ],
+        [
+         25,
+         0,
+         9
+        ],
+        [
+         28,
+         0,
+         10
+        ],
+        [
+         32,
+         0,
+         11
+        ],
+        [
+         37,
+         0,
+         12
+        ],
+        [
+         37,
+         51,
+         13
+        ],
+        [
+         37,
+         232,
+         14
+        ],
+        [
+         38,
+         0,
+         15
+        ],
+        [
+         40,
+         0,
+         16
+        ],
+        [
+         40,
+         202,
+         17
+        ],
+        [
+         41,
+         0,
+         18
+        ]
        ]
       },
       {
        "number": 2,
        "paragraphs": [
         "The Experiment of Pleasure · 2:1–11",
-        "I said in my heart, “Come now, I will test you with mirth: therefore enjoy pleasure”; and look, this also was vanity. I said of laughter, “It is foolishness”; and of mirth, “What does it accomplish?”",
-        "I searched in my heart how to cheer my flesh with wine, my heart yet guiding me with wisdom, and how to lay hold of folly, until I might see what it was good for the sons of men that they should do under heaven all the days of their lives. I made myself great works. I built myself houses. I planted myself vineyards. I made myself gardens and parks, and I planted trees in them of all kinds of fruit. I made myself pools of water, to water from it the forest where trees were reared. I bought male servants and female servants, and had servants born in my house. I also had great possessions of herds and flocks, above all who were before me in Jerusalem; I also gathered silver and gold for myself, and the treasure of kings and of the provinces. I got myself male and female singers, and the delights of the sons of men—musical instruments, and that of all sorts. So I was great, and increased more than all who were before me in Jerusalem. My wisdom also remained with me. Whatever my eyes desired, I didn’t keep from them. I didn’t withhold my heart from any joy, for my heart rejoiced because of all my labor, and this was my portion from all my labor. Then I looked at all the works that my hands had worked, and at the labor that I had labored to do; and look, all was vanity and a chasing after wind, and there was no profit under the sun.",
+        "I say in my heart, “Come on now, I’ll test you with joy. Go ahead and enjoy what is good.” And look, that too is empty breath. Of laughter I say, “It’s madness,” and of joy, “What good does it do?”",
+        "I scout out in my heart how to tug my body along with wine, while my heart is still steering me by wisdom, and how to lay hold of folly, until I can see what is good for the children of Adam to do under the sky for the few days of their lives. I do great things. I build myself houses. I plant myself vineyards. I make myself gardens and parks, and I plant every kind of fruit tree in them. I make myself pools of water to water a forest growing with trees. I buy men and women slaves, and I have slaves born in my house. I own herds and flocks, more than anyone who was in Jerusalem before me. I pile up silver and gold for myself, and the treasure of kings and of provinces. I get myself men singers and women singers, and the delights of the children of Adam, woman after woman. So I grow great, greater than everyone who was in Jerusalem before me, and my wisdom stays with me all the while. Whatever my eyes ask for, I don’t keep from them. I don’t hold my heart back from any joy, for my heart is glad in all my toil, and this is my share from all my toil. Then I turn and look at all the works my hands have done, and at the toil I toiled to do them, and look: it is all empty breath, and herding the wind, and nothing is left over under the sun.",
         "Wisdom over Folly — Yet Both End in Death · 2:12–17",
-        "I turned myself to consider wisdom, madness, and folly: for what can the king’s successor do? Just that which has been done long ago. Then I saw that wisdom excels folly, as far as light excels darkness. The wise man’s eyes are in his head, and the fool walks in darkness—and yet I perceived that one event happens to them all. Then I said in my heart, “As it happens to the fool, so will it happen even to me; and why was I then more wise?” Then I said in my heart that this also is vanity. For of the wise man, even as of the fool, there is no memory for ever, since in the days to come all will have been long forgotten. Indeed, the wise man must die just like the fool!",
-        "So I hated life, because the work that is worked under the sun was grievous to me; for all is vanity and a chasing after wind.",
+        "So I turn to take a look at wisdom, and madness, and folly. For what can the man do who comes after the king? Only what has already been done. And I see that wisdom has the edge over folly, as light has the edge over darkness.",
+        "The wise man has eyes in his head,",
+        "but the fool walks in the dark.",
+        "And yet I come to know that one and the same thing happens to them all. So I say in my heart, “What happens to the fool will happen to me too. Then why have I been so very wise?” And I tell my heart that this too is empty breath. For there is no remembering the wise man forever, any more than the fool, since in the days to come everything will be long forgotten. How can it be that the wise man dies just like the fool!",
+        "So I hate life, because the work that is done under the sun is a misery to me, for it is all empty breath, and herding the wind.",
         "The Toil Left to Another · 2:18–26",
-        "I hated all my labor in which I labored under the sun, because I must leave it to the man who comes after me. Who knows whether he will be a wise man or a fool? Yet he will have rule over all of my labor in which I have labored, and in which I have shown myself wise under the sun. This also is vanity.",
-        "Therefore I began to cause my heart to despair concerning all the labor in which I had labored under the sun. For there is a man whose labor is with wisdom, with knowledge, and with skillfulness; yet he will leave it for his portion to a man who has not labored for it. This also is vanity and a great evil. For what has a man of all his labor, and of the striving of his heart, in which he labors under the sun? For all his days are sorrows, and his travail is grief; yes, even in the night his heart takes no rest. This also is vanity. There is nothing better for a man than that he should eat and drink, and make his soul enjoy good in his labor. This also I saw, that it is from the hand of God. For who can eat, or who can have enjoyment, more than I? For to the man who pleases him, God gives wisdom, knowledge, and joy; but to the sinner he gives travail, to gather and to heap up, that he may give to him who pleases God. This also is vanity and a chasing after wind."
+        "I hate all my toil that I toil under the sun, because I have to leave it to the man who comes after me. And who knows whether he will be wise or a fool? Yet he will be master over all my toil, everything I toiled at and was wise at under the sun. This too is empty breath.",
+        "So I turn around and let my heart give up hope over all the toil I toiled at under the sun. For here is a man whose toil has been done with wisdom and knowledge and skill, and he must hand it over as a share to a man who never toiled for it. This too is empty breath, and a great evil. For what does a person get from all his toil, and from the chasing of his heart, that he toils at under the sun? For all his days are pain, and his business is aggravation; even at night his heart doesn’t lie down. This too is empty breath.",
+        "The best a person can do is eat and drink and let his soul see good in his toil. This too I see: it comes from the hand of God. For who can eat, and who can enjoy anything, apart from me? For to the person who is good in his sight he gives wisdom and knowledge and joy, but to the sinner he gives the business of gathering and piling up, only to hand it over to the one who is good in God’s sight. This too is empty breath, and herding the wind."
        ],
        "kinds": [
         "heading",
@@ -56630,66 +56798,176 @@
         "prose",
         "heading",
         "prose",
+        "poetry",
+        "poetry",
+        "prose",
         "prose",
         "heading",
         "prose",
+        "prose",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         127,
+         2
+        ],
+        [
+         2,
+         0,
+         3
+        ],
+        [
+         2,
+         244,
+         4
+        ],
+        [
+         2,
+         312,
+         5
+        ],
+        [
+         2,
+         391,
+         6
+        ],
+        [
+         2,
+         458,
+         7
+        ],
+        [
+         2,
+         595,
+         8
+        ],
+        [
+         2,
+         782,
+         9
+        ],
+        [
+         2,
+         896,
+         10
+        ],
+        [
+         2,
+         1063,
+         11
+        ],
+        [
+         4,
+         0,
+         12
+        ],
+        [
+         4,
+         143,
+         13
+        ],
+        [
+         5,
+         0,
+         14
+        ],
+        [
+         7,
+         0,
+         15
+        ],
+        [
+         7,
+         230,
+         16
+        ],
+        [
+         8,
+         0,
+         17
+        ],
+        [
+         10,
+         0,
+         18
+        ],
+        [
+         10,
+         104,
+         19
+        ],
+        [
+         11,
+         0,
+         20
+        ],
+        [
+         11,
+         92,
+         21
+        ],
+        [
+         11,
+         286,
+         22
+        ],
+        [
+         11,
+         399,
+         23
+        ],
+        [
+         12,
+         0,
+         24
+        ],
+        [
+         12,
+         128,
+         25
+        ],
+        [
+         12,
+         188,
+         26
+        ]
        ]
       },
       {
        "number": 3,
        "paragraphs": [
         "A Time for Everything · 3:1–8",
-        "For everything there is a season, and a time for every purpose under heaven:",
-        "a time to be born,",
-        "and a time to die;",
-        "a time to plant,",
-        "and a time to pluck up that which is planted;",
-        "a time to kill,",
-        "and a time to heal;",
-        "a time to break down,",
-        "and a time to build up;",
-        "a time to weep,",
-        "and a time to laugh;",
-        "a time to mourn,",
-        "and a time to dance;",
-        "a time to cast away stones,",
-        "and a time to gather stones together;",
-        "a time to embrace,",
-        "and a time to refrain from embracing;",
-        "a time to seek,",
-        "and a time to lose;",
-        "a time to keep,",
-        "and a time to cast away;",
-        "a time to tear,",
-        "and a time to sew;",
-        "a time to keep silence,",
-        "and a time to speak;",
-        "a time to love,",
-        "and a time to hate;",
-        "a time for war,",
-        "and a time for peace.",
+        "Everything has its season,",
+        "and every matter under heaven has its time:",
+        "a time to be born and a time to die;",
+        "a time to plant and a time to pull up what was planted;",
+        "a time to kill and a time to heal;",
+        "a time to break down and a time to build up;",
+        "a time to weep and a time to laugh;",
+        "a time to mourn and a time to dance;",
+        "a time to throw stones away and a time to gather stones;",
+        "a time to hold close and a time to keep from holding;",
+        "a time to look and a time to give up as lost;",
+        "a time to keep and a time to throw away;",
+        "a time to tear and a time to stitch;",
+        "a time to keep quiet and a time to speak;",
+        "a time to love and a time to hate;",
+        "a time for war and a time for peace.",
         "Eternity in the Heart · 3:9–15",
-        "What profit has he who works in that in which he labors? I have seen the burden which God has given to the sons of men to be afflicted with. He has made everything beautiful in its time. He has also set eternity in their hearts, yet so that man can’t find out the work that God has done from the beginning even to the end. I know that there is nothing better for them than to rejoice, and to do good as long as they live. Also that every man should eat and drink, and enjoy good in all his labor, is the gift of God. I know that whatever God does, it will be forever. Nothing can be added to it, nor anything taken from it; and God has done it, that men should fear before him. That which is has been long ago, and that which is to be has been long ago: and God seeks again that which is passed away.",
+        "What does the worker have left over from all his toil? I see the business God has given the children of Adam to keep them busy. He has made everything beautiful in its time. He has also set forever in their hearts, and yet no one can find out the work God has done from beginning to end. I know that the best thing for them is to be glad and to do good as long as they live. And also, that everyone should eat and drink and see good in all his toil: that is God’s gift. I know that whatever God does stays done forever; there’s no adding to it and no taking from it. God has done it so that people will stand in awe before him. Whatever is, has already been, and whatever is to be, has already been, and God goes looking for what has been chased away.",
         "Injustice Under the Sun · 3:16–22",
-        "Moreover I saw under the sun, in the place of justice, that wickedness was there; and in the place of righteousness, that wickedness was there. I said in my heart, “God will judge the righteous and the wicked; for there is a time there for every purpose and for every work.” I said in my heart, “As for the sons of men, God tests them, so that they may see that they themselves are like animals. For that which happens to the sons of men happens to animals. Even one thing happens to them. As the one dies, so the other dies. Yes, they have all one breath; and man has no advantage over the animals: for all is vanity. All go to one place. All are from the dust, and all turn to dust again. Who knows the spirit of man, whether it goes upward, and the spirit of the animal, whether it goes downward to the earth?”",
-        "Therefore I saw that there is nothing better, than that a man should rejoice in his works; for that is his portion: for who can bring him to see what will be after him?"
+        "And I see something more under the sun: in the place of justice, there is wickedness; in the place of righteousness, there is wickedness. I say in my heart, “God will judge the righteous and the wicked, for there is a time there for every matter and for every deed.” I say in my heart, “As for the children of Adam, God is sifting them, to show them that they are animals, nothing more.” For what happens to the children of Adam happens to the animals; the same thing happens to them all. As one dies, so dies the other. They all have the same breath, and a person has no edge over an animal, for it is all empty breath. All of them go to one place. All of them came from the dust, and all of them go back to the dust. Who knows whether a person’s spirit goes up above, and an animal’s spirit goes down below into the earth?",
+        "So I see that there is nothing better than for a person to be glad in his works, for that is his share. For who can bring him to see what will happen after him?"
        ],
        "kinds": [
         "heading",
-        "prose",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
         "poetry",
         "poetry",
         "poetry",
@@ -56711,71 +56989,447 @@
         "heading",
         "prose",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         18,
+         0,
+         9
+        ],
+        [
+         18,
+         55,
+         10
+        ],
+        [
+         18,
+         128,
+         11
+        ],
+        [
+         18,
+         288,
+         12
+        ],
+        [
+         18,
+         375,
+         13
+        ],
+        [
+         18,
+         470,
+         14
+        ],
+        [
+         18,
+         628,
+         15
+        ],
+        [
+         20,
+         0,
+         16
+        ],
+        [
+         20,
+         138,
+         17
+        ],
+        [
+         20,
+         267,
+         18
+        ],
+        [
+         20,
+         388,
+         19
+        ],
+        [
+         20,
+         621,
+         20
+        ],
+        [
+         20,
+         719,
+         21
+        ],
+        [
+         21,
+         0,
+         22
+        ]
        ]
       },
       {
        "number": 4,
        "paragraphs": [
         "Oppression, Envy, and Toil · 4:1–8",
-        "Then I returned and saw all the oppressions that are done under the sun: and look, the tears of those who were oppressed, and they had no comforter; and on the side of their oppressors there was power; but they had no comforter. Therefore I praised the dead who have been long dead more than the living who are yet alive. Yes, better than them both is him who has not yet been, who has not seen the evil work that is done under the sun. Then I saw all the labor and achievement that is the envy of a man’s neighbor. This also is vanity and a striving after wind.",
-        "The fool folds his hands together and ruins himself. Better is a handful, with quietness, than two handfuls with labor and chasing after wind.",
-        "Then I returned and saw vanity under the sun. There is one who is alone, and he has neither son nor brother. There is no end to all of his labor, neither are his eyes satisfied with wealth. “For whom then, do I labor, and deprive my soul of enjoyment?” This also is vanity. Yes, it is a miserable business.",
+        "Then I turn again and see all the oppression that is done under the sun. And look, the tears of the oppressed, and no one to comfort them! Power is on the side of their oppressors, and there is no one to comfort them. So I call the dead, who have died already, more fortunate than the living, who are still alive. And better off than both of them is the one who hasn’t been yet, who hasn’t seen the evil work that is done under the sun.",
+        "And I see that all toil and all skill at work comes from one person’s jealousy of his neighbor. This too is empty breath, and herding the wind.",
+        "The fool folds his hands",
+        "and eats his own flesh.",
+        "Better one handful with rest",
+        "than two fistfuls with toil and herding the wind.",
+        "Then I turn again and see empty breath under the sun: a man all alone, with no one else, no son and no brother. There is no end to all his toil, and his eyes never get their fill of riches. “And who am I toiling for, and keeping my soul from anything good?” This too is empty breath, a miserable business.",
         "The Value of Companionship · 4:9–12",
-        "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up. Again, if two lie together, then they have warmth; but how can one keep warm alone? If a man prevails against one who is alone, two will withstand him; and a threefold cord is not quickly broken.",
+        "Two are better than one, because they get a good wage for their toil. For if they fall, the one will lift up his companion. But woe to the one who falls alone, with no one else to lift him up! Again, if two lie down together, they keep warm; but how can one keep warm alone? And if someone overpowers one who is alone, two can stand up against him. And a threefold cord doesn’t snap in a hurry.",
         "The Vapor of Royal Ambition · 4:13–16",
-        "Better is a poor and wise youth than an old and foolish king who doesn’t know how to receive admonition any more. For out of prison he came out to be king; yes, even in his kingdom he was born poor. I saw all the living who walk under the sun, that they were with the youth, the other, who succeeded him. There was no end of all the people, even of all them over whom he was—yet those who come after will not rejoice in him. Surely this also is vanity and a chasing after wind."
+        "A poor boy with wisdom is better than an old king who is a fool and won’t take a warning anymore. For the boy came out of prison to be king, even though he was born poor in his kingdom. I see all the living, all who walk under the sun, siding with the boy, the second one, who will stand up in the king’s place. There is no end to all the people, to all those he leads. And yet those who come later won’t be glad in him either. For this too is empty breath, and herding the wind."
        ],
        "kinds": [
         "heading",
         "prose",
         "prose",
+        "poetry",
+        "poetry",
+        "poetry",
+        "poetry",
         "prose",
         "heading",
         "prose",
         "heading",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         218,
+         2
+        ],
+        [
+         1,
+         314,
+         3
+        ],
+        [
+         2,
+         0,
+         4
+        ],
+        [
+         3,
+         0,
+         5
+        ],
+        [
+         5,
+         0,
+         6
+        ],
+        [
+         7,
+         0,
+         7
+        ],
+        [
+         7,
+         54,
+         8
+        ],
+        [
+         9,
+         0,
+         9
+        ],
+        [
+         9,
+         70,
+         10
+        ],
+        [
+         9,
+         193,
+         11
+        ],
+        [
+         9,
+         275,
+         12
+        ],
+        [
+         11,
+         0,
+         13
+        ],
+        [
+         11,
+         98,
+         14
+        ],
+        [
+         11,
+         186,
+         15
+        ],
+        [
+         11,
+         312,
+         16
+        ]
        ]
       },
       {
        "number": 5,
        "paragraphs": [
         "Guard Your Steps Before God · 5:1–7",
-        "Guard your steps when you go to God’s house; for to draw near to listen is better than to give the sacrifice of fools, for they don’t know that they do evil. Don’t be rash with your mouth, and don’t let your heart be hasty to utter anything before God; for God is in heaven, and you on earth. Therefore let your words be few. For as a dream comes with a multitude of cares, so a fool’s speech with a multitude of words. When you vow a vow to God, don’t defer to pay it; for he has no pleasure in fools. Pay that which you vow. It is better that you should not vow, than that you should vow and not pay. Don’t allow your mouth to lead you into sin. Don’t protest before the messenger that this was a mistake. Why should God be angry at your voice, and destroy the work of your hands? For in the multitude of dreams there are vanities, as well as in many words: but you must fear God.",
+        "Watch your foot when you go to the house of God. Drawing near to listen is better than fools offering a sacrifice, for they don’t even know they are doing evil. Don’t let your mouth run ahead of you, and don’t let your heart hurry to bring a word out before God. For God is in heaven, and you are down on the earth, so keep your words few.",
+        "For dreams come with too much business,",
+        "and a fool’s voice with too many words.",
+        "If you vow a vow to God, don’t be slow to pay it, for he takes no pleasure in fools. Pay what you vow. It is better not to vow than to vow and not pay. Don’t let your mouth make your body sin, and don’t tell the messenger, “It was a mistake.” Why should God be angry at your voice and wreck the work of your hands? For with too many dreams come empty breaths and words without end. No: fear God.",
         "The Grievous Evil of Wealth · 5:8–17",
-        "If you see the oppression of the poor, and the violent taking away of justice and righteousness in a district, don’t marvel at the matter: for one official is eyed by a higher one; and there are officials over them. Moreover the profit of the earth is for all. The king profits from the field.",
-        "He who loves silver will not be satisfied with silver; nor he who loves abundance, with increase: this also is vanity. When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes?",
-        "The sleep of a laboring man is sweet, whether he eats little or much; but the abundance of the rich will not allow him to sleep.",
-        "There is a grievous evil which I have seen under the sun: wealth kept by its owner to his harm. Those riches perish by misfortune, and if he has fathered a son, there is nothing in his hand. As he came out of his mother’s womb, naked will he go again as he came, and will take nothing for his labor, which he may carry away in his hand. This also is a grievous evil, that in all points as he came, so will he go. And what profit does he have who labors for the wind? All his days he also eats in darkness, he is frustrated, and has sickness and wrath.",
+        "If you see the poor oppressed and justice and right torn away in a province, don’t be amazed at the matter. For one high official is watched over by one higher, and there are higher ones over them. But the land gets something out of it all: a king for the field that is worked.",
+        "Whoever loves silver will never have his fill of silver, and whoever loves plenty will never have his fill of income. This too is empty breath. When good things grow, those who eat them grow too. And what does it do for their owner, except give his eyes something to look at? Sweet is the sleep of the worker, whether he eats little or much, but the rich man’s full belly won’t let him sleep.",
+        "There is a sickening evil I see under the sun: riches kept by their owner to his own harm. Those riches are lost in some bad business, and he has fathered a son, and there is nothing at all in his hand. As he came out of his mother’s womb, naked he goes back, the way he came. He takes nothing for his toil that he can carry off in his hand. And this too is a sickening evil: just as he came, so he goes. And what does he have left over, who toils for the wind? All his days he eats in the dark, with great aggravation, and sickness, and anger.",
         "The Gift of Enjoyment · 5:18–20",
-        "Look, that which I have seen to be good and proper is for one to eat and to drink, and to enjoy good in all his labor, in which he labors under the sun, all the days of his life which God has given him; for this is his portion. Every man also to whom God has given riches and wealth, and has given him power to eat of it, and to take his portion, and to rejoice in his labor—this is the gift of God. For he will not often reflect on the days of his life; because God occupies him with the joy of his heart."
+        "Look, here is what I see is good, and is fitting: to eat and drink and see good in all one’s toil that he toils under the sun, through the few days of life God has given him, for that is his share. Also everyone to whom God has given riches and possessions, and the power to eat from them and take his share and be glad in his toil: that is God’s gift. For he won’t much remember the days of his life, because God keeps him busy with the joy of his heart."
        ],
        "kinds": [
         "heading",
         "prose",
-        "heading",
+        "poetry",
+        "poetry",
         "prose",
+        "heading",
         "prose",
         "prose",
         "prose",
         "heading",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         161,
+         2
+        ],
+        [
+         2,
+         0,
+         3
+        ],
+        [
+         4,
+         0,
+         4
+        ],
+        [
+         4,
+         103,
+         5
+        ],
+        [
+         4,
+         152,
+         6
+        ],
+        [
+         4,
+         315,
+         7
+        ],
+        [
+         6,
+         0,
+         8
+        ],
+        [
+         6,
+         198,
+         9
+        ],
+        [
+         7,
+         0,
+         10
+        ],
+        [
+         7,
+         144,
+         11
+        ],
+        [
+         7,
+         276,
+         12
+        ],
+        [
+         8,
+         0,
+         13
+        ],
+        [
+         8,
+         91,
+         14
+        ],
+        [
+         8,
+         203,
+         15
+        ],
+        [
+         8,
+         342,
+         16
+        ],
+        [
+         8,
+         462,
+         17
+        ],
+        [
+         10,
+         0,
+         18
+        ],
+        [
+         10,
+         198,
+         19
+        ],
+        [
+         10,
+         353,
+         20
+        ]
        ]
       },
       {
        "number": 6,
        "paragraphs": [
         "The Man Who Cannot Enjoy · 6:1–9",
-        "There is an evil which I have seen under the sun, and it is heavy on men: a man to whom God gives riches, wealth, and honor, so that he lacks nothing for his soul of all that he desires, yet God gives him no power to eat of it, but an alien eats it. This is vanity, and it is an evil disease.",
-        "If a man fathers a hundred children, and lives many years, so that the days of his years are many, but his soul is not filled with good, and moreover he has no burial; I say, that a stillborn child is better than he: for it comes in vanity, and departs in darkness, and its name is covered with darkness. Moreover it has not seen the sun nor known it. This has rest rather than the other. Yes, though he live a thousand years twice told, and yet fails to enjoy good, don’t all go to one place? All the labor of man is for his mouth, and yet the appetite is not filled. For what advantage has the wise more than the fool? What has the poor man, that knows how to walk before the living? Better is the sight of the eyes than the wandering of the desire. This also is vanity and a chasing after wind.",
+        "There is an evil I see under the sun, and it lies heavy on people: a man to whom God gives riches and possessions and honor, so that his soul lacks nothing it longs for, and yet God doesn’t give him the power to eat from it; a stranger eats it instead. This is empty breath, an evil sickness.",
+        "If a man fathers a hundred children and lives many years, and the days of his years are many, but his soul isn’t filled with good things, and he doesn’t even get a burial, I say a stillborn child is better off than he is. For it comes in empty breath and goes off in darkness, and darkness covers its name. It has never seen the sun or known it; it has more rest than he does. Even if he lives a thousand years twice over and never sees anything good, don’t they all go to one place?",
+        "All of a person’s toil is for his mouth,",
+        "and still the appetite is never filled.",
+        "For what does the wise have over the fool? What does the poor man have, who knows how to walk before the living? Better what the eyes can see than the wandering of desire. This too is empty breath, and herding the wind.",
         "The Limits of Human Knowledge · 6:10–12",
-        "Whatever has been, its name was given long ago; and it is known what man is; neither can he contend with him who is mightier than he. For there are many words that create vanity. What does that profit man? For who knows what is good for man in life, all the days of his vain life which he spends like a shadow? For who can tell a man what will be after him under the sun?"
+        "Whatever has been was named long ago, and it is known what a human being is: he can’t take his case to court against one stronger than he. For there are many words that only make more empty breath. What good is that to anyone? For who knows what is good for a person in life, through the few days of his empty-breath life that he spends like a shadow? For who can tell a person what will come after him under the sun?"
        ],
        "kinds": [
         "heading",
         "prose",
         "prose",
+        "poetry",
+        "poetry",
+        "prose",
         "heading",
         "prose"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         1,
+         67,
+         2
+        ],
+        [
+         2,
+         0,
+         3
+        ],
+        [
+         2,
+         222,
+         4
+        ],
+        [
+         2,
+         307,
+         5
+        ],
+        [
+         2,
+         377,
+         6
+        ],
+        [
+         3,
+         0,
+         7
+        ],
+        [
+         5,
+         0,
+         8
+        ],
+        [
+         5,
+         113,
+         9
+        ],
+        [
+         7,
+         0,
+         10
+        ],
+        [
+         7,
+         139,
+         11
+        ],
+        [
+         7,
+         227,
+         12
+        ]
        ]
       },
       {
