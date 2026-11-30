@@ -799,6 +799,7 @@ function renderParagraphs(paras, verses) {
   var state = { v: null, first: true };
   items.forEach(function(it) {
     if (it.head) {
+      state.v = null;   // a section never continues the verse before it (Greek additions, prologues)
       out.push('<h3 class="sec-head"><span class="sec-title">' + it.head[1] +
                '</span><span class="sec-ref">' + it.head[2] + '</span></h3>');
       return;
