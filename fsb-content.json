@@ -54767,67 +54767,67 @@
        "number": 25,
        "paragraphs": [
         "Hezekiah's Collection · 25:1",
-        "These also are proverbs of Solomon, which the men of Hezekiah king of Judah copied out.",
+        "These too are proverbs of Solomon, which the men of Hezekiah king of Judah copied out and passed along.",
         "On Kings and Courts · 25:2–10",
-        "It is the glory of God to conceal a thing,",
-        "but the glory of kings is to search out a matter.",
-        "As the heavens for height, and the earth for depth,",
-        "so the hearts of kings are unsearchable.",
-        "Take away the dross from the silver,",
-        "and material comes out for the refiner;",
-        "Take away the wicked from the king’s presence,",
-        "and his throne will be established in righteousness.",
-        "Don’t exalt yourself in the presence of the king,",
-        "or claim a place among great men;",
-        "for it is better that it be said to you, “Come up here,”",
-        "than that you should be put lower in the presence of the prince,",
-        "whom your eyes have seen.",
-        "Don’t be hasty in bringing charges to court.",
-        "What will you do in the end when your neighbor shames you?",
-        "Debate your case with your neighbor,",
-        "and don’t betray the confidence of another;",
-        "lest one who hears it put you to shame,",
-        "and your bad reputation never depart.",
+        "It is God’s glory to keep a thing hidden,",
+        "and the glory of kings to search a thing out.",
+        "As the sky is high and the earth is deep,",
+        "so the heart of kings is past searching out.",
+        "Skim the dross off the silver,",
+        "and out comes a vessel for the silversmith.",
+        "Skim the wicked out from before the king,",
+        "and his throne will stand firm in righteousness.",
+        "Don’t put on airs in front of the king,",
+        "and don’t take your stand in the place of the great.",
+        "For it is better to be told, “Come on up here,”",
+        "than to be put down in front of a noble",
+        "whom your own eyes have seen.",
+        "Don’t rush out to start a lawsuit,",
+        "or what will you do at the end of it,",
+        "when your neighbor puts you to shame?",
+        "Argue your case with your neighbor himself,",
+        "and don’t give away someone else’s secret,",
+        "or whoever hears it will put you to shame,",
+        "and the bad name you got will never go away.",
         "Word Pictures · 25:11–28",
-        "A word fitly spoken",
-        "is like apples of gold in settings of silver.",
-        "As an earring of gold, and an ornament of fine gold,",
-        "so is a wise reprover to an obedient ear.",
-        "As the cold of snow in the time of harvest,",
-        "so is a faithful messenger to those who send him;",
-        "for he refreshes the soul of his masters.",
-        "As clouds and wind without rain,",
-        "so is he who boasts of gifts deceptively.",
-        "By patience a ruler is persuaded.",
-        "A soft tongue breaks the bone.",
-        "Have you found honey?",
-        "Eat as much as is sufficient for you,",
-        "lest you eat too much, and vomit it.",
-        "Let your foot be seldom in your neighbor’s house,",
-        "lest he be weary of you, and hate you.",
-        "A man who gives false testimony against his neighbor",
-        "is like a club, a sword, or a sharp arrow.",
-        "Confidence in someone unfaithful in time of trouble",
-        "is like a bad tooth, or a lame foot.",
-        "As one who takes away a garment in cold weather,",
-        "or vinegar on soda,",
-        "so is one who sings songs to a heavy heart.",
-        "If your enemy is hungry, give him food to eat.",
-        "If he is thirsty, give him water to drink:",
-        "for you will heap coals of fire on his head,",
-        "and YHWH will reward you.",
-        "The north wind produces rain;",
-        "so a backbiting tongue brings an angry face.",
-        "It is better to dwell in the corner of the housetop,",
-        "than to share a house with a contentious woman.",
-        "Like cold water to a thirsty soul,",
-        "so is good news from a far country.",
-        "Like a muddied spring, and a polluted well,",
-        "so is a righteous man who gives way before the wicked.",
-        "It is not good to eat much honey;",
-        "nor is it honorable to seek one’s own honor.",
-        "Like a city that is broken down and without walls",
-        "is a man whose spirit is without restraint."
+        "Apples of gold set in silver",
+        "is a word spoken at just the right turn.",
+        "Like a gold earring and a fine gold ornament",
+        "is a wise man’s reproof to a listening ear.",
+        "Like the cool of snow on a day of harvest",
+        "is a faithful messenger to those who send him;",
+        "he brings his masters’ souls back to life.",
+        "Clouds and wind and no rain at all:",
+        "that is a man who brags about a gift he never gives.",
+        "With a long fuse you can win over a ruler,",
+        "and a soft tongue will break a bone.",
+        "Have you found honey? Eat just what you need,",
+        "or you’ll have too much of it and throw it up.",
+        "Don’t set foot too often in your neighbor’s house,",
+        "or he’ll get his fill of you and hate you.",
+        "A war club, a sword, a sharp arrow:",
+        "that is a man who bears false witness against his neighbor.",
+        "A broken tooth and a foot that slips:",
+        "that is trusting the faithless on the day of trouble.",
+        "Taking off a coat on a cold day,",
+        "pouring vinegar on soda,",
+        "that is singing songs to a heavy heart.",
+        "If your enemy is hungry, feed him bread,",
+        "and if he is thirsty, give him a drink of water.",
+        "For you will heap coals of fire on his head,",
+        "and YHWH will pay you back.",
+        "The north wind brings forth rain,",
+        "and a tongue that talks behind your back brings angry faces.",
+        "Better a spot on the corner of the roof",
+        "than a whole house with a quarreling wife.",
+        "Cold water for a worn-out soul:",
+        "that is good news from a far country.",
+        "Like a trampled spring and a ruined fountain",
+        "is a righteous man who gives way before the wicked.",
+        "Eating too much honey is no good,",
+        "and searching out your own glory is no glory.",
+        "Like a city broken open, with no wall,",
+        "is a man who has no curb on his spirit."
        ],
        "kinds": [
         "heading",
@@ -54852,6 +54852,7 @@
         "poetry",
         "poetry",
         "poetry",
+        "poetry",
         "heading",
         "poetry",
         "poetry",
@@ -54890,8 +54891,149 @@
         "poetry",
         "poetry",
         "poetry",
-        "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         16,
+         0,
+         8
+        ],
+        [
+         19,
+         0,
+         9
+        ],
+        [
+         21,
+         0,
+         10
+        ],
+        [
+         24,
+         0,
+         11
+        ],
+        [
+         26,
+         0,
+         12
+        ],
+        [
+         28,
+         0,
+         13
+        ],
+        [
+         31,
+         0,
+         14
+        ],
+        [
+         33,
+         0,
+         15
+        ],
+        [
+         35,
+         0,
+         16
+        ],
+        [
+         37,
+         0,
+         17
+        ],
+        [
+         39,
+         0,
+         18
+        ],
+        [
+         41,
+         0,
+         19
+        ],
+        [
+         43,
+         0,
+         20
+        ],
+        [
+         46,
+         0,
+         21
+        ],
+        [
+         48,
+         0,
+         22
+        ],
+        [
+         50,
+         0,
+         23
+        ],
+        [
+         52,
+         0,
+         24
+        ],
+        [
+         54,
+         0,
+         25
+        ],
+        [
+         56,
+         0,
+         26
+        ],
+        [
+         58,
+         0,
+         27
+        ],
+        [
+         60,
+         0,
+         28
+        ]
        ]
       },
       {
@@ -54899,66 +55041,64 @@
        "paragraphs": [
         "The Fool, the Sluggard, the Troublemaker · 26:1–0",
         "On Fools · 26:1–12",
-        "Like snow in summer, and as rain in harvest,",
-        "so honor is not fitting for a fool.",
-        "Like a fluttering sparrow,",
-        "like a darting swallow,",
-        "so the undeserved curse doesn’t come to rest.",
-        "A whip is for the horse,",
-        "a bridle for the donkey,",
-        "and a rod for the back of fools!",
-        "Don’t answer a fool according to his folly,",
-        "lest you also be like him.",
-        "Answer a fool according to his folly,",
-        "lest he be wise in his own eyes.",
-        "One who sends a message by the hand of a fool",
-        "is cutting off feet and drinking violence.",
-        "Like the legs of the lame that hang loose,",
-        "so is a parable in the mouth of fools.",
-        "As one who binds a stone in a sling,",
-        "so is he who gives honor to a fool.",
-        "Like a thorn bush that goes into the hand of a drunkard,",
-        "so is a parable in the mouth of fools.",
-        "As an archer who wounds all,",
-        "so is he who hires a fool",
-        "or he who hires those who pass by.",
-        "As a dog that returns to his vomit,",
-        "so is a fool who repeats his folly.",
-        "Do you see a man wise in his own eyes?",
-        "There is more hope for a fool than for him.",
+        "Like snow in summer, like rain at harvest,",
+        "honor doesn’t suit a fool.",
+        "Like a sparrow flitting about, like a swallow on the wing,",
+        "a curse with no cause never lands.",
+        "The horse gets a whip, the donkey a bridle,",
+        "and the backs of fools a rod.",
+        "Don’t answer a fool the way his folly deserves,",
+        "or you’ll end up just like him yourself.",
+        "Answer a fool the way his folly deserves,",
+        "or he’ll think he is wise in his own eyes.",
+        "Whoever sends a message by a fool’s hand",
+        "is cutting off his own feet and drinking down violence.",
+        "Like the legs of the lame that dangle useless",
+        "is a proverb in the mouth of fools.",
+        "Like tying a stone fast in a sling",
+        "is giving honor to a fool.",
+        "Like a thornbush that ends up in a drunkard’s hand",
+        "is a proverb in the mouth of fools.",
+        "Like an archer who wounds everyone",
+        "is a man who hires a fool, or hires whoever happens by.",
+        "Like a dog that returns to his vomit",
+        "is a fool who does his folly over again.",
+        "Do you see a man who thinks himself wise?",
+        "A fool has more hope than he does.",
         "On Sluggards · 26:13–16",
-        "The sluggard says, “There is a lion in the road!",
-        "A fierce lion roams the streets!”",
-        "As the door turns on its hinges,",
-        "so does the sluggard on his bed.",
-        "The sluggard buries his hand in the dish.",
-        "He is too lazy to bring it back to his mouth.",
+        "The sluggard says, “There’s a lion on the road!",
+        "A lion loose in the squares!”",
+        "The door swings on its hinge,",
+        "and the sluggard swings on his bed.",
+        "The sluggard sinks his hand into the bowl,",
+        "too tired to lift it back to his mouth.",
         "The sluggard is wiser in his own eyes",
-        "than seven men who answer with discretion.",
+        "than seven people who can give a sensible answer.",
         "On Troublemakers · 26:17–28",
-        "Like one who grabs a dog’s ears",
-        "is one who passes by and meddles in a quarrel not his own.",
-        "Like a madman who shoots torches, arrows, and death,",
-        "is the man who deceives his neighbor and says, “Am I not joking?”",
-        "For lack of wood a fire goes out.",
-        "Without gossip, a quarrel dies down.",
-        "As coals are to hot embers,",
-        "and wood to fire,",
-        "so is a contentious man to kindling strife.",
-        "The words of a whisperer are as dainty morsels,",
-        "they go down into the innermost parts.",
-        "Like silver dross on an earthen vessel",
-        "are the lips of a fervent one with an evil heart.",
-        "A malicious man disguises himself with his lips,",
-        "but he harbors evil in his heart.",
-        "When his speech is charming, don’t believe him;",
-        "for there are seven abominations in his heart.",
-        "His malice may be concealed by deception,",
-        "but his wickedness will be exposed in the assembly.",
-        "Whoever digs a pit will fall into it.",
-        "Whoever rolls a stone, it will come back on him.",
-        "A lying tongue hates those it hurts;",
-        "and a flattering mouth works ruin."
+        "Grabbing a dog by the ears:",
+        "that is a passerby who gets worked up over a fight that isn’t his.",
+        "Like a madman shooting",
+        "firebrands, arrows and death",
+        "is a man who fools his neighbor",
+        "and then says, “I was only joking!”",
+        "Run out of wood and the fire goes out;",
+        "take away the whisperer and the quarrel goes quiet.",
+        "Charcoal on embers and wood on a fire,",
+        "and a quarreling man to kindle a fight.",
+        "The words of a whisperer are like tasty morsels;",
+        "they slide right down into the inner rooms of the belly.",
+        "A coat of silver dross over a clay pot:",
+        "that is burning lips with an evil heart.",
+        "A man who hates puts on a disguise with his lips,",
+        "but deep inside he is storing up deceit.",
+        "When he makes his voice sweet, don’t believe him,",
+        "for there are seven disgusting things in his heart.",
+        "His hatred may hide behind a mask,",
+        "but his evil will be laid bare in the assembly.",
+        "Dig a pit and you’ll fall in it;",
+        "roll a stone and it will roll back on you.",
+        "A lying tongue hates the people it crushes,",
+        "and a smooth mouth works ruin."
        ],
        "kinds": [
         "heading",
@@ -54987,9 +55127,6 @@
         "poetry",
         "poetry",
         "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
         "heading",
         "poetry",
         "poetry",
@@ -55000,6 +55137,7 @@
         "poetry",
         "poetry",
         "heading",
+        "poetry",
         "poetry",
         "poetry",
         "poetry",
@@ -55023,81 +55161,215 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         2,
+         0,
+         1
+        ],
+        [
+         4,
+         0,
+         2
+        ],
+        [
+         6,
+         0,
+         3
+        ],
+        [
+         8,
+         0,
+         4
+        ],
+        [
+         10,
+         0,
+         5
+        ],
+        [
+         12,
+         0,
+         6
+        ],
+        [
+         14,
+         0,
+         7
+        ],
+        [
+         16,
+         0,
+         8
+        ],
+        [
+         18,
+         0,
+         9
+        ],
+        [
+         20,
+         0,
+         10
+        ],
+        [
+         22,
+         0,
+         11
+        ],
+        [
+         24,
+         0,
+         12
+        ],
+        [
+         27,
+         0,
+         13
+        ],
+        [
+         29,
+         0,
+         14
+        ],
+        [
+         31,
+         0,
+         15
+        ],
+        [
+         33,
+         0,
+         16
+        ],
+        [
+         36,
+         0,
+         17
+        ],
+        [
+         38,
+         0,
+         18
+        ],
+        [
+         40,
+         0,
+         19
+        ],
+        [
+         42,
+         0,
+         20
+        ],
+        [
+         44,
+         0,
+         21
+        ],
+        [
+         46,
+         0,
+         22
+        ],
+        [
+         48,
+         0,
+         23
+        ],
+        [
+         50,
+         0,
+         24
+        ],
+        [
+         52,
+         0,
+         25
+        ],
+        [
+         54,
+         0,
+         26
+        ],
+        [
+         56,
+         0,
+         27
+        ],
+        [
+         58,
+         0,
+         28
+        ]
        ]
       },
       {
        "number": 27,
        "paragraphs": [
         "Friends, Wounds, and the Shepherd's Heart · 27:1–22",
-        "Don’t boast about tomorrow;",
-        "for you don’t know what a day may bring.",
-        "Let another man praise you,",
-        "and not your own mouth;",
-        "a stranger, and not your own lips.",
-        "A stone is heavy,",
-        "and sand is a burden;",
-        "but a fool’s provocation is heavier than both.",
-        "Wrath is cruel,",
-        "and anger is overwhelming;",
-        "but who is able to stand before jealousy?",
-        "Better is open rebuke",
-        "than hidden love.",
-        "Faithful are the wounds of a friend;",
-        "although the kisses of an enemy are profuse.",
-        "A full soul loathes a honeycomb;",
-        "but to a hungry soul, every bitter thing is sweet.",
-        "As a bird that wanders from her nest,",
-        "so is a man who wanders from his home.",
-        "Perfume and incense bring joy to the heart;",
-        "so does earnest counsel from a man’s friend.",
-        "Don’t forsake your friend and your father’s friend.",
-        "Don’t go to your brother’s house in the day of your disaster:",
-        "better is a neighbor who is near than a distant brother.",
-        "Be wise, my son,",
-        "and bring joy to my heart,",
-        "then I can answer my tormentor.",
-        "A prudent man sees danger and takes refuge;",
-        "but the simple pass on, and suffer for it.",
-        "Take his garment when he puts up collateral for a stranger.",
-        "Hold it for a wayward woman!",
-        "He who blesses his neighbor with a loud voice early in the morning,",
-        "it will be taken as a curse by him.",
-        "A continual dropping on a rainy day",
-        "and a contentious wife are alike:",
-        "restraining her is like restraining the wind,",
-        "or like grasping oil in his right hand.",
-        "Iron sharpens iron;",
-        "so a man sharpens his friend’s countenance.",
-        "Whoever tends the fig tree will eat its fruit.",
-        "He who looks after his master will be honored.",
-        "Like water reflects a face,",
-        "so a man’s heart reflects the man.",
-        "Sheol and Abaddon are never satisfied;",
-        "and a man’s eyes are never satisfied.",
-        "The crucible is for silver,",
-        "and the furnace for gold;",
-        "but man is refined by his praise.",
-        "Though you grind a fool in a mortar with a pestle along with grain,",
-        "yet his foolishness will not be removed from him.",
+        "Don’t brag about tomorrow,",
+        "for you don’t know what a day will give birth to.",
+        "Let a stranger praise you, and not your own mouth;",
+        "a foreigner, and not your own lips.",
+        "A stone is heavy and sand is a load,",
+        "but a fool’s aggravation weighs more than both.",
+        "Fury is cruel and anger is a flood,",
+        "but who can stand up in front of jealousy?",
+        "Reproof out in the open is better",
+        "than love kept hidden.",
+        "You can count on the wounds a friend gives,",
+        "but an enemy’s kisses come by the armful.",
+        "A full belly turns up its nose at honey from the comb,",
+        "but to a hungry one even the bitter tastes sweet.",
+        "Like a bird that wanders off from its nest",
+        "is a man who wanders off from his home.",
+        "Oil and incense make the heart glad,",
+        "and so does the sweetness of a friend’s heartfelt counsel.",
+        "Don’t walk away from your friend or your father’s friend,",
+        "and don’t go to your brother’s house on the day of your disaster.",
+        "A neighbor close by is better than a brother far away.",
+        "Be wise, my son, and make my heart glad,",
+        "so that I’ll have an answer for the one who taunts me.",
+        "A man with good sense sees trouble coming and hides,",
+        "but the simple walk right on and pay for it.",
+        "Take his garment, since he has put up security for a stranger;",
+        "take it as his pledge, since he did it for a foreign woman.",
+        "Whoever blesses his neighbor at the top of his voice, early in the morning,",
+        "will have it counted as a curse.",
+        "A leak dripping and dripping on a rainy day",
+        "and a quarreling wife are just alike.",
+        "Trying to hold her in is trying to hold in the wind,",
+        "or to grab oil in your right hand.",
+        "Iron sharpens iron,",
+        "and one man sharpens the face of his friend.",
+        "Whoever looks after the fig tree will eat its fruit,",
+        "and whoever watches over his master will be honored.",
+        "As water gives back a face to a face,",
+        "so a man’s heart gives back the man.",
+        "Sheol and Abaddon are never full,",
+        "and the eyes of people are never full.",
+        "There’s a melting pot for silver and a furnace for gold,",
+        "and a man is tested by the praise he gets.",
+        "Even if you pound a fool in a mortar,",
+        "with a pestle, along with the grain,",
+        "his folly won’t come off him.",
         "The Shepherd's Heart · 27:23–27",
-        "Know well the state of your flocks,",
-        "and pay attention to your herds:",
-        "for riches are not forever,",
-        "nor does the crown endure to all generations.",
-        "The hay is removed, and the new growth appears,",
-        "the grasses of the hills are gathered in.",
-        "The lambs are for your clothing,",
-        "and the goats are the price of a field.",
-        "There will be plenty of goats’ milk for your food,",
-        "for your family’s food,",
-        "and for the nourishment of your servant girls."
+        "Know well how your flocks are looking,",
+        "and set your heart on your herds,",
+        "for riches don’t last forever,",
+        "and a crown doesn’t pass down for all generations.",
+        "When the hay is gone and the new grass shows,",
+        "and the greens of the hills are gathered in,",
+        "the lambs will clothe you,",
+        "and the goats will be the price of a field,",
+        "and there will be goats’ milk enough for your bread,",
+        "for the bread of your household,",
+        "and to keep your young women alive."
        ],
        "kinds": [
         "heading",
-        "poetry",
-        "poetry",
-        "poetry",
-        "poetry",
         "poetry",
         "poetry",
         "poetry",
@@ -55156,69 +55428,207 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         22,
+         0,
+         11
+        ],
+        [
+         24,
+         0,
+         12
+        ],
+        [
+         26,
+         0,
+         13
+        ],
+        [
+         28,
+         0,
+         14
+        ],
+        [
+         30,
+         0,
+         15
+        ],
+        [
+         32,
+         0,
+         16
+        ],
+        [
+         34,
+         0,
+         17
+        ],
+        [
+         36,
+         0,
+         18
+        ],
+        [
+         38,
+         0,
+         19
+        ],
+        [
+         40,
+         0,
+         20
+        ],
+        [
+         42,
+         0,
+         21
+        ],
+        [
+         44,
+         0,
+         22
+        ],
+        [
+         48,
+         0,
+         23
+        ],
+        [
+         50,
+         0,
+         24
+        ],
+        [
+         52,
+         0,
+         25
+        ],
+        [
+         54,
+         0,
+         26
+        ],
+        [
+         56,
+         0,
+         27
+        ]
        ]
       },
       {
        "number": 28,
        "paragraphs": [
         "Justice, Poverty, and the Upright Life · 28:1–28",
-        "The wicked flee when no one pursues;",
-        "but the righteous are as bold as a lion.",
-        "In rebellion, a land has many rulers,",
-        "but order is maintained by a man of understanding and knowledge.",
-        "A needy man who oppresses the poor",
-        "is like a driving rain which leaves no crops.",
-        "Those who forsake the law praise the wicked;",
-        "but those who keep the law contend with them.",
-        "Evil men don’t understand justice;",
-        "but those who seek YHWH understand it fully.",
-        "Better is the poor who walks in his integrity,",
-        "than he who is perverse in his ways, and he is rich.",
-        "Whoever keeps the law is a wise son;",
-        "but he who is a companion of gluttons shames his father.",
-        "He who increases his wealth by excessive interest",
-        "gathers it for one who has pity on the poor.",
-        "He who turns away his ear from hearing the law,",
-        "even his prayer is an abomination.",
-        "Whoever causes the upright to go astray in an evil way,",
-        "he will fall into his own trap;",
+        "The wicked run when no one is chasing them,",
+        "but the righteous are as sure of themselves as a young lion.",
+        "When a land goes astray, it gets ruler after ruler,",
+        "but with a man of understanding and knowledge, things last.",
+        "A poor man who oppresses the poor",
+        "is a rain that washes everything away and leaves no bread.",
+        "Those who walk away from the Torah praise the wicked,",
+        "but those who keep the Torah fight them.",
+        "Evil men don’t understand justice,",
+        "but those who seek YHWH understand it all.",
+        "Better to be poor and walk in integrity",
+        "than to be crooked in your ways and rich.",
+        "Whoever keeps the Torah is a son with understanding,",
+        "but the friend of gluttons shames his father.",
+        "Whoever grows his wealth by interest and by profit",
+        "is gathering it for someone who will be kind to the poor.",
+        "Whoever turns his ear away from hearing the Torah,",
+        "even his prayer is disgusting.",
+        "Whoever leads the upright astray onto an evil road",
+        "will fall into his own pit,",
         "but the blameless will inherit good.",
-        "The rich man is wise in his own eyes;",
-        "but the poor who has understanding sees through him.",
-        "When the righteous triumph, there is great glory;",
-        "but when the wicked rise, men hide themselves.",
-        "He who conceals his sins doesn’t prosper,",
-        "but whoever confesses and renounces them finds mercy.",
-        "Blessed is the man who always fears;",
-        "but one who hardens his heart falls into trouble.",
-        "As a roaring lion or a charging bear,",
-        "so is a wicked ruler over helpless people.",
-        "A tyrannical ruler lacks judgment.",
-        "One who hates ill-gotten gain will have long days.",
-        "A man who is tormented by life blood will be a fugitive until death;",
-        "no one will support him.",
-        "Whoever walks blamelessly is kept safe;",
-        "but one with perverse ways will fall suddenly.",
-        "One who works his land will have an abundance of food;",
-        "but one who chases fantasies will have his fill of poverty.",
-        "A faithful man is rich with blessings;",
-        "but one who is eager to be rich will not go unpunished.",
-        "To show partiality is not good;",
-        "yet a man will do wrong for a piece of bread.",
-        "A stingy man hurries after riches,",
-        "and doesn’t know that poverty waits for him.",
-        "One who rebukes a man will afterward find more favor",
-        "than one who flatters with the tongue.",
-        "Whoever robs his father or his mother, and says, “It’s not wrong.”",
-        "He is a partner with a destroyer.",
-        "One who is greedy stirs up strife;",
-        "but one who trusts in YHWH will prosper.",
-        "One who trusts in himself is a fool;",
-        "but one who walks in wisdom is kept safe.",
-        "One who gives to the poor has no lack;",
-        "but one who closes his eyes will have many curses.",
-        "When the wicked rise, men hide themselves;",
-        "but when they perish, the righteous thrive."
+        "A rich man is wise in his own eyes,",
+        "but a poor man who understands sees right through him.",
+        "When the righteous triumph, there is great glory,",
+        "but when the wicked rise up, people go into hiding.",
+        "Whoever covers up his wrongs won’t prosper,",
+        "but whoever owns them and leaves them will find mercy.",
+        "Oh, how happy is the one who always stands in awe,",
+        "but whoever hardens his heart will fall into trouble.",
+        "A roaring lion and a prowling bear:",
+        "that is a wicked ruler over a poor people.",
+        "A leader with no understanding is a great oppressor,",
+        "but whoever hates ill-gotten gain will lengthen his days.",
+        "A man weighed down with someone’s lifeblood",
+        "will run for the Pit; let no one hold him back.",
+        "Whoever walks blameless will be rescued,",
+        "but whoever is crooked in his ways will fall all at once.",
+        "Work your own ground and you’ll have bread to spare,",
+        "but chase after empty things and you’ll have poverty to spare.",
+        "A faithful man will have blessings in plenty,",
+        "but whoever is in a rush to get rich won’t go unpunished.",
+        "Playing favorites is no good,",
+        "and yet for a crust of bread a man will do wrong.",
+        "A man with a stingy eye scrambles after wealth",
+        "and doesn’t know that want is coming for him.",
+        "Whoever reproves a man will find more favor in the end",
+        "than one who flatters with his tongue.",
+        "Whoever robs his father or his mother",
+        "and says, “That’s no wrong,”",
+        "is a partner to a man who wrecks things.",
+        "A greedy soul stirs up a fight,",
+        "but whoever trusts in YHWH will grow fat.",
+        "Whoever trusts in his own heart is a fool,",
+        "but whoever walks in wisdom will get away safe.",
+        "Whoever gives to the poor will never be in need,",
+        "but whoever hides his eyes will get curse after curse.",
+        "When the wicked rise up, people hide,",
+        "but when they perish, the righteous multiply."
        ],
        "kinds": [
         "heading",
@@ -55278,67 +55688,210 @@
         "poetry",
         "poetry",
         "poetry",
+        "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         22,
+         0,
+         11
+        ],
+        [
+         24,
+         0,
+         12
+        ],
+        [
+         26,
+         0,
+         13
+        ],
+        [
+         28,
+         0,
+         14
+        ],
+        [
+         30,
+         0,
+         15
+        ],
+        [
+         32,
+         0,
+         16
+        ],
+        [
+         34,
+         0,
+         17
+        ],
+        [
+         36,
+         0,
+         18
+        ],
+        [
+         38,
+         0,
+         19
+        ],
+        [
+         40,
+         0,
+         20
+        ],
+        [
+         42,
+         0,
+         21
+        ],
+        [
+         44,
+         0,
+         22
+        ],
+        [
+         46,
+         0,
+         23
+        ],
+        [
+         48,
+         0,
+         24
+        ],
+        [
+         51,
+         0,
+         25
+        ],
+        [
+         53,
+         0,
+         26
+        ],
+        [
+         55,
+         0,
+         27
+        ],
+        [
+         57,
+         0,
+         28
+        ]
        ]
       },
       {
        "number": 29,
        "paragraphs": [
         "Leadership, Justice, and the Fear of the Lord · 29:1–27",
-        "He who is often rebuked and stiffens his neck",
-        "will be destroyed suddenly, with no remedy.",
-        "When the righteous thrive, the people rejoice;",
-        "but when the wicked rule, the people groan.",
-        "Whoever loves wisdom brings joy to his father;",
-        "but a companion of prostitutes squanders his wealth.",
-        "The king by justice makes the land stable,",
-        "but he who takes bribes tears it down.",
+        "A man who has been reproved again and again and still stiffens his neck",
+        "will be shattered in a moment, and nothing will heal him.",
+        "When the righteous multiply, the people are glad,",
+        "but under a wicked ruler the people groan.",
+        "A man who loves wisdom makes his father glad,",
+        "but whoever keeps company with prostitutes wastes his wealth.",
+        "A king gives a land a firm footing by justice,",
+        "but a man who demands gifts tears it down.",
         "A man who flatters his neighbor",
-        "spreads a net for his feet.",
-        "An evil man is snared by his sin,",
-        "but the righteous can sing and be glad.",
-        "The righteous care about justice for the poor.",
-        "The wicked aren’t concerned about knowledge.",
-        "Mockers stir up a city,",
-        "but wise men turn away anger.",
-        "If a wise man goes to court with a foolish man,",
-        "the fool rages or scoffs, and there is no peace.",
-        "The bloodthirsty hate a man of integrity;",
-        "and they seek the life of the upright.",
-        "A fool vents all of his anger,",
-        "but a wise man brings himself under control.",
-        "If a ruler listens to lies,",
-        "all of his officials are wicked.",
-        "The poor man and the oppressor have this in common:",
-        "YHWH gives sight to the eyes of both.",
-        "The king who fairly judges the poor,",
-        "his throne will be established forever.",
-        "The rod of correction gives wisdom,",
-        "but a child left to himself causes shame to his mother.",
-        "When the wicked increase, sin increases;",
-        "but the righteous will see their downfall.",
-        "Correct your son, and he will give you peace;",
-        "yes, he will bring delight to your soul.",
-        "Where there is no revelation, the people cast off restraint;",
-        "but one who keeps the law is blessed.",
-        "A servant can’t be corrected by words.",
-        "Though he understands, yet he will not respond.",
-        "Do you see a man who is hasty in his words?",
-        "There is more hope for a fool than for him.",
-        "He who pampers his servant from youth",
-        "will have him become a son in the end.",
-        "An angry man stirs up strife,",
-        "and a wrathful man abounds in sin.",
-        "A man’s pride brings him low,",
-        "but one of lowly spirit gains honor.",
-        "Whoever is an accomplice of a thief is an enemy of his own soul.",
-        "He takes an oath, but dares not testify.",
-        "The fear of man proves to be a snare,",
-        "but whoever puts his trust in YHWH is kept safe.",
-        "Many seek the ruler’s favor,",
+        "is spreading a net for his feet.",
+        "An evil man is snared by his own wrongdoing,",
+        "but the righteous sings and is glad.",
+        "The righteous knows the case of the poor;",
+        "the wicked doesn’t understand such knowledge.",
+        "Scorners set a town on fire,",
+        "but the wise turn anger away.",
+        "When a wise man goes to court with a fool,",
+        "the fool rages or laughs, and there is no rest.",
+        "Men of blood hate the one who is whole,",
+        "and as for the upright, they are out for his life.",
+        "A fool lets out all his temper,",
+        "but a wise man holds it back and calms it.",
+        "If a ruler pays attention to lies,",
+        "all his officials turn wicked.",
+        "The poor man and the oppressor meet each other on the road;",
+        "YHWH gives light to the eyes of them both.",
+        "A king who judges the poor faithfully,",
+        "his throne will stand firm forever.",
+        "The rod and reproof give wisdom,",
+        "but a boy left to himself shames his mother.",
+        "When the wicked multiply, wrongdoing multiplies,",
+        "but the righteous will watch them fall.",
+        "Discipline your son, and he will give you rest;",
+        "he will bring delight to your soul.",
+        "Where there is no vision, the people run wild,",
+        "but whoever keeps the Torah, oh, how happy he is!",
+        "A servant won’t be disciplined by words alone;",
+        "he may understand, but he won’t answer.",
+        "Do you see a man who rushes into words?",
+        "A fool has more hope than he does.",
+        "Whoever pampers his servant from a boy",
+        "will find him ungrateful in the end.",
+        "An angry man stirs up a fight,",
+        "and a hothead is full of wrongdoing.",
+        "A man’s pride will bring him low,",
+        "but the lowly in spirit will lay hold of honor.",
+        "Whoever goes shares with a thief hates his own soul;",
+        "he hears the curse and tells nothing.",
+        "Trembling before people sets a snare,",
+        "but whoever trusts in YHWH is lifted out of reach.",
+        "Many seek a ruler’s face,",
         "but a man’s justice comes from YHWH.",
-        "A dishonest man detests the righteous,",
-        "and the upright in their ways detest the wicked."
+        "An unjust man is disgusting to the righteous,",
+        "and the one whose road is straight is disgusting to the wicked."
        ],
        "kinds": [
         "heading",
@@ -55396,6 +55949,143 @@
         "poetry",
         "poetry",
         "poetry"
+       ],
+       "verses": [
+        [
+         1,
+         0,
+         1
+        ],
+        [
+         3,
+         0,
+         2
+        ],
+        [
+         5,
+         0,
+         3
+        ],
+        [
+         7,
+         0,
+         4
+        ],
+        [
+         9,
+         0,
+         5
+        ],
+        [
+         11,
+         0,
+         6
+        ],
+        [
+         13,
+         0,
+         7
+        ],
+        [
+         15,
+         0,
+         8
+        ],
+        [
+         17,
+         0,
+         9
+        ],
+        [
+         19,
+         0,
+         10
+        ],
+        [
+         21,
+         0,
+         11
+        ],
+        [
+         23,
+         0,
+         12
+        ],
+        [
+         25,
+         0,
+         13
+        ],
+        [
+         27,
+         0,
+         14
+        ],
+        [
+         29,
+         0,
+         15
+        ],
+        [
+         31,
+         0,
+         16
+        ],
+        [
+         33,
+         0,
+         17
+        ],
+        [
+         35,
+         0,
+         18
+        ],
+        [
+         37,
+         0,
+         19
+        ],
+        [
+         39,
+         0,
+         20
+        ],
+        [
+         41,
+         0,
+         21
+        ],
+        [
+         43,
+         0,
+         22
+        ],
+        [
+         45,
+         0,
+         23
+        ],
+        [
+         47,
+         0,
+         24
+        ],
+        [
+         49,
+         0,
+         25
+        ],
+        [
+         51,
+         0,
+         26
+        ],
+        [
+         53,
+         0,
+         27
+        ]
        ]
       },
       {
