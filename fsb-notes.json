@@ -25608,7 +25608,7 @@
      "v": "2:2",
      "original": "degel — standard, banner",
      "rendering": "The people of Israel are to camp each man by his own standard, under the banners of their fathers’ houses",
-     "why": "Degel appears fourteen times in this chapter — more densely than anywhere else in the Hebrew Bible. The word carries military precision but also belonging: each tribe has its own visible degel, its own identity within the whole. The wilderness nation is ordered, not a mob."
+     "why": "Degel runs all through this chapter, marking each camp in turn. The word carries military precision but also belonging: each tribe has its own visible degel, its own identity within the whole. The wilderness nation is ordered, not a mob."
     },
     {
      "v": "2:17",
@@ -25652,13 +25652,13 @@
      "v": "4:6",
      "original": "tachash — identity uncertain",
      "rendering": "They will put a covering of fine leather over it, spread a cloth all of blue on top, and slide its poles in.",
-     "why": "Tachash appears only in Exodus and Numbers, always as a covering material for the tabernacle. Its identity is genuinely disputed: the LXX reads ‘violet/hyacinth skins,’ suggesting a sea creature; proposals include dugong, dolphin, or an otherwise unattested Levantine animal. This rendering chooses ‘fine leather’ for clarity, but the word is a small, unresolved mystery in the text."
+     "why": "Tachash appears only in Exodus and Numbers, always as a covering material for the tabernacle. Its identity is genuinely disputed: the LXX reads ‘violet/hyacinth skins,’ a color rather than an animal; proposals include dugong, dolphin, or an otherwise unattested Levantine animal. This rendering chooses ‘fine leather’ for clarity, but the word is a small, unresolved mystery in the text."
     },
     {
      "v": "4:15 / 4:47",
      "original": "masaʼ — burden, load, what is lifted",
      "rendering": "These are the things in the Tent of Meeting that the sons of Kohath lift and carry",
-     "why": "Masaʼ (from nasaʼ — to lift, to carry, to bear) is the same root used of YHWH bearing Israel through the wilderness. The Levites’ carrying is not mere labor; it is a vocation of lifting what is holy. The word appears seven times in this chapter alone."
+     "why": "Masaʼ (from nasaʼ — to lift, to carry, to bear) is the same root used of YHWH bearing Israel through the wilderness. The Levites’ carrying is not mere labor; it is a vocation of lifting what is holy."
     }
    ]
   },
@@ -25709,7 +25709,7 @@
      "v": "1",
      "original": "kallot Moshe",
      "rendering": "On the day Moses finishes setting up the tabernacle, he anoints it and makes it holy, with all its furnishings",
-     "why": "Kallot = infinitive of kalah (to complete). The same root gives us kallah (bride); rabbinic tradition reads the tabernacle’s consecration as a wedding between God and Israel. Completion and covenant are encoded in a single word."
+     "why": "Kallot = infinitive of kalah (to complete). It sounds like kallah (bride), and rabbinic tradition reads the tabernacle’s consecration as a wedding between God and Israel. Completion and covenant are encoded in a single word."
     },
     {
      "v": "13",
@@ -25734,7 +25734,7 @@
      "v": "4",
      "original": "miqshah",
      "rendering": "And here is the making of the lampstand: hammered work of gold, hammered out from its base to its flowers, all of one piece",
-     "why": "From naqash (to hammer/beat). The lampstand is beaten from a single ingot—not assembled from pieces. The singularity of its making mirrors the singularity of the light it carries. Same term at Exod 25:31 and 37:17."
+     "why": "Hammered or beaten work (its root is uncertain; it is not from naqash). The lampstand is beaten from a single ingot—not assembled from pieces. The singularity of its making mirrors the singularity of the light it carries. Same term at Exod 25:31 and 37:17."
     },
     {
      "v": "16",
@@ -25760,6 +25760,12 @@
      "original": "pesach sheni",
      "rendering": "In the second month, on the fourteenth day, at twilight, they are to keep it",
      "why": "A provision unique in biblical law: a makeup date for those unable to keep the festival through no fault of their own. No other festival receives this accommodation. The law stretches toward human circumstance without dissolving its demands."
+    },
+    {
+     "v": "12",
+     "original": "ve’etsem lo yishberu-vo",
+     "rendering": "They must leave none of it until morning, and they must not break any of its bones. They are to keep it by the whole rule for the Passover.",
+     "why": "“They must not break any of its bones” (also Exod 12:46). John sees this fulfilled at the cross: the soldiers break the legs of the men crucified with Jesus, but not his, “so that the scripture would be fulfilled: Not one of his bones will be broken” (John 19:36)."
     },
     {
      "v": "15",
@@ -25822,6 +25828,12 @@
      "original": "hinnam",
      "rendering": "Remember the fish we used to eat in Egypt, for nothing! And the cucumbers, the melons, the leeks, the onions and the garlic!",
      "why": "Literally \"without payment / for nothing.\" The Israelites’ memory of Egypt is selective—the fish was free; the slavery was not recalled. Hinnam is also the word for \"without cause\" in Job 1:9 and 2:3. Memory shaped by desire omits what it cannot bear."
+    },
+    {
+     "v": "29",
+     "original": "umi yitten kol-am YHWH nevi’im",
+     "rendering": "But Moses says to him, “Are you jealous on my account? If only all YHWH’s people were prophets, if only YHWH would put his Spirit on them!”",
+     "why": "“If only all YHWH’s people were prophets!” Joshua wants the two in the camp stopped; Moses wishes the gift on everyone. Joel turns the wish into a promise: “I will pour out my Spirit on all flesh” (Joel 2:28). Peter announces it kept at Pentecost (Acts 2:17)."
     }
    ]
   },
@@ -25837,10 +25849,16 @@
      "why": "Anav (humble/meek) comes from a root meaning low or afflicted. Moses’ humility is stated as narrative fact by an outside voice—not self-assessed. The aside is widely understood as a later editorial note defending Moses’ silence. Greatness here is measured by what one does not claim."
     },
     {
+     "v": "7",
+     "original": "bekhol-beti ne’eman hu",
+     "rendering": "Not so my servant Moses. In all my house he is faithful.",
+     "why": "“In all my house he is faithful.” Hebrews builds on this verse: Moses was faithful in God’s house as a servant; Christ is faithful over it as a son (Heb 3:2–6). Ne’eman, faithful, is from the root of amen: Moses is someone God can lean his whole weight on."
+    },
+    {
      "v": "8",
      "original": "peh el-peh / utemunat YHWH yabit",
      "rendering": "With him I speak mouth to mouth, plainly and not in riddles, and he looks on the very form of YHWH",
-     "why": "The most intimate divine communication in the Torah. Temunat YHWH (the form/likeness of the LORD) shares a root with tzelem in Gen 1:26 (image of God). Moses sees not a vision or a dream but the very shape of the divine presence. The contrast with Miriam and Aaron’s mode of prophecy is absolute."
+     "why": "The most intimate divine communication in the Torah. Temunat YHWH (the form/likeness of YHWH) uses temunah, the word the second commandment forbids carving (Exod 20:4). Moses sees not a vision or a dream but the very shape of the divine presence. The contrast with Miriam and Aaron’s mode of prophecy is absolute."
     },
     {
      "v": "13",
@@ -25893,6 +25911,18 @@
      "why": "Moses quotes God’s own self-disclosure from Exod 34:6–7—the divine attributes revealed after the golden calf—back to God as grounds for mercy. The most audacious intercession in Torah: using God’s character against God’s anger. The strategy works (v.20): God grants the pardon."
     },
     {
+     "v": "21",
+     "original": "veyimmale khevod-YHWH et-kol-ha’arets",
+     "rendering": "But as I live, and as YHWH’s glory will fill all the earth,",
+     "why": "Even in the judgment on the scouts’ generation, God swears by a larger hope: his glory will fill all the earth. The prophets take it up: “The earth will be filled with the knowledge of the glory of YHWH, as the waters cover the sea” (Hab 2:14; Isa 11:9)."
+    },
+    {
+     "v": "34",
+     "original": "yom lashanah",
+     "rendering": "By the number of days you scouted out the land, forty days, a year for each day, you will carry your guilt forty years, and you will find out what my opposition means.",
+     "why": "Forty days of scouting become forty years of wandering, “a year for each day.” The generation that refused the land will die in the wilderness, and their children will enter it. Ezekiel later lies on his side for days that stand for years of Israel’s guilt (Ezek 4:6)."
+    },
+    {
      "v": "44",
      "original": "vaya'apilu la'alot",
      "rendering": "But they climb on regardless, overstepping, to the top of the hill country",
@@ -25937,6 +25967,12 @@
      "why": "Korah quotes the correct theology of Exod 19:6 (\"a kingdom of priests, a holy nation\") but weaponizes it to abolish rather than extend the covenant’s structures. The premise is true; the conclusion is fatal. Correct doctrine deployed for self-promotion becomes the instrument of its own refutation."
     },
     {
+     "v": "5",
+     "original": "veyoda YHWH et-asher-lo",
+     "rendering": "Then he says to Korah and all his band, “In the morning YHWH will make known who is his, and who is holy, and he will bring that one near to himself. The one he chooses, he will bring near to himself.",
+     "why": "The Hebrew says “YHWH will make known who is his.” The Greek translators read the same letters as “God knows those who are his.” Paul quotes the Greek as the seal on God’s firm foundation: “The Lord knows those who are his” (2 Tim 2:19). The Fireside follows the Hebrew."
+    },
+    {
      "v": "33",
      "original": "vayyerdu chayyim she'olah",
      "rendering": "So down they go, alive, into Sheol, they and everything that is theirs. The earth closes over them",
@@ -25957,7 +25993,7 @@
    "notes": [
     {
      "v": "8",
-     "original": "vayifrach perach vayatses tzitz vayigmol sheqedim",
+     "original": "vayyotse ferach vayyatsets tsits vayyigmol sheqedim",
      "rendering": "It has put out buds, burst into blossom and ripened almonds",
      "why": "Three distinct botanical stages in a single night: bud, blossom, ripened fruit. Hebrew uses three different words (parach, tzitz, gamal) to mark each stage. The almond (shaqed) is also the \"watching tree\" (shoqed)—the same wordplay God uses with Jeremiah (Jer 1:11–12). Aaron’s selection is confirmed by the tree of divine vigilance."
     },
@@ -26003,7 +26039,7 @@
      "v": "2",
      "original": "parah adumah",
      "rendering": "This is the rule of the Torah that YHWH has commanded. Have the people of Israel bring you a red heifer",
-     "why": "Parah = cow/heifer; adumah = red/reddish (from dam = blood). The color links the animal to both blood and earth (adamah). The heifer must never have been yoked—it must be wholly unconsecrated to human use before being consecrated to divine use. Purity requires a creature that has never served anything lesser."
+     "why": "Parah = cow/heifer; adumah = red/reddish (it sounds like dam, blood). The color links the animal to both blood and earth (adamah). The heifer must never have been yoked—it must be wholly unconsecrated to human use before being consecrated to divine use. Purity requires a creature that has never served anything lesser."
     },
     {
      "v": "9",
@@ -26028,7 +26064,7 @@
      "v": "1",
      "original": "vatamot sham Miryam",
      "rendering": "There Miriam dies, and there she is buried",
-     "why": "One Hebrew clause, no lamentation, no mourning period recorded. The woman who led Israel in song at the sea (Exod 15), who watched over the infant Moses (Exod 2), who was healed of her leprosy through Moses’ prayer (ch.12)—receives a single sentence. The silence is as theologically charged as anything spoken around it."
+     "why": "One Hebrew clause, no lamentation, no mourning period recorded. The woman who led Israel in song at the sea (Exod 15), who watched over the infant Moses (Exod 2), who was healed of her skin disease through Moses’ prayer (ch.12)—receives a single sentence. The silence is as theologically charged as anything spoken around it."
     },
     {
      "v": "8",
@@ -26053,7 +26089,13 @@
      "v": "9",
      "original": "nachash nechoshet",
      "rendering": "So Moses makes a snake of bronze (in Hebrew the two words sound alike, nachash and nechoshet) and sets it up on the pole",
-     "why": "Nachash = snake; nechoshet = bronze/copper. The two words share a root. The thing that kills and the thing made to heal share the same sound—intentional wordplay embedding the paradox in the name. The cure is not an escape from danger but a confrontation with its image. John 3:14 draws the line forward to the crucifixion."
+     "why": "Nachash = snake; nechoshet = bronze/copper. The two words sound alike, as the text itself points out. The thing that kills and the thing made to heal share the same sound—intentional wordplay embedding the paradox in the name. The cure is not an escape from danger but a confrontation with its image. John 3:14 draws the line forward to the crucifixion."
+    },
+    {
+     "v": "14",
+     "original": "sefer milchamot YHWH",
+     "rendering": "That is why the Book of the Wars of YHWH says: Waheb in Suphah, and the gorges, the Arnon,",
+     "why": "“The Book of the Wars of YHWH” is quoted here and nowhere else. It is lost. Like the Book of Jashar (Josh 10:13; 2 Sam 1:18), it shows that Israel’s writers drew on older songs and records. The fragment that survives is a list of places, set as poetry."
     },
     {
      "v": "17",
@@ -26074,6 +26116,12 @@
     "Chapter 22 is one of the strangest in the Torah: a professional diviner who hears God, a donkey who sees an angel the seer cannot see, and a king who believes curses can be commissioned like merchandise. Three terms expose the chapter’s comedy and its theology."
    ],
    "notes": [
+    {
+     "v": "22",
+     "original": "lesatan lo",
+     "rendering": "But God’s anger blazes because he is going, and the messenger of YHWH takes his stand in the road as an adversary against him. There goes Balaam on his donkey, his two servants with him.",
+     "why": "The first time the word satan appears in the Bible, and it is the messenger of YHWH who is the “adversary,” blocking Balaam’s road. Satan means one who opposes. Only later does it become a name. Here the one standing in the way is on God’s side."
+    },
     {
      "v": "28",
      "original": "vayiftach YHWH et-pi ha'aton",
@@ -26116,6 +26164,12 @@
      "original": "ki lo-nachash b'Ya'aqov",
      "rendering": "There is no omen against Jacob, no divination against Israel",
      "why": "Nachash (divination/omen) echoes nachash (serpent) from ch.21 and nechoshet (bronze) from the serpent’s healing image. The word that named the killing snake and the instrument of salvation now names the futility of Balak’s entire enterprise. Every tool he’s brought to destroy Israel shares a root with the thing that saves it."
+    },
+    {
+     "v": "23",
+     "original": "mah-pa’al El",
+     "rendering": "There is no omen against Jacob, no divination against Israel. Now they will say of Jacob and of Israel, “What God has wrought!”",
+     "why": "“What God has wrought!” The KJV wording, kept here. In 1844 Samuel Morse sent these words from Washington to Baltimore as the first official message by electric telegraph. In Balaam’s oracle they are the world’s astonished response to what God has done for Israel."
     }
    ]
   },
@@ -26150,6 +26204,12 @@
    ],
    "notes": [
     {
+     "v": "9",
+     "original": "arba’ah ve’esrim elef",
+     "rendering": "Those who died in the plague come to twenty-four thousand.",
+     "why": "The Hebrew counts 24,000 dead in the plague at Peor. Paul, warning the Corinthians, says “twenty-three thousand fell in one day” (1 Cor 10:8). He may be counting only those who died in a single day, or quoting from memory. The Fireside keeps the Hebrew, and Paul’s number stays in Paul."
+    },
+    {
      "v": "11",
      "original": "qin'at YHWH",
      "rendering": "because he was jealous with my jealousy among them",
@@ -26178,7 +26238,7 @@
      "v": "11",
      "original": "uvnei Qorach lo metu",
      "rendering": "But the sons of Korah did not die.",
-     "why": "A parenthetical that reshapes the legacy of chapter 16. Despite their father’s rebellion and the earth that swallowed his household, the sons survive. The Psalms of the Sons of Korah (Ps 42–49, 84–85, 87–88) bear their name—the rebel’s lineage becomes the voice of Israel’s worship. Judgment does not consume the next generation."
+     "why": "A parenthetical that reshapes the legacy of chapter 16. Despite their father’s rebellion and the earth that swallowed his household, the sons survive. The Psalms of the Sons of Korah (Ps 42; 44–49; 84–85; 87–88) bear their name—the rebel’s lineage becomes the voice of Israel’s worship. Judgment does not consume the next generation."
     },
     {
      "v": "33",
@@ -26259,7 +26319,7 @@
      "v": "7",
      "original": "ve'initem et nafshoteikhem",
      "rendering": "You must humble your souls",
-     "why": "The only fasting prescribed by this phrase in the entire Torah. Anah = to humble/afflict—the same root used for Israel’s affliction in Egypt (Exod 1:11). Yom Kippur calls Israel to choose for one day the humility Egypt imposed for generations. Self-chosen affliction reverses the history of forced affliction."
+     "why": "The phrase Leviticus also uses for this day (Lev 16:29, 31; 23:27, 32). Anah = to humble/afflict—the same root used for Israel’s affliction in Egypt (Exod 1:11). Yom Kippur calls Israel to choose for one day the humility Egypt imposed for generations. Self-chosen affliction reverses the history of forced affliction."
     },
     {
      "v": "13–34",
@@ -26403,13 +26463,13 @@
      "v": "12",
      "original": "ir miqlatekhem",
      "rendering": "The towns will be your refuge from the avenger, so that the killer doesn’t die before he stands before the community for judgment.",
-     "why": "Miqlat = refuge/asylum, from the root qalat (to absorb/receive). The city receives the person; they are held, not imprisoned, awaiting judgment. The institution creates a legal pause between act and verdict—a space where the difference between murder and manslaughter can be determined. No comparable institution existed in the ancient Near East."
+     "why": "Miqlat = refuge/asylum, from the root qalat (to absorb/receive). The city receives the person; they are held, not imprisoned, awaiting judgment. The institution creates a legal pause between act and verdict—a space where the difference between murder and manslaughter can be determined."
     },
     {
      "v": "25",
      "original": "ad mot hakohen hagadol",
      "rendering": "There he will live until the high priest dies, the one anointed with the holy oil",
-     "why": "No ransom, no payment—only time and a death releases the manslayer. The high priest’s death functions as a kind of communal atonement: a life absorbs the social disruption the accidental killing caused. Rabbinic tradition (b.Mak. 11b) suggests the high priest’s mother would bring food to the city of refuge so the manslayer wouldn’t pray for her son’s death."
+     "why": "No ransom, no payment—only time and a death releases the manslayer. The high priest’s death functions as a kind of communal atonement: a life absorbs the social disruption the accidental killing caused. Rabbinic tradition (b.Mak. 11a) suggests the high priest’s mother would bring food to the city of refuge so the manslayer wouldn’t pray for her son’s death."
     },
     {
      "v": "34",
