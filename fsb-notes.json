@@ -25977,7 +25977,7 @@
      "v": "1:1",
      "original": "divrei Nechemiah ben Hachaliah — the words of Nehemiah the son of Hacaliah",
      "rendering": "The words of Nehemiah son of Hacaliah. It is the month of Chislev (the ninth month), in the twentieth year",
-     "why": "The book opens in the first person — unusual for a biblical book. Nehemiah's memoir is the earliest sustained first-person narrative in the Hebrew Bible. The memoir voice creates immediacy: we are not reading about Nehemiah but accompanying him. The dateline (Chislev, twentieth year) is Artaxerxes I, placing Nehemiah's hearing of the news in November/December 446 BCE."
+     "why": "The book opens in the first person — unusual for a biblical book. Nehemiah's memoir, with Ezra's (Ezra 7:27–9:15), is one of the few long first-person narratives in the Hebrew Bible. The memoir voice creates immediacy: we are not reading about Nehemiah but accompanying him. The dateline (Chislev, twentieth year) is Artaxerxes I, placing Nehemiah's hearing of the news in November/December 446 BCE."
     },
     {
      "v": "1:4",
@@ -26005,6 +26005,12 @@
      "why": "Between the king's question (what are you requesting?) and Nehemiah's answer (five verses of carefully negotiated request), there is one Hebrew clause: va'etpalel el Elohei hashamayim — and I prayed to the God of heaven. This is the arrow prayer: instantaneous, silent, in the presence of the king, before he speaks. Nehemiah has been praying for four months (1:1 — Chislev; 2:1 — Nisan). Now the moment comes and he prays again, in the gap between question and answer. The whole book is held in that breath."
     },
     {
+     "v": "2:10",
+     "original": "Sanballat hachoroni — Sanballat the Horonite",
+     "rendering": "When Sanballat the Horonite and Tobiah the official",
+     "why": "Sanballat is a Babylonian name, Sin-uballit, “the moon god Sin gives life.” A letter from Elephantine in Egypt, dated 407 BC, names him governor of Samaria, with sons called Delaiah and Shelemiah. Tobiah, “YHWH is good,” is an Ammonite official. These men name their children for YHWH; the quarrel is over who belongs in Jerusalem."
+    },
+    {
      "v": "2:12",
      "original": "v'ein behemah imadi ki im habehemah asher ani rochev aleiha — there is no animal with me but the one on which I ride",
      "rendering": "No animal goes with me, only the one I’m riding",
@@ -26023,6 +26029,12 @@
     "Nehemiah 3 is the builder's register — 32 verses tracing the wall repair section by section, gate by gate, family by family. Like Ezra 2's genealogy, it should not be skipped. Every name is a person who showed up. The chapter contains one of the book's quiet indictments and one of its quiet honours."
    ],
    "notes": [
+    {
+     "v": "3:1",
+     "original": "sha'ar hatsts'on — the Sheep Gate",
+     "rendering": "they build the Sheep Gate",
+     "why": "The high priest and the priests build the Sheep Gate first, near the temple, and “make it holy,” the only stretch of wall consecrated in the list. Sheep for the sacrifices came in by it. John knows it: “near the Sheep Gate” is the pool where Jesus heals a lame man (John 5:2)."
+    },
     {
      "v": "3:5",
      "original": "v'adirehim lo hevi'u tzavaram b'avodat Adoneihem — their nobles do not stoop to serve their Lord",
@@ -26043,20 +26055,32 @@
    ],
    "notes": [
     {
+     "v": "4:3",
+     "original": "im-ya'aleh shu'al — if a fox climbs on it",
+     "rendering": "if a fox climbs on it, he’ll knock their stone wall down",
+     "why": "“If a fox climbs on it, he’ll knock their stone wall down!” Tobiah’s joke has an edge. Foxes were the picture of Jerusalem in ruins: Lamentations mourns “Mount Zion, lying desolate, with foxes prowling over it” (Lam 5:18). The wall the fox will topple is meant to end the foxes’ run of the city."
+    },
+    {
      "v": "4:6",
-     "original": "ki hayah lev ha'am la'asot — for the people have a mind to work",
+     "original": "vayhi lev la'am la'asot — for the people have a mind to work",
      "rendering": "for the people’s heart is in the work",
-     "why": "Lev — heart, mind, the seat of will and intention. Lev ha'am la'asot — the heart of the people was to work (the imperfect of intention: they are set on it, committed to it). This is the book's summary of what makes the building succeed: not military force, not political leverage, but the determined orientation of ordinary people. The wall is joined to half its height before the threats begin. The people are already working when the opposition intensifies."
+     "why": "Lev — heart, mind, the seat of will and intention. Vayhi lev la'am la'asot — the people had a heart to work: they are set on it, committed to it. This is the book's summary of what makes the building succeed: not military force, not political leverage, but the determined orientation of ordinary people. The wall is joined to half its height before the threats begin. The people are already working when the opposition intensifies."
+    },
+    {
+     "v": "4:7",
+     "original": "ki-al'tah arukhah — that healing is coming",
+     "rendering": "healing is coming to Jerusalem’s walls",
+     "why": "“Healing is coming to Jerusalem’s walls.” Arukhah is new skin growing over a wound. Jeremiah asks, “Why then has no new skin grown over the wound of my dear people?” (Jer 8:22), and God promises, “I will grow new skin over you” (Jer 30:17). The wall’s gaps are wounds, and the builders are closing them."
     },
     {
      "v": "4:14",
-     "original": "ha'El hagadol v'hanora — the Lord who is great and awesome",
+     "original": "Adonai haggadol vehannora — the Lord who is great and awesome",
      "rendering": "Remember the Lord, the great one, the one to be feared",
      "why": "The speech is both theological (remember the Lord) and concrete (fight for your brothers, sons, daughters, wives, homes). Nehemiah does not offer abstract encouragement but a very specific list of what they are protecting. The combination of divine reminder and human particularity is characteristic of Nehemiah's leadership style: he does not choose between the vertical and the horizontal but holds both."
     },
     {
      "v": "4:17–18",
-     "original": "la'asot b'melachah b'yad achat ve'yad achat ochezet hashalach — each labours with one hand and holds his weapon with the other",
+     "original": "be'achat yado oseh vammelakhah ve'achat machazeqet hashshelach — each labours with one hand and holds his weapon with the other",
      "rendering": "The ones building on the wall and the ones hauling loads do the work with one hand and keep a grip on a weapon",
      "why": "The image is practical and iconic simultaneously. The building continues; it does not stop for the threat. But the threat is not ignored. The builders are armed while they work — the trumpet ready to summon everyone to any breach. Nehemiah's approach to opposition is neither aggression (go on the attack) nor paralysis (stop until it is safe) but sustained, alert, armed work. The wall gets built."
     }
@@ -26071,13 +26095,19 @@
      "v": "5:6–7",
      "original": "vayichar li me'od — I am very angry",
      "rendering": "Anger burns hot in me when I hear their outcry and these words.",
-     "why": "Vayichar li me'od — and it burns in me greatly (charah — to burn, to kindle; the idiom for anger: it burns in me). Nehemiah does not suppress the anger or redirect it immediately to prayer. He takes counsel with himself (va'imashlecha libbi — I counselled myself, I deliberated within) first — the anger is allowed to clarify before it becomes action. Then he brings charges. The anger is not a loss of control but a diagnostic response to injustice. He sees what is wrong clearly enough to be angry."
+     "why": "Vayichar li me'od — and it burns in me greatly (charah — to burn, to kindle; the idiom for anger: it burns in me). Nehemiah does not suppress the anger or redirect it immediately to prayer. He takes counsel with himself (vayyimmalekh libbi — my heart took counsel with me) first — the anger is allowed to clarify before it becomes action. Then he brings charges. The anger is not a loss of control but a diagnostic response to injustice. He sees what is wrong clearly enough to be angry."
+    },
+    {
+     "v": "5:13",
+     "original": "chotsni na'arti — I shake out the fold of my robe",
+     "rendering": "I also shake out the fold of my robe",
+     "why": "Nehemiah shakes out the fold of his robe, a curse acted out on anyone who breaks the promise: “shaken out and emptied!” The people answer “Amen!” Jesus tells his disciples to “shake its dust off your feet” at an unwelcoming town (Matt 10:14), and Paul “shakes the dust out of his clothes” at Corinth (Acts 18:6)."
     },
     {
      "v": "5:15",
      "original": "yir'at Elohim lo asiti chen — but I do not do so, because of the fear of God",
      "rendering": "But I don’t do that, because of the fear of God",
-     "why": "The fear of God (yir'at Elohim) is Nehemiah's stated reason for not exploiting the economic privileges of his position. The former governors took forty shekels of silver per day from the people; Nehemiah takes nothing. The contrast is not between the corrupt and the virtuous in general but between those whose governance is shaped by the fear of God and those whose governance is shaped by appetite. The closing prayer of v.19 (remember for my good, O my God, all that I have done for this people) is not self-congratulation but an acknowledgement that human memory is unreliable and divine memory is the only accounting that ultimately matters."
+     "why": "The fear of God (yir'at Elohim) is Nehemiah's stated reason for not exploiting the economic privileges of his position. The former governors took food and wine from the people, besides forty shekels of silver; Nehemiah does not even claim the governor's food allowance (v.14). The contrast is not between the corrupt and the virtuous in general but between those whose governance is shaped by the fear of God and those whose governance is shaped by appetite. The closing prayer of v.19 (remember for my good, O my God, all that I have done for this people) is not self-congratulation but an acknowledgement that human memory is unreliable and divine memory is the only accounting that ultimately matters."
     }
    ]
   },
@@ -26093,10 +26123,16 @@
      "why": "The four-times-repeated refusal is the chapter's structural spine. Sanballat and Geshem offer a meeting in the valley — neutral ground, they imply. Nehemiah reads it as a trap and names his reason for refusing: the work is great and I cannot come down (laredet — to go down, to descend from the height where the building is happening). The physical imagery of coming down from the wall to meet in the plain is also the theological imagery: Nehemiah will not descend from the great work to negotiate with those who want to stop it."
     },
     {
+     "v": "6:11",
+     "original": "ha'ish kamoni yivrach — should a man like me run away?",
+     "rendering": "Should such a man as I run away?",
+     "why": "“Should such a man as I run away?” Shemaiah’s offer is a trap twice over. A governor who hides is finished; Nehemiah is no priest: “any outsider who comes near must be put to death” (Num 18:7). Hiding there to save his life could cost him his life, or his name (v.13)."
+    },
+    {
      "v": "6:15–16",
      "original": "vatishalem hachomah b'chamisha v'esrim l'Elul l'chamishim ushtayim yom... vayipelu me'od b'eineihem — the wall is finished in fifty-two days... they fall greatly in their own esteem",
      "rendering": "So the wall is finished on the twenty-fifth of Elul (the sixth month), in fifty-two days...they fall a long way in their own eyes",
-     "why": "Fifty-two days for a wall that had lain in ruins for over a century. The nations' response is precise: vayipelu me'od b'eineihem — they fall greatly in their own eyes (napal — to fall; b'eineihem — in their eyes, in their own estimation). The enemies' confidence collapses not because Israel has defeated them militarily but because the wall's completion demonstrates that God is with this people. Ki min ha'Elohim ne'estah hamelachah hazot — for from God this work was accomplished. Nehemiah does not claim the credit; neither does he deflect it. The work was theirs; the accomplishment was YHWH's."
+     "why": "Fifty-two days for a wall that had lain in ruins for over a century. The nations' response is precise: vayipelu me'od b'eineihem — they fall greatly in their own eyes (napal — to fall; b'eineihem — in their eyes, in their own estimation). The enemies' confidence collapses not because Israel has defeated them militarily but because the wall's completion demonstrates that God is with this people. Ki me'et Eloheinu ne'estah hammelakhah hazzot — for this work was done by our God. Nehemiah does not claim the credit; neither does he deflect it. The work was theirs; the accomplishment was YHWH's."
     }
    ]
   },
@@ -26113,9 +26149,15 @@
     },
     {
      "v": "7:64–65",
-     "original": "mevuqashim b'register — they seek their registration but it is not found",
+     "original": "elleh biqshu khetavam hammityachsim velo nimtsa — they seek their registration but it is not found",
      "rendering": "These look for their entry among those enrolled by family record, but it is nowhere to be found",
      "why": "The same genealogical crisis as Ezra 2:62–63: priestly families unable to document their ancestry, suspended from priestly duties. The repetition of this detail in both registers is deliberate: the problem has not been resolved in the years between Zerubbabel's return and Nehemiah's. The Urim and Thummim are again named as the divine instrument of adjudication. Some questions, the text implies, can only be answered by God."
+    },
+    {
+     "v": "7:69",
+     "original": "gemallim — camels (no verse 7:68 in the Hebrew)",
+     "rendering": "Camels, four hundred and thirty-five",
+     "why": "Most English Bibles have a verse 7:68 here: “Their horses were seven hundred thirty-six; their mules, two hundred forty-five.” It is copied from Ezra’s list (Ezra 2:66) and is missing from the Hebrew. The Fireside follows the Hebrew, so chapter 7 has no verse 68, and the count goes straight to the camels."
     }
    ]
   },
@@ -26128,7 +26170,7 @@
      "v": "8:3",
      "original": "v'oznei kol ha'am el sefer haTorah — the ears of all the people are attentive to the Book of the Law",
      "rendering": "and every ear in the crowd is turned toward the book of the Torah",
-     "why": "Oznei — ears (from ozen — ear, the organ of reception). The image is of active, directed listening: the ears are attentive (the niphal participle — turned toward, pricked up). From early morning until midday, standing. This is not passive hearing but the sustained, physical effort of communal reception. The assembly stands when the book is opened (v.5) — the honour given to the word before a word is read."
+     "why": "Oznei — ears (from ozen — ear, the organ of reception). The image is of active, directed listening: the ears are turned toward the book (the Hebrew has no verb here, only the ears of all the people toward the book of the Torah). From early morning until midday, standing. This is not passive hearing but the sustained, physical effort of communal reception. The assembly stands when the book is opened (v.5) — the honour given to the word before a word is read."
     },
     {
      "v": "8:8",
@@ -26146,9 +26188,15 @@
   },
   "9": {
    "intro": [
-    "Nehemiah 9 contains the longest prayer in the Hebrew Bible — 33 verses tracing salvation history from creation to the present distress. It is the community's theological autobiography: every act of YHWH's faithfulness, every act of Israel's stubbornness, held together in honest confession."
+    "Nehemiah 9 contains one of the longest prayers in the Hebrew Bible — 33 verses tracing salvation history from creation to the present distress. It is the community's theological autobiography: every act of YHWH's faithfulness, every act of Israel's stubbornness, held together in honest confession."
    ],
    "notes": [
+    {
+     "v": "9:6",
+     "original": "attah-hu YHWH levaddekha — you are YHWH, you alone",
+     "rendering": "You are YHWH, you and no one else",
+     "why": "“You are YHWH, you and no one else.” In the Hebrew the great prayer of chapter 9 goes on from the Levites’ call to bless, with no new speaker named. The Greek begins it “And Ezra said,” and some translations follow. The Fireside keeps the Hebrew, where the Levites lead the prayer."
+    },
     {
      "v": "9:17",
      "original": "v'atah Eloah selichot chanun v'rachum erech apayim v'rav chesed — but you are a God ready to forgive, gracious and merciful, slow to anger and abounding in steadfast love",
@@ -26156,10 +26204,22 @@
      "why": "The golden-calf moment (v.18 — the worst of the wilderness sins) is the occasion for the prayer's most luminous description of YHWH. V'atah Eloah selichot — but you are a God of forgiveness, a God of pardons (selichot — the plural of slicha, forgiveness; the same word that names the Yom Kippur liturgy: Selichot prayers). Chanun v'rachum — gracious and compassionate (the Exodus 34:6 formula, the divine self-description given to Moses after the golden calf: YHWH, YHWH, a God merciful and gracious...). The prayer quotes back to YHWH the character he declared of himself at the moment Israel was least deserving."
     },
     {
+     "v": "9:17",
+     "original": "lashuv le'avdutam bemiryam — to go back to their slavery, in their rebellion",
+     "rendering": "in their rebellion they put a head over them to go back to their slavery",
+     "why": "“In their rebellion they put a head over them to go back to their slavery,” as in Numbers: “Let’s put a head over us and go back to Egypt” (Num 14:4). The Greek and a few Hebrew copies read bemitsrayim, “in Egypt,” for bemiryam, “in their rebellion,” one letter apart. The Fireside keeps the Hebrew."
+    },
+    {
      "v": "9:36",
-     "original": "hinenu hayom avadim — behold, we are slaves this day",
+     "original": "hinneh anachnu hayyom avadim — behold, we are slaves this day",
      "rendering": "Look, today we are slaves",
-     "why": "The prayer arrives at its honest, painful conclusion: the land of promise has been re-entered, the wall is built, the Torah is read — and they are still subjects of the Persian empire, still paying taxes to foreign kings (v.37), still in a condition that is not quite freedom. The twice-stated hinenu hayom avadim — behold, we are slaves this day — is the community's unsentimental self-assessment. The restoration is real; the situation is still constrained. The covenant commitment that follows (v.38) is made not from a position of triumphant freedom but from this honest place of limited autonomy under foreign rule."
+     "why": "The prayer arrives at its honest, painful conclusion: the land of promise has been re-entered, the wall is built, the Torah is read — and they are still subjects of the Persian empire, still paying taxes to foreign kings (v.37), still in a condition that is not quite freedom. The twice-stated hinneh anachnu … avadim — behold, we are slaves this day — is the community's unsentimental self-assessment. The restoration is real; the situation is still constrained. The covenant commitment that follows (v.38) is made not from a position of triumphant freedom but from this honest place of limited autonomy under foreign rule."
+    },
+    {
+     "v": "9:38",
+     "original": "kortim amanah — we are cutting a binding agreement",
+     "rendering": "we are cutting a binding agreement",
+     "why": "“We are cutting a binding agreement”: amanah, from aman, to be firm, the root of “amen.” They “cut” it as one cuts a covenant, and seal it. In Hebrew Bibles this verse is 10:1, so chapter 10 runs one verse higher there. The terms follow: no mixed marriages, the Sabbath kept, the temple supported."
     }
    ]
   },
@@ -26183,9 +26243,9 @@
    "notes": [
     {
      "v": "11:1–2",
-     "original": "kol ha'am hitnadev'u lashevet biYerushalayim — all the men who willingly offered to live in Jerusalem",
+     "original": "hammitnaddevim lashevet biYerushalayim — all the men who willingly offered to live in Jerusalem",
      "rendering": "And the people bless all the men who freely offer themselves to live in Jerusalem",
-     "why": "Hitnadev'u — they volunteered, offered willingly (from nadav — a freewill offering, voluntary giving; the same root as the freewill offerings of Ezra 1:6 and the nedavah love of Hosea 14:4). Living in Jerusalem in the mid-fifth century was not an obvious advantage: it was a city without much economic activity, surrounded by hostile neighbours, thinly populated, still being built. To volunteer to live there is a covenantal act, and the community blesses those who do it."
+     "why": "Mitnaddevim — those who volunteer, who offer willingly (from nadav — a freewill offering, voluntary giving; the same root as the freewill offerings of Ezra 1:6 and the nedavah love of Hosea 14:4). Living in Jerusalem in the mid-fifth century was not an obvious advantage: it was a city without much economic activity, surrounded by hostile neighbours, thinly populated, still being built. To volunteer to live there is a covenantal act, and the community blesses those who do it."
     }
    ]
   },
@@ -26198,13 +26258,13 @@
      "v": "12:27",
      "original": "uvachanukat chomat Yerushalayim — at the dedication of the wall of Jerusalem",
      "rendering": "When it comes time to dedicate the wall of Jerusalem",
-     "why": "Chanukah — dedication, consecration (from chanach — to initiate, to dedicate). The same word that names the feast of Hanukkah (the Maccabean rededication of the temple in 165 BCE). The wall's dedication is a liturgical act: the physical structure is consecrated by the community's worship. The two great choirs (shte todot gedolot — two great thanksgivings) process along the top of the wall itself, turning the building into a platform for praise."
+     "why": "Chanukah — dedication, consecration (from chanach — to initiate, to dedicate). The same word that names the feast of Hanukkah (the Maccabean rededication of the temple in 164 BCE). The wall's dedication is a liturgical act: the physical structure is consecrated by the community's worship. The two great choirs (shte todot gedolot — two great thanksgivings) process along the top of the wall itself, turning the building into a platform for praise."
     },
     {
      "v": "12:43",
      "original": "vayishama simchat Yerushalayim merachok — the joy of Jerusalem is heard far away",
      "rendering": "the sound of Jerusalem’s joy carries far into the distance",
-     "why": "The sound of Jerusalem's joy travelling beyond the walls is the book's penultimate gift: what began with Nehemiah sitting down and weeping because the walls are broken ends with joy so great it carries into the distance. The community that was a shame among its neighbours (1:3) now produces a sound that the nations can hear. Vayishama — it is heard: the passive voice of the verb, as if joy carries itself. The same verb as the news of Israel's restoration in Isaiah 52:7 — how beautiful on the mountains are the feet of him who brings good news."
+     "why": "The sound of Jerusalem's joy travelling beyond the walls is the book's penultimate gift: what began with Nehemiah sitting down and weeping because the walls are broken ends with joy so great it carries into the distance. The community that was a shame among its neighbours (1:3) now produces a sound that the nations can hear. Vayishama — it is heard: the passive voice of the verb, as if joy carries itself. The verb is shama, to hear: the joy is not only felt but heard."
     }
    ]
   },
@@ -26217,13 +26277,19 @@
      "v": "13:8",
      "original": "vayera li me'od va'ashlika et kol kelei beit Toviyah el hachutz — I am very angry, and I throw all the household furniture of Tobiah out",
      "rendering": "It sits very badly with me, and I throw all of Tobiah’s household goods out of the chamber.",
-     "why": "Vayera li me'od — and it was very evil to me (yara — to be evil, to distress; the phrase means I find this very wrong, it angers me greatly). The response is immediate and physical: Tobiah's furniture is thrown out. Nehemiah does not convene a committee. The room is cleansed and restored to its sacred purpose. This directness — seeing something wrong and acting immediately — characterises the whole chapter. The Nehemiah of chapter 13 is the same Nehemiah who inspected the walls at night and began building the next day."
+     "why": "Vayera li me'od — and it was very evil to me (ra'a — to be evil, to distress; the phrase means I find this very wrong, it angers me greatly). The response is immediate and physical: Tobiah's furniture is thrown out. Nehemiah does not convene a committee. The room is cleansed and restored to its sacred purpose. This directness — seeing something wrong and acting immediately — characterises the whole chapter. The Nehemiah of chapter 13 is the same Nehemiah who inspected the walls at night and began building the next day."
     },
     {
      "v": "13:14, 22, 29, 31",
-     "original": "zachor li Elohai — remember me, O my God",
+     "original": "zokhrah li Elohai — remember me, O my God",
      "rendering": "Remember me, my God, for this...Remember this too for me, my God...Remember them, my God...Remember me, my God, for good",
-     "why": "The four-times-repeated prayer for divine remembrance structures the chapter's reforms. Zachor li — remember me (not remember what I did, but remember me — the person, the servant). Each request follows a specific act of reform: the temple chambers restored (v.14), the Sabbath protected (v.22), the defiled priesthood addressed (v.29), all the reforms together (v.31). Nehemiah does not ask for earthly reward or public recognition. He asks that God remember him. The book's final word — la-tov, for good — is the only evaluation that ultimately matters. The wall builder who wept at the beginning ends the book in the same posture: looking to YHWH alone."
+     "why": "The four-times-repeated prayer for divine remembrance structures the chapter's reforms. Zokhrah li — remember me (not remember what I did, but remember me — the person, the servant). Each request follows a specific act of reform: the temple chambers restored (v.14), the Sabbath protected (v.22), all the reforms together (v.31). In v.29 he asks God to remember the priests who defiled the priesthood, against them. Nehemiah does not ask for earthly reward or public recognition. He asks that God remember him. The book's final word — la-tov, for good — is the only evaluation that ultimately matters. The wall builder who wept at the beginning ends the book in the same posture: looking to YHWH alone."
+    },
+    {
+     "v": "13:25",
+     "original": "va'emretem — and I pull out their hair",
+     "rendering": "I strike some of them and pull out their hair",
+     "why": "Nehemiah curses the men who married foreign women: “I strike some of them and pull out their hair.” When Ezra heard the same news, he plucked the hair from his own head and beard (Ezra 9:3), with the same verb, marat. Ezra mourned; Nehemiah takes charge. Half their children cannot speak “the language of Judah” (v.24)."
     }
    ],
    "outro": [
