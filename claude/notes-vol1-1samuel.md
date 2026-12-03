@@ -115,7 +115,7 @@
 
 **46. 28:7** 🆕 *new note, added in PR #295* · *eshet ba’alat-ov.* The famous “witch of Endor” is never called a witch. She is “a woman who calls up the dead,” ba’alat ov. Saul himself had driven such people out (v.3), as the Law forbids consulting them (Lev 19:31; Deut 18:11). Chronicles counts this visit among the reasons Saul died (1 Chr 10:13). (51 words)
 
-**47. 28:13** · *elohim ra’iti olim min-ha’arets.* The woman sees elohim, usually translated “God,” and its participle, olim, “rising up,” is plural: she likely sees divine beings, or gods. Saul asks about one figure (v.14), and she describes an old man in a robe. The Fireside says “a godlike being.” Ben Sira marvels that Samuel prophesied even after death (Sir 46:20). (54 words)
+**47. 28:13** · *elohim ra’iti olim min-ha’arets.* The woman sees elohim, usually translated “God,” with a plural participle, olim, “rising up”: she likely sees divine beings. The Fireside keeps the singular, “a godlike being,” because Saul asks what he looks like and she answers, “An old man is coming up” (v.14). Ben Sira marvels that Samuel prophesied even after death (Sir 46:20). (54 words)
 
 **48. 30:24** · *kecheleq hayyored bammilchamah.* Two hundred men were too worn out to cross the Besor ravine (v.10). David rules that those who guard the gear share alike with those who fight, and it becomes “a law and a rule for Israel” (v.25). Moses had split the Midianite spoil between the fighters and the whole community (Num 31:27). (53 words)
 
