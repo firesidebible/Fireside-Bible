@@ -16056,7 +16056,7 @@
  "Job": {
   "1": {
    "intro": [
-    "Job 1 establishes the book's frame narrative in prose — a world of patriarchal wealth, a divine court with a prosecuting figure, and a man of unquestioned integrity. The Accuser (ha-Satan) is not yet the Devil of later theology; he is a member of the heavenly court whose role is adversarial testing. The frame is ancient and possibly the oldest stratum of the text."
+    "Job 1 establishes the book's frame narrative in prose — a world of patriarchal wealth, a divine court with a prosecuting figure, and a man of unquestioned integrity. The Adversary (ha-Satan) is not yet the Devil of later theology; he is a member of the heavenly court whose role is adversarial testing. The frame is ancient and possibly the oldest stratum of the text."
    ],
    "notes": [
     {
@@ -16067,34 +16067,52 @@
     },
     {
      "v": "1:6",
-     "original": "ha-Satan — the Accuser",
+     "original": "ha-Satan — the Adversary",
      "rendering": "Now one day the sons of God come to present themselves before YHWH, and among them comes the Adversary too",
-     "why": "Ha-Satan with the definite article is not a proper name but a title: the one who accuses, the prosecuting attorney of the heavenly court (cf. Zechariah 3:1–2). He roams the earth as an investigator. He is subject to YHWH's authority and operates within set limits. The translation 'the Accuser' preserves the functional sense without importing later demonological freight."
+     "why": "Ha-Satan with the definite article is not a proper name but a title: the one who accuses, the prosecuting attorney of the heavenly court (cf. Zechariah 3:1–2). He roams the earth as an investigator. He is subject to YHWH's authority and operates within set limits. The translation 'the Adversary' preserves the functional sense without importing later demonological freight."
+    },
+    {
+     "v": "1:9",
+     "original": "hachinnam yare Iyyov Elohim — is it for nothing that Job fears God?",
+     "rendering": "Is it for nothing that Job fears God?",
+     "why": "“Is it for nothing that Job fears God?” Chinnam, for nothing, is the Adversary’s question and the book’s. YHWH turns the word back on him: “you stirred me up against him … for nothing” (2:3). Job, not knowing, uses it too: God “piles up my wounds for nothing” (9:17). Will anyone love God for no reward?"
     },
     {
      "v": "1:21",
      "original": "YHWH natan v'YHWH laqach — YHWH gave and YHWH took",
      "rendering": "YHWH gave, and YHWH has taken away. Blessed be the name of YHWH",
-     "why": "The most compressed theology in the book. Job does not blame the Sabeans or the wind or the Chaldeans — he names YHWH as the agent behind all secondary causes. Whether this is faith or fatalism the book will spend forty-one more chapters interrogating. The blessing of the divine name after catastrophe is the counter-intuitive movement the Accuser said would not happen."
+     "why": "The most compressed theology in the book. Job does not blame the Sabeans or the wind or the Chaldeans — he names YHWH as the agent behind all secondary causes. Whether this is faith or fatalism the book will spend forty-one more chapters interrogating. The blessing of the divine name after catastrophe is the counter-intuitive movement the Adversary said would not happen."
     }
    ]
   },
   "2": {
    "intro": [
-    "Job 2 doubles the frame structure of chapter 1, with a second heavenly assembly and a second escalation of testing. The Accuser's thesis shifts from possessions to personhood: a man will give everything for his own skin. The arrival of the three friends and their seven-day silence is one of the great acts of pastoral care in Scripture — and the last thing they do right."
+    "Job 2 doubles the frame structure of chapter 1, with a second heavenly assembly and a second escalation of testing. The Adversary's thesis shifts from possessions to personhood: a man will give everything for his own skin. The arrival of the three friends and their seven-day silence is one of the great acts of pastoral care in Scripture — and the last thing they do right."
    ],
    "notes": [
     {
      "v": "2:3",
      "original": "va'tesiteini vo l'val'o chinnam — you incited me against him to ruin him for no reason",
      "rendering": "though you stirred me up against him to swallow him up for nothing",
-     "why": "Chinnam — for nothing, without cause (the same word the Accuser uses in 1:9: 'Does Job fear God for nothing?'). YHWH uses the Accuser's own word back at him. And YHWH admits the incitement — he did not resist. The theological weight of this admission is enormous: God consented to Job's suffering, and the text does not soften it."
+     "why": "Chinnam — for nothing, without cause (the same word the Adversary uses in 1:9: 'Does Job fear God for nothing?'). YHWH uses the Adversary's own word back at him. And YHWH admits the incitement — he did not resist. The theological weight of this admission is enormous: God consented to Job's suffering, and the text does not soften it."
     },
     {
      "v": "2:4",
      "original": "or b'ad or — skin for skin",
      "rendering": "Skin for skin! A man will hand over everything he has to keep his life",
-     "why": "A proverbial exchange formula: you give one skin (hide) to get another, tit for tat. The Accuser argues that Job's piety is purely self-interested: he tolerates losing property and children because he still has his own skin. The argument is cynical and, the narrative will show, wrong — but it is not obviously wrong. The book takes the Accuser's hypothesis seriously before demolishing it."
+     "why": "A proverbial exchange formula: you give one skin (hide) to get another, tit for tat. The Adversary argues that Job's piety is purely self-interested: he tolerates losing property and children because he still has his own skin. The argument is cynical and, the narrative will show, wrong — but it is not obviously wrong. The book takes the Adversary's hypothesis seriously before demolishing it."
+    },
+    {
+     "v": "2:9",
+     "original": "barekh Elohim vamut — curse God, and die (the Greek's longer speech)",
+     "rendering": "Curse God, and die.",
+     "why": "In the Hebrew, Job’s wife speaks six words. The Greek gives her a long speech: their children are dead, her labor in bearing them was for nothing, and she drifts from house to house as a hired servant, waiting for sunset so she can rest. The Fireside keeps the Hebrew, terse and unexplained."
+    },
+    {
+     "v": "2:11",
+     "original": "Elifaz hattemani uVildad hashuchi veTsofar hana'amati — Eliphaz the Temanite, Bildad the Shuhite, Zophar the Naamathite",
+     "rendering": "Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite",
+     "why": "Eliphaz the Temanite bears the name of Esau’s son, the father of Teman (Gen 36:11), and Teman was famous for wisdom (Jer 49:7). Bildad the Shuhite may descend from Shuah, a son of Abraham and Keturah (Gen 25:2). Zophar the Naamathite’s home is unknown. Wise men from the east come to comfort Job."
     },
     {
      "v": "2:13",
@@ -16125,7 +16143,7 @@
      "v": "3:23",
      "original": "l'gever asher darko nistarah — a man whose way is hidden",
      "rendering": "Why give light to a man whose way is hidden, whom God has fenced in?",
-     "why": "Nistarah — hidden, concealed (sathar — to hide, to conceal). The word 'fenced in' (yasech — to hedge, to fence) deliberately echoes the Accuser's description of the divine protection around Job in 1:10 ('Have you not put a fence around him?'). What was presented as protection has become imprisonment. The same fence. The same word. The meaning reversed. This is Job's first indirect accusation against God."
+     "why": "Nistarah — hidden, concealed (sathar — to hide, to conceal). The word 'fenced in' (yasech — to hedge, to fence) deliberately echoes the Adversary's description of the divine protection around Job in 1:10 ('Have you not put a fence around him?'). What was presented as protection has become imprisonment. The same fence. The same word. The meaning reversed. This is Job's first indirect accusation against God."
     }
    ]
   },
@@ -16150,7 +16168,7 @@
      "v": "4:17",
      "original": "ha'enosh me'Eloah yitzdak — can a mortal be more righteous than God?",
      "rendering": "Can a mortal be more just than God? Can a man be cleaner than the one who made him?",
-     "why": "The night-voice's question shapes all three friends' argument. The answer is intended to be obviously no — and so any human claim to innocence before God is presumption. But the book subverts this: YHWH himself will say in 42:7 that Job has spoken what is right (nachon) about him, and the friends have not. The theologically 'correct' humility turns out to be the theological error."
+     "why": "The night-voice's question shapes all three friends' argument. The answer is intended to be obviously no — and so any human claim to innocence before God is presumption. But the book subverts this: YHWH himself will say in 42:7 that Job has spoken what is right (nekhonah) about him, and the friends have not. The theologically 'correct' humility turns out to be the theological error."
     }
    ]
   },
@@ -16163,7 +16181,13 @@
      "v": "5:7",
      "original": "adam l'amal yulad — human beings are born to trouble",
      "rendering": "No, a human being is born for hardship, the way sparks leap up from the fire.",
-     "why": "Reshef benei rish'pah ya'ufu — the sons of flame-sparks fly upward (reshef — a fiery spark, also a Canaanite deity of plague). The image is double: sparks naturally rise, trouble naturally finds human beings. Eliphaz means it as a general observation to soften Job's particularity. But the image 'sparks fly upward' is beautiful enough that the reader barely notices it is being used to silence Job's complaint."
+     "why": "Uvnei reshef yagbihu uf — the sons of flame-sparks fly high (reshef — a fiery spark, also a Canaanite deity of plague). The image is double: sparks naturally rise, trouble naturally finds human beings. Eliphaz means it as a general observation to soften Job's particularity. But the image 'sparks fly upward' is beautiful enough that the reader barely notices it is being used to silence Job's complaint."
+    },
+    {
+     "v": "5:13",
+     "original": "lokhed chakhamim be'ormam — he catches the wise in their craftiness",
+     "rendering": "He takes the wise in their own craftiness",
+     "why": "“He takes the wise in their own craftiness.” Paul quotes it (1 Cor 3:19), one of only two lines of Job quoted in the New Testament (with 41:11). Yet the speaker is Eliphaz, whom God rebukes at the end (42:7). The friends say many true things; their fault is to aim them at Job."
     },
     {
      "v": "5:17",
@@ -16226,6 +16250,12 @@
      "original": "mah enosh ki tegadlenu — what is a human being that you make so much of him",
      "rendering": "What is a human being, that you make him so great, that you set your mind on him",
      "why": "The echo of Psalm 8:4 (mah enosh ki tizkerenu — what is a human being that you are mindful of him?) is deliberate and precise. Psalm 8 uses divine attention as grounds for human dignity and praise. Job uses the same phrase as grounds for complaint: the attention is unbearable. The visitation (paqad — to visit, to inspect, also used for divine care and divine punishment) here means surveillance, testing, harassment. Same theology, opposite affect."
+    },
+    {
+     "v": "7:20",
+     "original": "va'ehyeh alai lemassa — so that I am a burden to myself (a scribes' correction)",
+     "rendering": "so that I am a burden to myself",
+     "why": "“So that I am a burden to myself.” Jewish tradition counts this among the scribes’ corrections, tiqqune soferim: Job first said “a burden to you,” and the scribes softened it. The Greek still reads “to you.” Another is 32:3, where “declared Job guilty” is said to stand for “declared God guilty.” The Fireside keeps the Hebrew."
     }
    ]
   },
@@ -16238,7 +16268,7 @@
      "v": "8:4",
      "original": "im banecha chata'u lo — if your children have sinned against him",
      "rendering": "If your children sinned against him, he handed them over to the power of their own wrongdoing.",
-     "why": "The most pastoral failure in the dialogue. Bildad implies that Job's children died because they deserved to. The book's reader already knows from the frame narrative that the children died because of the Accuser's wager, not their own sin. Bildad's theology is not only cold — it is simply wrong. The cruelty of applying a correct theological principle (sin has consequences) to bereaved parents is the book's indictment of retributive theology at its most raw."
+     "why": "The most pastoral failure in the dialogue. Bildad implies that Job's children died because they deserved to. The book's reader already knows from the frame narrative that the children died because of the Adversary's wager, not their own sin. Bildad's theology is not only cold — it is simply wrong. The cruelty of applying a correct theological principle (sin has consequences) to bereaved parents is the book's indictment of retributive theology at its most raw."
     },
     {
      "v": "8:8",
@@ -16361,7 +16391,7 @@
    "notes": [
     {
      "v": "13:4",
-     "original": "tiphlei shaqar — you whitewash with lies",
+     "original": "tofelei sheqer — you whitewash with lies",
      "rendering": "But you, you smear on lies like plaster. You are doctors who heal nothing, all of you.",
      "why": "Tophelei shaqer — plasters of falsehood, daubers with lies (tapal — to smear, to plaster; shaqer — falsehood, deception). The image is of physicians applying a plaster to a wound — but the plaster is made of lies. Rophe elilim — physicians of worthlessness (elilim — nothings, zeros, the same word used for idols in Psalm 96:5). Job accuses the friends not of malice but of incompetent, dishonest medicine: they are treating the wrong disease with the wrong remedy."
     },
@@ -16369,13 +16399,13 @@
      "v": "13:15",
      "original": "hen yiqteleni lo ayachel — though he slay me, yet I will hope",
      "rendering": "Though he slay me, yet I will hope in him. But I will still plead my ways before his face.",
-     "why": "The textual crux of Job. The Ketib (what is written) reads lo — 'not' (lo ayachel — I have no hope). The Qere (what is read aloud) reads lo — 'him' (lo ayachel — I will hope in him). Both are valid Hebrew. Most modern translations follow the Ketib (no hope) as the harder and more contextually consistent reading. The Fireside translation follows the Qere (hope in him) because the paradox it creates — I will sue God while trusting God — captures the deepest movement of the book. Job's quarrel is not atheism; it is intimate accusation."
+     "why": "The textual crux of Job. The Ketib (what is written) reads lo' — 'not' (lo ayachel — I have no hope). The Qere (what is read aloud) reads lo — 'him' (lo ayachel — I will hope in him). Both are valid Hebrew. Many modern translations follow the Ketib (no hope) as the harder and more contextually consistent reading. The Fireside translation follows the Qere (hope in him) because the paradox it creates — I will sue God while trusting God — captures the deepest movement of the book. Job's quarrel is not atheism; it is intimate accusation."
     },
     {
      "v": "13:24",
      "original": "lamah panecha tastir — why do you hide your face?",
      "rendering": "Why do you hide your face from me and treat me like your enemy?",
-     "why": "Hester panim — the hiding of the face, the divine withdrawal. The phrase occurs throughout the Psalms as the experience of divine absence (Psalm 13:1; 27:9; 44:24; 88:14). Job uses it here as an accusation: the hidden face is not natural absence but active hostility. YHWH is not absent; he is hiding. The theological category of divine hiddenness (deus absconditus) finds its most raw expression here. Luther made this verse foundational to his theology of the cross."
+     "why": "Hester panim — the hiding of the face, the divine withdrawal. The phrase occurs throughout the Psalms as the experience of divine absence (Psalm 13:1; 27:9; 44:24; 88:14). Job uses it here as an accusation: the hidden face is not natural absence but active hostility. YHWH is not absent; he is hiding. The theological category of divine hiddenness (deus absconditus) finds its most raw expression here."
     }
    ]
   },
@@ -16463,7 +16493,7 @@
      "v": "17:3",
      "original": "simah na arveini imach — lay down a pledge for me with yourself",
      "rendering": "Put down a pledge for me, please, with yourself. Who else is there who will shake my hand on it?",
-     "why": "Aravah — pledge, surety, collateral (the guarantee a borrower provides). Imach — with you. Job asks God to be his own guarantor — to put up security for Job with himself. The self-referential circularity is deliberate: there is no one else to appeal to. God must somehow be both the judge who requires the bond and the guarantor who provides it. The legal vocabulary accumulates across the dialogues — arbiter (9:33), witness (16:19), pledge (17:3), redeemer (19:25) — building toward a transaction only God can perform."
+     "why": "Arav — to give a pledge, to stand surety (the guarantee a borrower provides). Imach — with you. Job asks God to be his own guarantor — to put up security for Job with himself. The self-referential circularity is deliberate: there is no one else to appeal to. God must somehow be both the judge who requires the bond and the guarantor who provides it. The legal vocabulary accumulates across the dialogues — arbiter (9:33), witness (16:19), pledge (17:3), redeemer (19:25) — building toward a transaction only God can perform."
     },
     {
      "v": "17:14",
@@ -16519,7 +16549,7 @@
      "v": "19:26",
      "original": "mibasari echezeh Eloah — in my flesh I shall see God",
      "rendering": "After my skin is stripped away like this, still, out of my flesh, I will see God.",
-     "why": "The most debated line in Job. The Hebrew is genuinely uncertain: achar ori niqqu zot — 'after they strike off this skin of mine'; mibasari echezeh Eloah — 'from/in my flesh I shall see God.' Does 'from my flesh' mean in a body (resurrection)? Or out of a body (after death)? The translation 'in my flesh' follows the bodily reading. Either way, Job claims that there will be a personal encounter with God — not a legal technicality but a face-to-face vision. This claim drives the rest of the book."
+     "why": "The most debated line in Job. The Hebrew is genuinely uncertain: achar ori niqqu zot — 'after they strike off this skin of mine'; mibasari echezeh Eloah — 'from/in my flesh I shall see God.' Does 'from my flesh' mean in a body (resurrection)? Or out of a body (after death)? The Fireside's 'out of my flesh' keeps both readings open. Either way, Job claims that there will be a personal encounter with God — not a legal technicality but a face-to-face vision. This claim drives the rest of the book."
     }
    ]
   },
@@ -16611,9 +16641,9 @@
     },
     {
      "v": "23:17",
-     "original": "ki lo nichmedti mipnei choshek — yet I am not silenced because of the darkness",
+     "original": "ki lo nitsmatti mipnei choshekh — yet I am not silenced because of the darkness",
      "rendering": "Yet the darkness hasn’t silenced me, nor the thick gloom that covers my face.",
-     "why": "The closing defiance. Despite the terror, despite God's fixed will that he cannot change, despite the thick darkness — Job will not be silent. The verb is nichmedti — I am not cut off, annihilated, silenced (the root tsamed — to cease, to be cut off; here in negative: I have not ceased). The refusal of silence in the face of divine mystery is the book's ethical center. Job's complaint is itself an act of faith."
+     "why": "The closing defiance. Despite the terror, despite God's fixed will that he cannot change, despite the thick darkness — Job will not be silent. The verb is nitsmatti — cut off, silenced (the root tsamat — to put an end to, to silence; here with lo: I have not been silenced). The refusal of silence in the face of divine mystery is the book's ethical center. Job's complaint is itself an act of faith."
     }
    ]
   },
@@ -16747,9 +16777,9 @@
     },
     {
      "v": "27:6",
-     "original": "tummah — integrity",
+     "original": "tsidqati — my righteousness",
      "rendering": "I hold on to my righteousness and won’t loosen my grip. My heart won’t taunt me over any day I’ve lived.",
-     "why": "The same root as Job's name (Iyyob may relate to ayab, to be hostile, but his character is tamim — blameless, whole). He refuses to surrender his moral self."
+     "why": "In 27:5 Job will not let go of his integrity (tummah); here he holds on to his righteousness (tsedaqah). He refuses to surrender his moral self."
     },
     {
      "v": "27:7-23",
@@ -16759,7 +16789,7 @@
     },
     {
      "v": "27:18",
-     "original": "kobah — spider's web / sukkah — booth",
+     "original": "ka'ash — moth / sukkah — booth",
      "rendering": "The house he builds is like a moth’s cocoon, like a shelter a watchman puts up.",
      "why": "The wicked man's house: a temporary structure, gossamer-fragile. The booth (sukkah) was the harvest shelter — seasonal, disposable."
     },
@@ -16767,7 +16797,7 @@
      "v": "27:20",
      "original": "ballahot — terrors",
      "rendering": "Terrors overtake him like a flood. A storm steals him away in the night.",
-     "why": "The same root as the 'terrors of God' Job describes attacking him (6:4). The wicked man meets the same terrors — but without Job's innocence to anchor him."
+     "why": "Ballahot is Bildad's word for death, 'the king of terrors' (18:14). The wicked man meets the same terrors — but without Job's innocence to anchor him."
     }
    ]
   },
@@ -16847,7 +16877,7 @@
      "v": "29:18",
      "original": "ke-chol — like sand",
      "rendering": "I will die in my own nest, and my days will be as many as the sand",
-     "why": "Some MSS and traditions read 'like the phoenix (chol).' The same Hebrew word can mean both sand and the mythological phoenix bird. Most modern scholars prefer 'sand' for days; others argue 'phoenix' for the resurrection imagery. Both readings are preserved in the notes."
+     "why": "Jewish tradition reads 'like the phoenix (chol).' The same Hebrew word can mean both sand and the mythological phoenix bird. Most modern scholars prefer 'sand' for days; others argue 'phoenix' for the resurrection imagery. Both readings are preserved in the notes."
     },
     {
      "v": "29:22",
@@ -17210,7 +17240,7 @@
      "v": "38:1",
      "original": "min ha-se'arah — from the storm/whirlwind",
      "rendering": "Then YHWH answers Job out of the whirlwind",
-     "why": "Se'arah is storm, tempest, whirlwind. The same word Elihu used at the end of his speech (37:9). God arrives in what Elihu was already describing. The boundary between Elihu's vision and God's presence is seamless."
+     "why": "Se'arah is storm, tempest, whirlwind. Elihu has just described the storm, sufah, coming out of its chamber (37:9). God arrives in what Elihu was already describing. The boundary between Elihu's vision and God's presence is seamless."
     },
     {
      "v": "38:2",
@@ -17223,6 +17253,12 @@
      "original": "ezor-na ke-gever chalatzecha — gird up your loins like a man",
      "rendering": "Tie up your robe like a man. I will ask the questions, and you will tell me the answers.",
      "why": "A challenge-to-duel formula. God summons Job as an equal to answer — not to be crushed. This is important: God does not come to condemn Job. He comes to question him. The questioning is itself a form of relationship."
+    },
+    {
+     "v": "38:4",
+     "original": "efoh hayita beyosdi-arets — where were you when I founded the earth?",
+     "rendering": "Where were you when I set the earth on its foundations?",
+     "why": "“Where were you when I set the earth on its foundations?” God answers out of the whirlwind, se’arah. Job had said, “He crushes me with a storm,” bis’arah (9:17); the Talmud notes that he complained of a storm and was answered from one. God never mentions the wager in heaven. He asks questions."
     },
     {
      "v": "38:7",
@@ -17240,7 +17276,7 @@
      "v": "38:31",
      "original": "Kimah — Pleiades / Kesil — Orion",
      "rendering": "Can you tie up the Pleiades in their cluster, or untie the ropes of Orion?",
-     "why": "Ancient constellation names. The 'chains' of the Pleiades and 'belt' of Orion are poetic: can Job alter the gravitational order of the stars?"
+     "why": "Ancient constellation names. The 'chains' of the Pleiades and 'belt' of Orion are poetic: can Job alter the order of the stars?"
     },
     {
      "v": "38:32",
@@ -17406,11 +17442,11 @@
      "v": "42:6",
      "original": "al ken em'as ve-nichamti al afar va-efer — therefore I despise myself and repent in dust and ashes",
      "rendering": "So I loathe myself, and I repent in dust and ashes.",
-     "why": "This verse is the most debated in Job. Em'as (from mas, to reject/loathe): does Job loathe himself, or does he reject (retract) his earlier words? Nichamti (from nacham, to repent, be comforted, change): does he repent, or is he comforted? The Fireside renders the traditional reading, but the alternate — 'I reject and am comforted, in dust and ashes' — is equally defensible and deeply beautiful: Job, sitting in the ash-heap, is finally comforted."
+     "why": "This verse is the most debated in Job. Em'as (from ma'as, to reject/loathe): does Job loathe himself, or does he reject (retract) his earlier words? Nichamti (from nacham, to repent, be comforted, change): does he repent, or is he comforted? The Fireside renders the traditional reading, but the alternate — 'I reject and am comforted, in dust and ashes' — is equally defensible and deeply beautiful: Job, sitting in the ash-heap, is finally comforted."
     },
     {
      "v": "42:7",
-     "original": "dibartem elai nachon — you have not spoken of me what is right",
+     "original": "lo dibartem elai nekhonah — you have not spoken of me what is right",
      "rendering": "you have not spoken what is right about me, as my servant Job has",
      "why": "This is the book's most startling verdict. The friends, who defended God, are condemned for not speaking rightly. Job, who accused God, is commended. The book vindicates protest over piety, honesty over orthodoxy."
     },
@@ -17424,13 +17460,19 @@
      "v": "42:14-15",
      "original": "Yemimah, Qetziah, Qeren Happuch — Job's daughters",
      "rendering": "He names the first daughter Jemimah, Dove, the second Keziah, Cinnamon, and the third Keren-happuch, Jar of Eye Paint.",
-     "why": "Their names: Jemimah (dove), Keziah (cassia — a fragrant spice), Keren-happuch (horn of eye-paint — antimony, used for eye cosmetics). These are names of beauty and delight. Uniquely, they receive an inheritance alongside their brothers — a striking legal equality in the ancient Near East."
+     "why": "Their names: Jemimah (dove), Keziah (cassia, a kind of cinnamon), Keren-happuch (horn or jar of eye paint, kohl made from antimony). These are names of beauty and delight. Uniquely, they receive an inheritance alongside their brothers — a striking legal equality in the ancient Near East."
     },
     {
      "v": "42:16-17",
      "original": "Job dies full of days",
      "rendering": "After this Job lives a hundred and forty years. He sees his children and his children’s children, four generations.",
      "why": "Seba yamim — full/satisfied with days. The same phrase used of Abraham (Gen. 25:8) and Isaac (Gen. 35:29). It is the Hebrew idiom for a complete and blessed life. The book that began with disaster ends with satiety."
+    },
+    {
+     "v": "42:17",
+     "original": "vayyamot Iyyov zaqen usva yamim — and Job dies, old and full of days (the Greek's addition)",
+     "rendering": "And so Job dies, old and full of days.",
+     "why": "The Hebrew ends here. The Greek adds: “It is written that he will rise again with those the Lord raises up.” It goes on to name Job as Jobab, a king of Edom (Gen 36:33). The Fireside ends where the Hebrew does, with Job “old and full of days,” like Isaac (Gen 35:29)."
     }
    ]
   }
@@ -28335,7 +28377,7 @@
      "v": "2:12",
      "original": "nashku bar — kiss the son (or: pay homage to purity)",
      "rendering": "Kiss the son, or he will be angry, and you will be lost along the way, for his anger flares up in a moment",
-     "why": "The phrase is famously difficult: bar in Hebrew can mean son (an Aramaic form) or purity/cleanliness. Most modern translations read \"kiss the son\" (a gesture of submission). The ambiguity may be deliberate. The verse ends with the psalm’s surprise: blessed are all who take refuge in him — the same word used of sheltering from storms. The threatening king becomes the refuge."
+     "why": "The phrase is famously difficult: bar in Hebrew can mean son (an Aramaic form) or purity/cleanliness. Most modern translations read \"kiss the son\" (a gesture of submission). The ambiguity may be deliberate. The verse ends with the psalm’s surprise: Oh, how happy are all who take shelter in him, the same word used of sheltering from storms. The threatening king becomes the refuge."
     }
    ]
   },
@@ -28344,6 +28386,18 @@
     "Psalm 3 is the first of the lament psalms and the first psalm with a superscription (mizmor l’David). It establishes the pattern of the individual lament: crisis, confidence in God, appeal, and assurance. The superscription linking it to Absalom’s rebellion (2 Samuel 15–17) gives it a specific historical gravity, though the psalm can be prayed by anyone who wakes to enemies they cannot number."
    ],
    "notes": [
+    {
+     "v": "3:1",
+     "original": "mizmor leDavid — a psalm of David (the first heading with a story)",
+     "rendering": "A psalm of David, when he runs from Absalom his son.",
+     "why": "“A psalm of David, when he runs from Absalom his son.” The first heading in the Psalms, and the first of thirteen that tie a psalm to a moment in David’s life. LeDavid may mean by David, for him, or from his collection. The Fireside prints each heading in italics to open verse 1."
+    },
+    {
+     "v": "3:2",
+     "original": "selah — the first of the psalms’ 71 Selahs",
+     "rendering": "Selah",
+     "why": "Selah ends the verse, the first of 71 in the Psalms, with three more in Habakkuk 3. No one knows its meaning: perhaps a pause, a lifting of voices or instruments, or a cue to bow. The Greek renders it diapsalma, an interlude. The Fireside keeps the word, in italics, where the Hebrew has it."
+    },
     {
      "v": "3:3",
      "original": "magen ba’adi — shield around/before me",
@@ -28398,7 +28452,7 @@
      "v": "5:3",
      "original": "boqer tishma’ qoli — in the morning you will hear my voice",
      "rendering": "YHWH, in the morning you hear my voice. In the morning I lay out my case before you, and I keep watch.",
-     "why": "The morning context is structural: Psalm 3 is flight, Psalm 4 is evening rest, Psalm 5 is morning prayer. Erukhh l’kha — I arrange/lay out (the word for laying out the showbread, the wood on the altar). The prayer is prepared and offered like a sacrifice, then the posture shifts: wait (tzapah — to watch, to keep watch, the watchman’s posture of alert expectation)."
+     "why": "The morning context is structural: Psalm 3 is flight, Psalm 4 is evening rest, Psalm 5 is morning prayer. E’erokh lekha — I arrange/lay out (the word for laying out the showbread, the wood on the altar). The prayer is prepared and offered like a sacrifice, then the posture shifts: wait (tzapah — to watch, to keep watch, the watchman’s posture of alert expectation)."
     },
     {
      "v": "5:9",
@@ -28495,6 +28549,12 @@
    ],
    "notes": [
     {
+     "v": "9:1",
+     "original": "odeh YHWH bekhol-libbi — I will thank YHWH with all my heart (Psalms 9 and 10 as one acrostic)",
+     "rendering": "I will thank YHWH with my whole heart.",
+     "why": "Psalms 9 and 10 share one alphabet acrostic, broken in places, and Psalm 10 has no heading. The Greek and Latin Bibles count them as one psalm, so their numbers run mostly one behind until Psalm 147: Psalm 22 in the Catholic Douay Bible is Psalm 23 in Hebrew Bibles, the King James and the Fireside."
+    },
+    {
      "v": "9:9",
      "original": "misgav l’dakh — a stronghold for the crushed",
      "rendering": "YHWH is a high stronghold for the crushed, a high stronghold in times of trouble.",
@@ -28542,7 +28602,7 @@
      "v": "11:3",
      "original": "ki hashatatot yeharesun — for the foundations are being torn down",
      "rendering": "When the foundations are torn down, what can the righteous do?",
-     "why": "Shahath — foundations, bases (the structural underpinnings of social and moral order). The question is the counsel of despair. The psalm’s answer is implied by the framing: if you know that YHWH is on his throne (v.4), the question changes. The righteous can do what they always do: trust."
+     "why": "Hashatot — foundations, bases (the structural underpinnings of social and moral order). The question is the counsel of despair. The psalm’s answer is implied by the framing: if you know that YHWH is on his throne (v.4), the question changes. The righteous can do what they always do: trust."
     },
     {
      "v": "11:4",
@@ -28653,7 +28713,7 @@
    "notes": [
     {
      "v": "16:2",
-     "original": "amartI l’YHWH Adonai ata — I say to YHWH: you are my Lord",
+     "original": "amarti l’YHWH Adonai ata — I say to YHWH: you are my Lord",
      "rendering": "I tell YHWH, “You are my Lord. There is no good for me outside of you.”",
      "why": "The confession is total: YHWH is not one good among others but the ground of all good. Tovati bal alekha — my good is not apart from/above you. The psalmist’s inheritance, portion, and joy are all located in the divine person, not in gifts or circumstances."
     },
@@ -28696,6 +28756,12 @@
    ],
    "notes": [
     {
+     "v": "18:1",
+     "original": "erchamkha YHWH chizqi — I love you deeply, YHWH, my strength (not in 2 Samuel 22)",
+     "rendering": "I love you deeply, YHWH, my strength.",
+     "why": "“I love you deeply, YHWH.” Racham, from rechem, womb, is the word for God’s tender love toward people. Only here does a person say it to God. The line is missing from the same song in 2 Samuel 22. The heading sets the song on the day YHWH rescues David from Saul."
+    },
+    {
      "v": "18:2",
      "original": "YHWH sali um’tzudati um’palti — YHWH is my rock and my fortress and my deliverer",
      "rendering": "YHWH is my cliff, my fortress, the one who gets me out, my God, my rock, I take shelter in him, my shield",
@@ -28725,6 +28791,12 @@
      "original": "hashamayim m’saperim k’vod El — the heavens are recounting the glory of God",
      "rendering": "The skies keep telling the glory of God; the vault above announces what his hands have made.",
      "why": "Sapper — to count, recount, tell (the same root as sefer — a book). The heavens are narrating. The irony of v.3 is precise: they have no speech (ein omer, there is no utterance), yet their voice (qol) goes to all the earth. The silent testimony of the cosmos is louder than any sermon."
+    },
+    {
+     "v": "19:4",
+     "original": "qavvam — their line (the Greek: their sound)",
+     "rendering": "Their call has gone out through all the earth",
+     "why": "“Their call has gone out through all the earth.” The Hebrew says qavvam, “their line,” a builder’s measuring cord stretched across the world. The Greek read “their sound,” and Paul quotes it of the gospel going out (Rom 10:18). Here the Fireside follows the Greek with Paul, as v.3 invites: “there are no words.”"
     },
     {
      "v": "19:7",
@@ -28796,6 +28868,12 @@
      "why": "The descent from human dignity (Psalm 8: crowned with glory) to worm is the full arc of humiliation. The mockers’ taunt in vv.7–8 echoes the Wisdom of Solomon’s description of the suffering righteous man (Wisd. 2:17–18) and is quoted almost verbatim in Matt. 27:43."
     },
     {
+     "v": "22:16",
+     "original": "ka’ari yadai veraglai — like a lion, my hands and my feet (the Greek: they pierced)",
+     "rendering": "They pierce my hands and my feet.",
+     "why": "“They pierce my hands and my feet.” Most Hebrew copies read ka’ari, “like a lion, my hands and my feet,” with no verb. The Greek has “they dug,” and a scroll from Nahal Hever, near the Dead Sea, reads ka’aru, a verb. The Fireside follows them. The Gospels quote the psalm often, not this line."
+    },
+    {
      "v": "22:18",
      "original": "y’challeku v’gadai lahem — they divide my garments among them",
      "rendering": "They split up my clothes among themselves, and they cast lots for my robe.",
@@ -28805,7 +28883,7 @@
      "v": "22:31",
      "original": "ki asah — that he has done",
      "rendering": "They will come and tell of his righteousness to a people not yet born: he has done it!",
-     "why": "The final two words in the Hebrew are ki asah — that he has done (it). They are the last words of the psalm. They have no object. The subject is God; the deed is the deliverance described. The ambiguity is perhaps intentional: the deed is whatever YHWH did that turned abandonment into praise. In John’s Gospel, Jesus’ last word from the cross is tetelestai — it is finished/accomplished — which is the Greek equivalent."
+     "why": "The final two words in the Hebrew are ki asah — that he has done (it). They are the last words of the psalm. They have no object. The subject is God; the deed is the deliverance described. The ambiguity is perhaps intentional: the deed is whatever YHWH did that turned abandonment into praise. In John’s Gospel, Jesus’ last word from the cross is tetelestai — it is finished/accomplished — which some hear as an echo of it."
     }
    ]
   },
@@ -28828,9 +28906,9 @@
     },
     {
      "v": "23:6",
-     "original": "v’shavti b’veit YHWH l’orekh yamim — and I will dwell in the house of YHWH for length of days",
+     "original": "v’shavti b’veit YHWH l’orekh yamim — and I will return (or: dwell) in the house of YHWH for length of days",
      "rendering": "Surely goodness and steadfast love will chase after me all the days of my life",
-     "why": "The final verb is debated: shavti (I will dwell) or shavti (I will return). The context supports dwell. The house of YHWH (the temple, the divine dwelling) as the destination of the psalm’s journey turns the shepherd poem into a pilgrimage poem: the flock is being led home. L’orekh yamim — for length of days, for many days, for ever — the temporal horizon opens into eternity."
+     "why": "The final verb is debated: the Hebrew vowels read veshavti (I will return), while the Greek reads it as veyashavti (I will dwell). The Fireside’s “make my home” holds both. The house of YHWH (the temple, the divine dwelling) as the destination of the psalm’s journey turns the shepherd poem into a pilgrimage poem: the flock is being led home. L’orekh yamim — for length of days, for many days, for ever — the temporal horizon opens into eternity."
     }
    ]
   },
@@ -28852,10 +28930,16 @@
      "why": "The ethical requirements for temple entry (cf. Psalm 15) focus here on the two centers of human action: hands (outward deeds) and heart (inward intention). The rabbinic tradition read this as the minimum requirements for any worshipper. Jesus reads the pure heart eschatologically (Matt. 5:8 — blessed are the pure in heart, for they will see God)."
     },
     {
+     "v": "24:7",
+     "original": "se’u she’arim rasheikhem — lift up, gates, your heads",
+     "rendering": "Lift up your heads, you gates!",
+     "why": "“Lift up your heads, you gates!” The gates are too low for the King of glory, and the singers call on them to stretch up. Twice a voice asks who he is. The psalm may first have been sung as the ark came up to Zion (2 Sam 6:15). Handel set it in Messiah."
+    },
+    {
      "v": "24:8",
      "original": "mi zeh melekh hakavod — who is this king of glory",
      "rendering": "Who is this King of glory? YHWH, strong and mighty! YHWH, mighty in battle!",
-     "why": "The antiphonal exchange — question and answer, twice — is the psalm’s dramatic climax. The gates are addressed as if they are sentinels who must verify the identity of the one seeking entry. The answer names the warrior-deity: YHWH Sabaoth (the LORD of armies). The divine warrior who defeats chaos (v.2, founding the earth) is the same who enters through the gates in triumph."
+     "why": "The antiphonal exchange — question and answer, twice — is the psalm’s dramatic climax. The gates are addressed as if they are sentinels who must verify the identity of the one seeking entry. The answer names the warrior-deity: YHWH tseva’ot (YHWH of hosts, v.10). The divine warrior who defeats chaos (v.2, founding the earth) is the same who enters through the gates in triumph."
     }
    ]
   },
@@ -29004,7 +29088,7 @@
     },
     {
      "v": "31:22",
-     "original": "ani amartI b’khofsizi — I said in my haste/alarm",
+     "original": "ani amarti b’khofzi — I said in my haste/alarm",
      "rendering": "As for me, I said in my panic, “I am cut off from where your eyes can see.”",
      "why": "The word translated alarm (khofzi) is the same as in Psalm 116:11 (“In my alarm I said, all men are liars”). It is the speech of panic, the feeling-conclusion that misreads the situation. The psalmist confesses that this was wrong: you heard my cry. The false conclusion (cut off from your sight) was refuted by the actual answer."
     }
@@ -29130,9 +29214,9 @@
     },
     {
      "v": "4",
-     "original": "sha'ashu'im",
+     "original": "mish’alot libbekha",
      "rendering": "Take your delight in YHWH, and he will give you what your heart asks for.",
-     "why": "Literally “delights,” the deep longings of the heart. The verb sha'al can also mean “ask/request.”"
+     "why": "Literally “the requests of your heart” (mish’alot, from sha’al, to ask). Delight in YHWH comes first; the requests grow out of it."
     },
     {
      "v": "7",
@@ -29505,9 +29589,9 @@
     },
     {
      "v": "7,11",
-     "original": "Adonai Tsvaot",
+     "original": "YHWH Tseva’ot",
      "rendering": "YHWH of hosts is with us. The God of Jacob is our high stronghold.",
-     "why": "The divine military title: God as commander of the armies of heaven. A title of supreme power, appearing as the psalm’s repeated refrain."
+     "why": "The divine military title: God as commander of the hosts of heaven. A title of supreme power, appearing as the psalm’s repeated refrain."
     },
     {
      "v": "10",
@@ -29613,6 +29697,12 @@
      "original": "padoh yifdeh",
      "rendering": "No one can ever redeem a brother or pay God a ransom for him.",
      "why": "Emphatic doubled form: “ransom he cannot ransom.” No wealth, however vast, can purchase an extension of life from God."
+    },
+    {
+     "v": "11",
+     "original": "qirbam battemo le’olam — their inward part: their houses forever (the Greek: their graves)",
+     "rendering": "In their hearts they think their houses will last forever",
+     "why": "“In their hearts they think their houses will last forever.” The Hebrew says qirbam, “their inward part.” The Greek, the Syriac and many modern versions read qivram, “their grave,” two letters swapped: “their graves are their homes forever.” The Fireside keeps the Hebrew. Either way, the rich man “does not last” (v.12)."
     },
     {
      "v": "14",
@@ -29753,7 +29843,7 @@
      "v": "9",
      "original": "ki-asita",
      "rendering": "I will thank you forever for what you have done, and in front of your faithful ones I will wait on your name",
-     "why": "The same phrase appears in Ps 22:31 (“it is finished”). God’s completed action is the ground of ongoing praise."
+     "why": "The same phrase appears in Ps 22:31 (“he has done it”). God’s completed action is the ground of ongoing praise."
     }
    ]
   },
@@ -30479,6 +30569,12 @@
    ],
    "notes": [
     {
+     "v": "1",
+     "original": "mizmor le’Asaf — a psalm of Asaph (Book Three opens)",
+     "rendering": "A psalm of Asaph.",
+     "why": "“A psalm of Asaph.” Asaph led David’s singers before the ark (1 Chr 16:5), and twelve psalms carry his name: Psalm 50 and Psalms 73–83, which open Book Three. The sons of Korah, another family of temple singers, have eleven. Psalm 73 begins “Truly God is good,” then confesses how nearly the singer stumbled."
+    },
+    {
      "v": "2",
      "original": "ke-me'at shofekhu raglai",
      "rendering": "But as for me, my feet had almost stumbled; I very nearly lost my footing.",
@@ -30757,7 +30853,7 @@
     },
     {
      "v": "19",
-     "original": "YHWH Elohim Tsvaot",
+     "original": "YHWH Elohim Tseva’ot",
      "rendering": "YHWH, the God of hosts, bring us back; let your face shine, and we will be saved.",
      "why": "The fullest divine name in the psalm’s refrain. The congregation has exhausted lesser addresses and now calls on the complete name of the divine commander."
     }
@@ -31358,7 +31454,7 @@
      "v": "7",
      "original": "hishtakhavu-lo kol-elohim",
      "rendering": "Let all who serve carved images be ashamed, who boast in worthless idols. Bow down to him, all you gods!",
-     "why": "Hebrews 1:6 quotes this as the Father’s command at the Son’s entry into the world. The lesser divine beings bow before the incarnate Son."
+     "why": "Hebrews 1:6 may echo this line (or the Greek of Deut 32:43) as the Father’s command at the Son’s entry into the world. The lesser divine beings bow before the incarnate Son."
     },
     {
      "v": "11",
@@ -31451,7 +31547,7 @@
      "v": "3",
      "original": "hu asanu ve-lo anakhnu",
      "rendering": "Be sure of this: YHWH is God. He made us, and we are his: his people, the flock he feeds.",
-     "why": "Some manuscripts read lo (not) instead of lo (his/him). The MT reading “we are his” is contextually superior: belonging flows from being made."
+     "why": "The written Hebrew reads lo with an aleph, “not”; the reading tradition reads lo with a vav, “his.” The Fireside’s “we are his” follows the reading tradition, which fits the context: belonging flows from being made."
     },
     {
      "v": "5",
@@ -31531,7 +31627,7 @@
      "v": "27",
      "original": "ve-attah hu u-shenotekha lo yitamu",
      "rendering": "But you are the same, and your years have no end.",
-     "why": "Attah hu: “you are he” — the same divine self-identification used in Isaiah 43:10; 48:12. God’s identity does not change with circumstances or time."
+     "why": "Attah hu: “you are he,” the answer to God’s own “I am he” in Isaiah 43:10 and 48:12. God’s identity does not change with circumstances or time."
     }
    ]
   },
@@ -31540,6 +31636,12 @@
     "Psalm 103 is among the most beloved psalms in the entire Psalter — a sustained meditation on divine compassion that opens and closes with the same call: “Bless the LORD, O my soul.” The psalm moves from personal experience (vv. 1–5) to Israel’s covenant history (vv. 6–8) to universal declaration (vv. 17–22), expanding in concentric circles until the whole cosmos is summoned to praise. Verse 12 — “as far as the east is from the west, so far does he remove our transgressions” — is one of the most quoted verses in Christian preaching. Verse 13 gives the most intimate image of God in the Psalter: a father looking on his children with compassion."
    ],
    "notes": [
+    {
+     "v": "1",
+     "original": "barkhi nafshi et-YHWH — bless YHWH, my soul",
+     "rendering": "Bless YHWH, my soul! All that is within me, bless his holy name!",
+     "why": "“Bless YHWH, my soul!” David speaks to his own soul and tells it not to forget God’s kindnesses: he forgives, heals, redeems your life from the pit and crowns you with steadfast love (vv.2–4). The psalm ends as it began (v.22), and Psalm 104 opens and closes with the same words, a pair of hymns."
+    },
     {
      "v": "3,4",
      "original": "ha-solelakh...ha-go'el...ha-me'atter",
@@ -31667,7 +31769,7 @@
      "v": "45",
      "original": "va-yinnakhem ke-rov khasdav",
      "rendering": "For their sake he remembers his covenant and relents according to his great steadfast love.",
-     "why": "Nakhum again (cf. Ps 77:2; Amos 7:3). God’s relenting is not weakness but the expression of khesed — covenant faithfulness overriding the full measure of deserved judgment."
+     "why": "Nacham again (cf. Ps 77:2; Amos 7:3). God’s relenting is not weakness but the expression of khesed — covenant faithfulness overriding the full measure of deserved judgment."
     }
    ]
   },
@@ -31875,6 +31977,12 @@
    ],
    "notes": [
     {
+     "v": "1",
+     "original": "halelu Yah — praise Yah (the Hallel begins)",
+     "rendering": "Praise Yah!",
+     "why": "“Praise Yah!” Psalms 113–118 are the Hallel, sung at Passover and the other pilgrim feasts. At the Passover meal, 113 and 114 come before supper and 115–118 after it. So the hymn Jesus and his disciples sing before they go out to the Mount of Olives (Matt 26:30) was very likely this Hallel."
+    },
+    {
      "v": "3",
      "original": "mi-mizrakh shemesh ad mevo'o",
      "rendering": "From where the sun comes up to where it goes down, let the name of YHWH be praised.",
@@ -31964,7 +32072,7 @@
   },
   "116": {
    "intro": [
-    "Psalm 116 is a thanksgiving song after near-death deliverance, sung as part of the Hallel at Passover. Paul quotes verse 10 in 2 Corinthians 4:13: “I believed, and so I spoke.” Verse 15 — “precious in the sight of the LORD is the death of his saints” — is one of the most theologically dense lines in the Psalter: God does not take lightly the death of those who belong to him. The cup of salvation (v. 13) became deeply resonant in the Christian tradition — at the Last Supper, Jesus took the cup after singing this very Hallel."
+    "Psalm 116 is a thanksgiving song after near-death deliverance, sung as part of the Hallel at Passover. Paul quotes verse 10 in 2 Corinthians 4:13: “I trusted, and so I spoke.” Verse 15 — “precious in the sight of the LORD is the death of his saints” — is one of the most theologically dense lines in the Psalter: God does not take lightly the death of those who belong to him. The cup of salvation (v. 13) became deeply resonant in the Christian tradition — at the Last Supper, Jesus took the cup after singing this very Hallel."
    ],
    "notes": [
     {
@@ -31980,10 +32088,16 @@
      "why": "Peti: the simple, the naive, the unsophisticated — one without the resources or wisdom to protect themselves. God’s care for the vulnerable extends even to the unwary."
     },
     {
+     "v": "10",
+     "original": "he’emanti ki adabber — I trusted, for I will speak (the Greek: I believed, therefore I spoke)",
+     "rendering": "I trusted, and so I spoke",
+     "why": "“I trusted, and so I spoke.” The Hebrew is hard: perhaps “I kept trusting even when I said, ‘I am crushed.’” The Greek reads “I believed, therefore I spoke,” and Paul quotes it of preaching under pressure (2 Cor 4:13). The Fireside uses the same words in both places: “I trusted, and so I spoke.”"
+    },
+    {
      "v": "13",
      "original": "kos yeshu'ot essa",
      "rendering": "I will lift up the cup of rescue and call out the name of YHWH.",
-     "why": "At Passover, the third cup was called “the cup of salvation.” Jesus takes this cup at the Last Supper and identifies it with the new covenant in his blood (Luke 22:20)."
+     "why": "Psalm 116 belongs to the Hallel, sung over the cups of the Passover meal. Jesus takes this cup at the Last Supper and identifies it with the new covenant in his blood (Luke 22:20)."
     },
     {
      "v": "15",
@@ -32121,6 +32235,18 @@
      "why": "The spoken utterance, the verbal pledge. Often used where the psalmist hopes in a specific divine promise."
     },
     {
+     "v": "1",
+     "original": "ashrei temimei-darekh — happy are those whole in the way (aleph, the first of 22 stanzas)",
+     "rendering": "Happy are those whose road runs whole and true, who walk in the Torah of YHWH.",
+     "why": "Psalm 119 is the longest chapter in the Bible: 176 verses, eight for each of the twenty-two Hebrew letters, every verse of a stanza beginning with its letter. Nearly every verse names God’s word with one of eight words: Torah, testimonies, precepts, statutes, commands, judgments, word and promise. The Fireside heads each stanza with its letter."
+    },
+    {
+     "v": "11",
+     "original": "belibbi tsafanti imratekha — in my heart I have treasured your promise",
+     "rendering": "I have stored up your promise in my heart, so that I won’t sin against you.",
+     "why": "“I have stored up your promise in my heart.” Imrah is a thing said, in Psalm 119 often God’s promise. Tsafan is to treasure, to put away safe like grain. The King James’s “Thy word have I hid in mine heart” made it a memory verse. The Fireside says “promise,” keeping it apart from davar, word."
+    },
+    {
      "v": "89",
      "original": "le-olam YHWH devarekha nitsav ba-shamayim",
      "rendering": "Forever, YHWH, your word stands firm in the heavens.",
@@ -32145,6 +32271,12 @@
     "Psalm 120 is the first of fifteen Songs of Ascents (Psalms 120–134) — a collection of pilgrimage songs sung as worshipers made their way up to Jerusalem for the three great festivals. The collection begins with the pilgrim still far from home, surrounded by hostile people (Meshech and Kedar are distant, warlike peoples), longing for peace. The journey toward Zion begins in exile. The deceitful tongue as the central enemy is apt: before the pilgrim can arrive at the place of blessing, they must navigate a world of lies."
    ],
    "notes": [
+    {
+     "v": "1",
+     "original": "shir hamma’alot — a song of ascents (the first of fifteen)",
+     "rendering": "A song of ascents.",
+     "why": "“A song of ascents.” Fifteen psalms, 120–134, carry this heading. They were probably sung by pilgrims going up to Jerusalem; the Mishnah links them to the fifteen steps where the Levites sang in the temple. They begin far off, among strangers “in Meshech” (120:5), and end in the temple at night (134:1)."
+    },
     {
      "v": "4",
      "original": "gakhali retamim",
@@ -32330,7 +32462,7 @@
      "v": "1",
      "original": "im-YHWH lo-yivneh bayit shav amlu vonaiv bo",
      "rendering": "Unless YHWH builds the house, its builders labor for nothing. Unless YHWH guards the city, the watchman stays awake for nothing.",
-     "why": "Shav: emptiness, vanity, nothingness. The same word as Ecclesiastes’ hevel. Effort without God’s undergirding produces not accomplishment but void."
+     "why": "Shav: emptiness, vanity, nothingness. A near neighbor of Ecclesiastes’ hevel. Effort without God’s undergirding produces not accomplishment but void."
     },
     {
      "v": "2",
@@ -32411,7 +32543,7 @@
      "v": "1",
      "original": "mi-ma'amaqqim qeratikha YHWH",
      "rendering": "Out of the depths I cry to you, YHWH.",
-     "why": "Ma'amaqqim: the deep places, the bottom of the pit (cf. Ezek 27:34 of the sea’s depths). Luther said this was the psalm that taught him the Reformation’s central insight: grace alone."
+     "why": "Ma'amaqqim: the deep places, the bottom of the pit (cf. Ezek 27:34 of the sea’s depths). Luther made it a hymn and counted it among his “Pauline psalms,” for teaching grace alone."
     },
     {
      "v": "3",
@@ -32522,7 +32654,7 @@
      "v": "3",
      "original": "tal-Khermon she-yored al-harei Tsion",
      "rendering": "It is like the dew of Hermon falling on the mountains of Zion. For that is where YHWH has ordered his blessing",
-     "why": "Hermon (9,000 ft) receives heavy moisture; Zion is 150 miles south. The image is of blessing flowing beyond all natural boundaries. God’s commanded blessing similarly exceeds geography."
+     "why": "Hermon (over 9,000 ft) receives heavy dew; Zion is about 120 miles south. The image is of blessing flowing beyond all natural boundaries. God’s commanded blessing similarly exceeds geography."
     }
    ]
   },
@@ -32694,15 +32826,21 @@
     },
     {
      "v": "13",
-     "original": "ki-attah qanitah kilyotai tsesakhtani be-veten immi",
+     "original": "ki-attah qanitah kilyotai tesukkeni be-veten immi",
      "rendering": "For you shaped my inner parts. You knit me together in my mother’s womb.",
-     "why": "Kilyotai: kidneys, inner organs — the seat of emotion and deep feeling. Tsesakhtani: wove, knitted together (used of embroidery). The body is intricate divine weaving."
+     "why": "Kilyotai: kidneys, inner organs — the seat of emotion and deep feeling. Tesukkeni: you wove, knitted together (used of embroidery). The body is intricate divine weaving."
     },
     {
      "v": "14",
      "original": "niflaytah ma'asekha",
      "rendering": "I thank you, for I am made in an awesome and wonderful way. Your works are wonders",
      "why": "Niflaytah: awe-inspiring, beyond human explanation. The psalmist places himself within the category of God’s wonders — my own existence is a marvellous act of God."
+    },
+    {
+     "v": "16",
+     "original": "golmi ra’u einekha — your eyes saw my unformed shape",
+     "rendering": "Your eyes saw me before I had a shape.",
+     "why": "“Your eyes saw me before I had a shape.” Golem, found only here, is something rolled up and unformed: the body in the womb before it is finished (v.15). Later Jewish legend gave the word to a clay man brought to life. God’s book already holds every day “before a single one of them had come.”"
     },
     {
      "v": "23",
@@ -32913,7 +33051,7 @@
      "v": "7,8,9",
      "original": "YHWH...YHWH...YHWH",
      "rendering": "who sets things right for the crushed and hands bread to the hungry. YHWH lets the prisoners go",
-     "why": "Seven actions of God in three verses, each introduced by YHWH as subject. The sevenfold enumeration mirrors creation’s completeness — God’s care for the vulnerable is total."
+     "why": "YHWH is named as the one who acts five times in three verses, each time for someone helpless: the crushed, the hungry, prisoners, the blind, the bowed down, the stranger, the orphan and the widow. God’s care for the vulnerable is the substance of his reign (v.10)."
     },
     {
      "v": "8",
