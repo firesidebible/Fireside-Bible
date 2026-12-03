@@ -1,0 +1,255 @@
+# Print edition: where things stand (2026-12-03, evening)
+
+Read this together with `claude/print-edition-plan.md` (decisions, specs) and `claude/print-build-v2.md` (the current `prep.py` and `stamp.py`; **apply the `stamp.py` fix below**). This doc replaces the plan's "Blockers found" and "Where things stand" sections.
+
+## Starting a new session
+1. Clone the repo with push access: `add_repo firesidebible/Fireside-Bible`, access "push". If the session's automatic approval check refuses, ask Pop to confirm and retry once (on Nov 30 it was refused once, then went through after Pop approved). Read-only fallback: `add_repo` with access "read" (the repo is public).
+2. Rebuild the work folder `/home/claude/print/` from `claude/print-build-v2.md` (`prep.py`, `stamp.py`) and `claude/print-edition-plan.md` (`build.js`, `patch.py`), plus `vtext.py`, `bcheck.py` and `movemk.py` below. Set `NODE_PATH=/opt/npm-tools/node_modules`. The scripts expect the repo at `/home/claude/fireside-bible`. (With a hand list, `prep.py` ignores MAXPER and WORDS: `python3 prep.py BOOK 0 0 BOOK.hand.json`.) The docx skill's `soffice.py` is under `/root/.claude/skills/synced/*/docx/scripts/office/`.
+3. The note lists are `claude/print-notes-<book>.json`, each `[ref, category, lemma, text]`. Convert one to prep.py's hand-list form, `{"ch": [{"v", "orig", "why"}]}`, and run `python3 prep.py BOOK 0 0 BOOK.hand.json`.
+4. Opening a PR: `gh pr create` fails (GraphQL is blocked). Use `gh api repos/firesidebible/fireside-bible/pulls -f title=… -f head=BRANCH -f base=main -F body=@body.md`.
+5. Branch each book's PR from the latest `origin/main` (`git fetch --depth=5 origin main && git checkout -B BOOK-notes-vol1 origin/main`). **Stack a branch on another book's branch only while that book's PR is still open** (the books sit next to each other in both JSON files); say so in the PR body.
+6. The Hebrew (morphhb, Leningrad text) is reachable too: `curl -sL -o /home/claude/morphhb/wlc/Josh.xml https://raw.githubusercontent.com/openscriptures/morphhb/master/wlc/Josh.xml` (OSIS book codes: Josh, Judg, Ruth, 1Sam …). `heb.py` is in `claude/ot-voice-isaiah-joshua-judges-kings.md`.
+
+## Ready
+- **`main` has #288–#294 merged** (Dec 3): Joshua, Judges and Ruth notes; 1 Samuel's 18 verse markers (#292); Ruth's typography (#293); curly apostrophes in every heading (#294). The Bible now has no straight apostrophes in text or headings.
+- **Open: PR #PRNUM, 1 Samuel's notes** (branch `claude/project-thread-x8y9oq`, from `main` 4d3e485): 19 new notes and 13 slip fixes in `fsb-notes.json`, plus this doc, `claude/notes-vol1-1samuel.md` and `claude/print-notes-1samuel.json`. No markers moved. (The thread that did 1 Samuel could not write to the claude.ai project, so its docs went into the repo's `claude/` folder in the PR; copy them to the project if the project stays the source of truth.)
+- **2 Samuel is next.** If #PRNUM is still open, stack 2 Samuel's branch on it and say so in the PR body; otherwise branch from `main`.
+- **Every book is in the Fireside voice.** **Every chapter has pinned verse markers** (35,275; see `claude/verse-markers-backfill.md`).
+- **The print build uses the pinned markers.** Genesis through Ruth, Mark and Matthew all build cleanly.
+- **Two-column layout confirmed.** Every font in the PDFs is embedded, as KDP requires.
+- **Note lists:**
+  - Matthew: 53 (`claude/notes-vol1-matthew.md`)
+  - Genesis: 84 (`claude/notes-vol1-genesis.md`)
+  - Exodus: 71 (`claude/notes-vol1-exodus.md`)
+  - Leviticus: 57 (`claude/notes-vol1-leviticus.md`)
+  - Numbers: 67, ten of them new (`claude/notes-vol1-numbers.md`); merged as #287
+  - Deuteronomy: 66, 22 of them new (`claude/notes-vol1-deuteronomy.md`); merged as #288
+  - Joshua: 43, 23 of them new, five marked cut-first (`claude/notes-vol1-joshua.md`); merged as #289
+  - Judges: 43, 17 of them new, five marked cut-first (`claude/notes-vol1-judges.md`); merged as #290
+  - Ruth: 6, 2 of them new, one marked cut-first (`claude/notes-vol1-ruth.md`); merged as #291
+  - 1 Samuel: 53, 19 of them new, six marked cut-first (`claude/notes-vol1-1samuel.md`); PR #PRNUM
+  - **Total so far: 543.**
+- **Decision (Pop, Dec 1): "We definitely don't want to print weak notes. That's wasted space."** Where a book's repo notes run short of its share, write new notes for the best-known verses that have none (and add them to the repo in the book's PR). If a book still falls short of its share with only strong notes, print fewer rather than pad.
+- **Doubles count as weak.** A repo note that only repeats an approved note from an earlier book is left out, and a new note takes its place. Check each book's picks against the earlier `print-notes-*.json` lists. (Joshua had ten. Ruth had six: *kanaf* (Deut 22:30), the levirate and sandal (Deut 25:5), the *go'el* (Lev 25:25; Gen 48:16), Perez to David (Gen 38:29), Rahab and Matt 1:5 (Josh 6:25), *chesed* as a word (Gen 24:12).) **1 Samuel checked these** (and more; see its notes doc): Hannah's "no rock like our God" (Deut 32:4), "YHWH kills and makes alive" (Deut 32:39), *hinneni* and Samuel's call (Gen 22:1), Amalek (Deut 25:19), "It's me they're throwing away" (Judg 8:23), the Spirit "rushes upon" Saul and David (Judg 14:6), "the Spirit of YHWH has left Saul" (Judg 16:20), Saul's yoke of oxen (Judg 19:29), Eli's sons don't know YHWH (Judg 2:10), "from Dan to Beersheba" (Judg 20:1), *mashiach* (Exod 30:25), the Moabite question and 1 Sam 17:55 (Ruth 4:17). **For 2 Samuel, check at least:** the Book of Jashar (Josh 10:13), the Gibeonite oath (Josh 9:14), Abimelech's millstone (Judg 9:53), Jerubbesheth (Judg 6:32); from 1 Samuel's list: the Amalekite's story and his death (2 Sam 1:6–10, 1:14, in the 1 Sam 31:4 note), "beyond the love of women" (2 Sam 1:26, in 1 Sam 18:1), "David's heart strikes him" (2 Sam 24:10, in 1 Sam 24:4), "dead dog" (2 Sam 9:8, 16:9, in 1 Sam 24:14), the crown's precious stones (2 Sam 12:30, in 1 Sam 3:1), Goliath's kin and the Raphah giants (2 Sam 21:22, in 1 Sam 17:40), Adullam's cave (2 Sam 23:13, in 1 Sam 22:2), the Ebenezer hymn line (1 Sam 7:12; 2 Sam 7:18 is free). Elhanan and Goliath (2 Sam 21:19) is not used yet, nor David's "Who am I?" (2 Sam 7:18). *Nagid* is explained at 1 Sam 9:16, the "harmful spirit" at 1 Sam 16:14, *mashiach* at Exod 30:25.
+- **Text decisions (Pop, Nov 30):**
+  - Gen 4:8: keep "Let's go out to the field."
+  - Matt 15:5: keep "Korban."
+  - Matt 23:24: "galma" → "qalma."
+  - Matthew's *splanchnizomai*: keep both renderings.
+
+## Next steps, in order
+1. ~~Switch the print build to the pinned markers~~ (done).
+2. **Note selection for Vol. 1**, book by book (543 of ~1,500–1,900 done; **2 Samuel next**, after 1 Samuel in PR #PRNUM), using the approved method:
+   - read every note in the book, and the book's voice doc (`claude/ot-voice-<book>.md`) for its text decisions and MT policy (Ruth's and 1–2 Samuel's choices are in `claude/voice-workflow.md`);
+   - rank in the four agreed categories: (1) Hebrew kept against the Greek, or a famous reading; (2) key-word choices; (3) best-known verses; (4) wordplay and names;
+   - ~45–55 words each, trimmed by hand;
+   - transliteration only (no Hebrew script);
+   - skip names the text already glosses, unless the note adds something;
+   - check every claim against the Fireside text (`vtext.py`), including every "Rendered '…'" claim, and every quotation of another book against that book's Fireside text (`fv.py` below);
+   - **run `bcheck.py` on the book, then the head/tail check, and move any slipped verse markers in the same PR** (Deuteronomy had 14, Joshua 17, Judges 17, Ruth 0, 1 Samuel 18, all in #292);
+   - fix slips found in the full notes in the repo too, in a PR;
+   - write new notes where the repo is thin or doubles earlier books (see the decisions above);
+   - mark a cut-first set;
+   - build a sample PDF and send it;
+   - write `claude/notes-vol1-<book>.md` and `claude/print-notes-<book>.json`, and update this doc.
+
+   Each book's share is in proportion to its words: about 2.0–2.5 notes per 1,000 words of the book (Vol. 1 is 784,491 words). E.g. 1 Samuel (22,499 words) 45–56, 2 Samuel (18,678) 37–47, Mark 29–37, Luke 48–61, John 37–47.
+3. **Full Vol. 1 PDF** (OT + NT) as a KDP-ready PDF, under 800 pages. Before it, install static Gelasio Bold/Italic, because bold currently comes out as a Type 3 font. **Before it, also run `bcheck.py` and the head/tail check on every book** (see below), and use the fixed `stamp.py`.
+4. **Vol. 2 (Apocrypha)** with no notes, at 10–10.5 pt.
+5. KDP prep: front matter, title pages, cover specs.
+
+## stamp.py fix (Dec 3): column split on even pages
+`stamp.py` split the two columns at the page's middle (`mid=W/2`). On even pages the mirrored margins shift the text block left, so the right column starts at about 246 pt, left of 252, and a chapter marker at the top of the right column was counted as left-column. Ruth p. 3 read "RUTH 3" on a page of chapter 4. Tested on test builds of Judges and Genesis: the old code got Judges p. 2 and Genesis pp. 6, 7, 12, 13, 22, 23 wrong; the fix gets them right and changes nothing on odd pages. **Earlier sample PDFs have a few wrong even-page heads.** In `stamp.py` (`claude/print-build-v2.md`), replace
+```python
+    body=[w for w in words if w[1]>=hb]; mid=W/2
+```
+with
+```python
+    body=[w for w in words if w[1]>=hb]
+    # column split at the middle of the text block (mirrored margins shift it on even pages)
+    mid=(mark[0][0]+TW/2) if mark else W/2
+```
+
+## Open questions noticed in the tests
+- OT quotations inside Gospel prose are set as plain prose (their `kind` is `prose`); the project style asks for indented italics.
+- The large gold chapter numeral sits close to a section head set directly above it (e.g. Gen 6, Gen 18). Check at proof.
+- **Verse markers still slip** where a verse starts mid-sentence or a new line of dialogue. Deuteronomy, Joshua, Judges, Ruth and 1 Samuel have been swept so far (Ruth, the hand-built voice pilot, had none; 1 Samuel had 18, mostly the Judges pattern). The other books need the same sweep, best done with each book's notes. In Joshua most slips were in town and king lists (a name left at the end of the verse before). In Judges most were a quotation put ahead of its speaker ("“Who is Abimelech,” says Gaal…"), with the marker left at the speaker. Pass 1 misses many of both kinds; pass 3 (`bcheck23.py`) finds them.
+- Stale "Rendered '…'" claims in the full notes may run through other books whose notes predate their voice rework; a scripted pass over every book would find them. (Ruth had one stale quotation, 3:11's "worthy man" for 2:1, fixed in #291. 1 Samuel had eight, fixed in #PRNUM. A quick check: pull every ‘…’ and “…” of three words or more from a book's `why` fields and look each up in `BOOK.vt.json`; most misses are quotations of other books, read them by eye.)
+- Numbers' repo notes mix two `v` styles: "1:1" in chs 1–6, bare "11" from ch 7 on. New notes follow each chapter's style; insert them in verse order without re-sorting the existing notes. (Joshua and Ruth use "c:v" throughout.)
+- **Heb 13:5** (Pop's open decision from the Deuteronomy voice work): the Deut 31:8 print note says Hebrews quotes the Greek. If Hebrews is changed, change that note's last sentence.
+- ~~Josh 3:16 ketiv/qere~~: Pop, Dec 3: "at" is fine. The text keeps "at Adam".
+- **Judg 18:30–31:** the parenthesis explaining the raised *nun* runs across a paragraph break ("…raised above the line. / Without it, the name reads Moses.) So they keep…"). The marker is fixed in #290; joining the paragraph is a text change for a voice PR, if Pop wants it.
+- ~~Ruth typography~~: Pop, Dec 3: fix it. **PR #293** (stacked on #291) rewrites Ruth's 12 em dashes and curls every apostrophe; markers and note renderings follow.
+
+## vtext.py
+Writes `BOOK.vt.json` = `{"c:v": verse text}` from the pinned markers, for checking notes against the Fireside text (poetry lines joined with " / ").
+```python
+import json,sys
+d=json.load(open('/home/claude/fireside-bible/fsb-content.json'))
+bk=[b for t in d['testaments'] for b in t['books'] if b['name']==sys.argv[1]][0]
+V={}
+for ch in bk['chapters']:
+    P=ch['paragraphs'];M=ch['verses']
+    for i,(pi,off,v) in enumerate(M):
+        if i+1<len(M) and M[i+1][0]==pi: end=M[i+1][1]; t=P[pi][off:end]
+        else:
+            t=P[pi][off:]
+            j=pi+1; stop=M[i+1][0] if i+1<len(M) else len(P)
+            while j<stop:
+                if ch['kinds'][j]!='heading': t+=' / '+P[j]
+                j+=1
+            if i+1<len(M):
+                t+=' / '+P[M[i+1][0]][:M[i+1][1]] if M[i+1][1]>0 else ''
+        V[f"{ch['number']}:{v}"]=t.strip()
+json.dump(V,open(f'/home/claude/print/{sys.argv[1]}.vt.json','w'),ensure_ascii=False)
+```
+Usage: `python3 vtext.py Deuteronomy`, then look up `V['6:4']` etc.
+
+## fv.py: any verse in any book
+For checking quotations of other books: `python3 fv.py "Psalms 1:2" "Hosea 2:15"`.
+```python
+import json,sys
+d=json.load(open('/home/claude/fireside-bible/fsb-content.json'))
+B={b['name']:b for t in d['testaments'] for b in t['books']}
+def verse(bk,c,v):
+    ch=bk['chapters'][c-1]; P=ch['paragraphs']; M=ch['verses']
+    i=[k for k,m in enumerate(M) if m[2]==v]
+    if not i: return None
+    i=i[0]; pi,off,_=M[i]
+    if i+1<len(M) and M[i+1][0]==pi: return P[pi][off:M[i+1][1]].strip()
+    t=P[pi][off:]; j=pi+1; stop=M[i+1][0] if i+1<len(M) else len(P)
+    while j<stop:
+        if ch['kinds'][j]!='heading': t+=' / '+P[j]
+        j+=1
+    if i+1<len(M) and M[i+1][1]>0: t+=' / '+P[M[i+1][0]][:M[i+1][1]]
+    return t.strip()
+for a in sys.argv[1:]:
+    bn,cv=a.rsplit(' ',1); c,v=map(int,cv.split(':'))
+    print(f'{a}: {verse(B[bn],c,v)}')
+```
+
+## bcheck.py: verse-boundary check against the WEB
+The WEB is on GitHub, which the workspace can reach: `curl -sL -o /home/claude/webdl/BOOK.json https://raw.githubusercontent.com/TehShrike/world-english-bible/master/json/<book>.json` (lower-case, no spaces, e.g. `deuteronomy`, `1samuel`). Three passes, all needed:
+
+**Pass 1, content words.** For each pair of adjacent verses, it tries every clause break in their joined text and flags a cut that matches the WEB's content words better than the current one. Run with gain ≥ 1 and read every flag; most are noise.
+```python
+import json,re,sys
+WEBF,BOOK=sys.argv[1],sys.argv[2]
+W={}
+for e in json.load(open(WEBF)):
+    if 'verseNumber' in e and 'value' in e:
+        k=f"{e['chapterNumber']}:{e['verseNumber']}"; W[k]=W.get(k,'')+' '+e['value']
+d=json.load(open('/home/claude/fireside-bible/fsb-content.json'))
+bk=[b for t in d['testaments'] for b in t['books'] if b['name']==BOOK][0]
+STOP=set('the and that this with from they them their your you have will shall into unto there were what when which said says because for not are his him was who all but out has had then been also upon over before those these its it’s don’t won’t can’t whom yourselves yourself himself any every one ones made make'.split())
+def cw(t):
+    out=set()
+    for w in re.findall(r"[A-Za-z’']+",t.lower()):
+        w=w.strip("’'")
+        if len(w)>3 and w not in STOP: out.add(w[:5])
+    return out
+for ch in bk['chapters']:
+    c=ch['number']; P=ch['paragraphs']; M=ch['verses']
+    for i in range(len(M)-1):
+        (p1,o1,v1),(p2,o2,v2)=M[i],M[i+1]
+        endp,endo=(M[i+2][0],M[i+2][1]) if i+2<len(M) else (len(P)-1,len(P[-1]))
+        pi,off=p1,o1; seg=''; cut=None
+        while True:
+            if ch['kinds'][pi]!='heading':
+                stop=endo if pi==endp else len(P[pi])
+                if pi==p2: cut=len(seg)+(o2-off)
+                seg+=P[pi][off:stop]+' '
+            if pi>=endp: break
+            pi+=1; off=0
+        if cut is None: continue
+        a=cw(W.get(f'{c}:{v1}','')); b=cw(W.get(f'{c}:{v2}',''))
+        cuts=[0]+[m.end() for m in re.finditer(r'[.;:!?,”"]\s+',seg)]
+        def score(k): return len(cw(seg[:k])&a)+len(cw(seg[k:])&b)
+        cur=score(cut); best=max(cuts,key=score)
+        if score(best)-cur>=1 and best!=cut:
+            print(f'{c}:{v2} gain {score(best)-cur}\n  NOW : …{seg[max(0,cut-60):cut]}‖{seg[cut:cut+60]}…\n  BEST: …{seg[max(0,best-60):best]}‖{seg[best:best+60]}…\n  WEB{v2}: {W.get(f"{c}:{v2}","").strip()[:90]}')
+```
+**Pass 2, lengths.** A paraphrase shares few exact words, so pass 1 misses some slips (Deut 16:20, 18:11, 30:20 scored 0). Flag adjacent verses where one is much shorter than its WEB verse and the next much longer, and read both against the WEB:
+```python
+r={k:len(V[k].replace(' / ',' ').split())/max(1,len(W.get(k,'').split())) for k in V}
+# flag pairs with (r[a]<0.85 and r[b]>1.15) or (r[a]>1.15 and r[b]<0.85), and abs(r[a]-r[b])>0.45
+```
+Also check that no line ending in a lead-in (`V[k].rstrip().endswith(':')`, e.g. "And he says:") sits at the end of the verse before, unless the WEB verse itself ends in the lead-in.
+
+**Passes 2 and 3 and the lead-in check: `bcheck23.py WEB.json BOOK`** (needs `BOOK.vt.json` from `vtext.py`). Pass 3 prints every verse's last clause and the next verse's first clause when either is short (≤ 7 words), beside the WEB's verse end and next verse start. Read it all (about 200 pairs for Judges, ten minutes); scoring them automatically was unreliable. Then print the suspects in full with `show.py BOOK WEB.json c:a-b …` before moving anything.
+```python
+import json,re,sys
+WEBF,BOOK=sys.argv[1],sys.argv[2]
+V=json.load(open(f'/home/claude/print/{BOOK}.vt.json'))
+W={}
+for e in json.load(open(WEBF)):
+    if 'verseNumber' in e and 'value' in e:
+        k=f"{e['chapterNumber']}:{e['verseNumber']}"; W[k]=W.get(k,'')+' '+e['value']
+ks=list(V)
+r={k:len(V[k].replace(' / ',' ').split())/max(1,len(W.get(k,'').split())) for k in V}
+print('=== PASS 2')
+for a,b in zip(ks,ks[1:]):
+    if a.split(':')[0]!=b.split(':')[0]: continue
+    if ((r[a]<0.85 and r[b]>1.15) or (r[a]>1.15 and r[b]<0.85)) and abs(r[a]-r[b])>0.45:
+        print(f'{a} {r[a]:.2f} | {b} {r[b]:.2f}\n  F{a} …{V[a][-80:]}\n  F{b} {V[b][:80]}\n  W{b} {W[b].strip()[:80]}')
+print('=== LEAD-INS')
+for k,t in V.items():
+    if t.rstrip().endswith(':') and not W.get(k,'').rstrip().endswith((':',',')): print(k,'…'+t[-60:],'| W:',W.get(k,'').strip()[-50:])
+print('=== PASS 3')
+for a,b in zip(ks,ks[1:]):
+    if a.split(':')[0]!=b.split(':')[0]: continue
+    ta=V[a].replace(' / ',' | '); tb=V[b].replace(' / ',' | ')
+    pa=re.split(r'(?<=[.!?”’|])\s+',ta); pb=re.split(r'(?<=[.!?”’|])\s+',tb)
+    tail=pa[-1] if len(pa)>1 else ''; head=pb[0] if len(pb)>1 else ''
+    if (tail and len(tail.split())<=7) or (head and len(head.split())<=7):
+        wa=W[a].split(); wb=W[b].split()
+        print(f'{b}: …{tail if tail and len(tail.split())<=7 else ""} ‖ {head if head and len(head.split())<=7 else ""}\n    W: …{" ".join(wa[-7:])} ‖ {" ".join(wb[:9])}')
+```
+`show.py BOOK WEB.json 1:11-12 …` prints each Fireside verse over its WEB verse:
+```python
+import json,sys
+B,WF=sys.argv[1],sys.argv[2]
+V=json.load(open(f'/home/claude/print/{B}.vt.json'))
+W={}
+for e in json.load(open(WF)):
+    if 'verseNumber' in e and 'value' in e:
+        k=f"{e['chapterNumber']}:{e['verseNumber']}"; W[k]=W.get(k,'')+' '+e['value']
+for a in sys.argv[3:]:
+    c,r=a.split(':'); s,e=map(int,r.split('-'))
+    for v in range(s,e+1):
+        k=f'{c}:{v}'; print(f'{k} F: {V.get(k)}\n     W: {W.get(k,"").strip()}')
+    print('---')
+```
+
+**Moving markers: `movemk.py BOOK moves.json`**, where `moves.json` is `[[chapter, verse, "anchor phrase"], …]`. The anchor must occur exactly once between the neighbouring markers. It sets the marker, validates order, word starts, no marker in a heading, and that each same-chapter heading's range starts at the next marker, then writes `fsb-content.json` with `json.dumps(d, ensure_ascii=False, indent=1)` (no trailing newline).
+```python
+import json,re,sys
+F='/home/claude/fireside-bible/fsb-content.json'
+d=json.load(open(F))
+bk=[b for t in d['testaments'] for b in t['books'] if b['name']==sys.argv[1]][0]
+moves=json.load(open(sys.argv[2]))
+for c,v,anc in moves:
+    ch=bk['chapters'][c-1]; P=ch['paragraphs']; M=ch['verses']
+    i=[k for k,m in enumerate(M) if m[2]==v][0]
+    lo=M[i-1][0]; hi=M[i+1][0] if i+1<len(M) else len(P)-1
+    hits=[(pi,P[pi].find(anc)) for pi in range(lo,hi+1) if ch['kinds'][pi]!='heading' and anc in P[pi]]
+    assert len(hits)==1 and P[hits[0][0]].count(anc)==1,(c,v,anc,hits)
+    pi,off=hits[0]; old=M[i][:]; M[i]=[pi,off,v]
+    print(c,v,old,'->',M[i])
+for ch in bk['chapters']:
+    P=ch['paragraphs'];K=ch['kinds'];M=ch['verses']
+    assert [m[2] for m in M]==sorted(m[2] for m in M)
+    assert [(m[0],m[1]) for m in M]==sorted((m[0],m[1]) for m in M),ch['number']
+    for pi,off,v in M:
+        assert K[pi]!='heading'
+        assert off==0 or P[pi][off-1]==' ',(ch['number'],v)
+    for pi,(p,k) in enumerate(zip(P,K)):
+        if k=='heading':
+            m=re.search(r'·\s*(?:(\d+):)?(\d+)',p)
+            if m and int(m.group(1) or ch['number'])==ch['number']:
+                nxt=[x for x in M if x[0]>pi][0]
+                assert nxt[2]==int(m.group(2)) and nxt[1]==0,(ch['number'],p,nxt)
+open(F,'w').write(json.dumps(d,ensure_ascii=False,indent=1))
+print('ok')
+```
+After moving, confirm with `git diff --stat` that only the moved lines changed, and that every chapter's `paragraphs` and `kinds` are identical to `origin/main`.
