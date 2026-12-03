@@ -4,7 +4,7 @@
 
 ## Summary
 - **2 Chronicles' share:** 49–61 notes (24,382 words).
-- **Picked: 50.** 39 come from 39 of the repo's 106 notes, and **11 are new** (marked 🆕), all added to the repo in **PR #NEWPR**. **Cut-first set: 6** (10:16, 11:16, 25:9, 26:10, 35:18, 36:13), which leaves 44 if Pop wants fewer.
+- **Picked: 50.** 39 come from 39 of the repo's 106 notes, and **11 are new** (marked 🆕), all added to the repo in **PR #297**. **Cut-first set: 6** (10:16, 11:16, 25:9, 26:10, 35:18, 36:13), which leaves 44 if Pop wants fewer.
 - **What kind of book it is:** Kings retold from Jerusalem, judged by seeking, leaning and humbling oneself. So the notes lean on where Chronicles differs from Kings (16 notes in group 1) and on its own scenes Kings lacks: Jehoshaphat's singers, Elijah's letter, Manasseh's return, Hezekiah's Passover, Cyrus's last word.
 - **Text decisions used** (`claude/ot-voice-chronicles.md`, `claude/voice-workflow.md`): MT as the text base. Hard spots the notes touch, all kept as the text has them: "a hundred and twenty cubits" (3:4), "three thousand baths" (4:5), "the visions of God" (26:5), "eight years old" (36:9). Key words as the voice doc sets them: *darash* = "seek" (13:22, 16:12), *sha'an* = "lean" (16:7, 32:8), *kana'* = "bow low / humble himself" (7:14, 28:22), *gavah libbo* = "his heart is lifted up" (26:16), *ma'al* = "break faith" (28:22), the Ps 136 refrain "for his steadfast love lasts forever" (5:13, 20:21), *mal'akh* = "messenger" (36:15–16), *lev shalem* = "whole" heart (16:9). Every Hebrew-kept note says "The Fireside keeps the Hebrew" or "each book's Hebrew". No note contradicts a text decision.
 - **Doubles of approved notes, left out or reshaped:** heaven of heavens (2:6, 6:18, in 1 Kgs 8:27); Hiram's mother (2:13–14, in 1 Kgs 7:14); Jachin and Boaz (3:17, in 1 Kgs 7:21); the Sea (4:2, in 1 Kgs 7:23); the glory fills the house (5:14, in Exod 40:34); fire from heaven (7:1, in Lev 9:24); the covenant of salt (13:5, in Lev 2:13); "nothing to you to help" (14:11, in 1 Sam 14:6); "if you seek him" (15:2, in 1 Chr 28:9); Maacah (15:16, in 1 Kgs 15:10); the lying spirit (18:18–22, in 1 Kgs 22:22); Jehosheba (22:11, in 2 Kgs 11:2); "the testimony" (23:11, in 2 Kgs 11:12); the Spirit clothes Zechariah (24:20, in Judg 6:34); the land's Sabbaths (36:21, in Lev 26:34); also not picked for the same reason: Tadmor (8:4), the horses (9:25), Abijah's mother Micaiah (13:2), the chest (24:8), Uzziah's skin disease (26:21), Hinnom (28:3), the tunnel (32:30), Huldah (34:14–22), *ma'al* (36:14), Cyrus stirred (36:22). Reshaped: 3:1 is about the play on "see", not the threshing floor (2 Sam 24:16); 35:22 is about Neco's word "from the mouth of God", where the 2 Kgs 23:29 note only says Chronicles gives a reason; 20:12 points to "the battle isn't yours" (20:15, in 1 Sam 17:47) without explaining it; 36:23 leaves Cyrus's spirit to the 1 Chr 5:26 note; 24:22 uses Matt 23:35, which has no print note yet.
@@ -35,7 +35,7 @@
 
 **9. 21:12** · *mikhtav me’Eliyyahu.* “A letter comes to him from Elijah the prophet,” his only appearance in Chronicles and the only writing credited to him. Kings seems to have Elijah gone already, with Elisha at work under Jehoshaphat (2 Kgs 2:11; 3:11). Perhaps Elijah wrote before he was taken up, or a disciple wrote in his name. (53 words)
 
-**10. 26:5** 🆕 *new note, added in PR #NEWPR* · *bir’ot ha’Elohim.* Zechariah “understands the visions of God.” The Hebrew is bir’ot, in the seeing of God. Many Hebrew copies and the Greek read beyir’at, “in the fear of God,” a single letter more, and many translations follow them. The Fireside keeps the received Hebrew: Zechariah is a seer who guides the young king, as Jehoiada guided Joash. (56 words)
+**10. 26:5** 🆕 *new note, added in PR #297* · *bir’ot ha’Elohim.* Zechariah “understands the visions of God.” The Hebrew is bir’ot, in the seeing of God. Many Hebrew copies and the Greek read beyir’at, “in the fear of God,” a single letter more, and many translations follow them. The Fireside keeps the received Hebrew: Zechariah is a seer who guides the young king, as Jehoiada guided Joash. (56 words)
 
 **11. 29:3** · *patach et-daltot.* In his first month Hezekiah “opens the doors of the house of YHWH and repairs them,” the doors Ahaz had shut (28:24). Kings tells a sadder story: under Assyrian pressure Hezekiah “strips the gold from the doors of the temple” to pay Sennacherib (2 Kgs 18:16). Chronicles remembers the opening, not the stripping. (53 words)
 
@@ -45,9 +45,9 @@
 
 **14. 35:18** · ✂ *cut first* · *mimei Shemu’el hannavi.* “Not since the days of Samuel the prophet has a Passover like it been kept.” Kings says “since the days of the judges” (2 Kgs 23:22), the same span, since Samuel was the last judge. Chronicles has already said Hezekiah’s Passover was unmatched “since the days of Solomon” (30:26). Josiah’s outdoes even that. (53 words)
 
-**15. 35:22** 🆕 *new note, added in PR #NEWPR* · *mippi Elohim.* Josiah “doesn’t listen to the words of Neco from the mouth of God.” Pharaoh speaks for God, and the good king will not hear. He “disguises himself,” as Ahab did (18:29), and cries, “I’m hit, and hit badly,” Ahab’s very words (35:23; 18:33). Kings gives no reason for his death (2 Kgs 23:29). (53 words)
+**15. 35:22** 🆕 *new note, added in PR #297* · *mippi Elohim.* Josiah “doesn’t listen to the words of Neco from the mouth of God.” Pharaoh speaks for God, and the good king will not hear. He “disguises himself,” as Ahab did (18:29), and cries, “I’m hit, and hit badly,” Ahab’s very words (35:23; 18:33). Kings gives no reason for his death (2 Kgs 23:29). (53 words)
 
-**16. 36:9** 🆕 *new note, added in PR #NEWPR* · *ben-shemoneh shanim.* Jehoiachin “is eight years old,” but Kings says “eighteen” (2 Kgs 24:8), and Chronicles adds ten days to his three months. Eighteen fits better: he has wives when he is taken to Babylon (2 Kgs 24:15), and some Hebrew copies and the Greek read eighteen here. The Fireside keeps each book’s Hebrew. (52 words)
+**16. 36:9** 🆕 *new note, added in PR #297* · *ben-shemoneh shanim.* Jehoiachin “is eight years old,” but Kings says “eighteen” (2 Kgs 24:8), and Chronicles adds ten days to his three months. Eighteen fits better: he has wives when he is taken to Babylon (2 Kgs 24:15), and some Hebrew copies and the Greek read eighteen here. The Fireside keeps each book’s Hebrew. (52 words)
 
 ### 2. Recurring key-word choices (8)
 
@@ -55,7 +55,7 @@
 
 **18. 12:8** · *avodati va’avodat mamlekhot.* Judah “will know the difference between serving me and serving the kingdoms of the lands.” Avodah, service, means both labor and worship. Rehoboam had walked away from the Torah of YHWH (12:1); now Judah tastes serving Egypt. The lesson goes back to the exodus, when Egypt made Israel’s lives bitter “with hard labor” (Exod 1:14). (55 words)
 
-**19. 13:22** 🆕 *new note, added in PR #NEWPR* · *bemidrash hannavi Iddo.* Abijah’s story is written “in the commentary of the prophet Iddo.” The word is midrash, from darash, to seek or search out. It appears here and in “the commentary on the Book of the Kings” (24:27), and nowhere else in the Bible. Later Jewish teachers gave the name midrash to their searching interpretation of Scripture. (55 words)
+**19. 13:22** 🆕 *new note, added in PR #297* · *bemidrash hannavi Iddo.* Abijah’s story is written “in the commentary of the prophet Iddo.” The word is midrash, from darash, to seek or search out. It appears here and in “the commentary on the Book of the Kings” (24:27), and nowhere else in the Bible. Later Jewish teachers gave the name midrash to their searching interpretation of Scripture. (55 words)
 
 **20. 16:7** · *behisha’enkha.* “Because you leaned on the king of Aram… and didn’t lean on YHWH your God.” Sha’an, to lean, is Chronicles’ word for trust. Asa once prayed, “on you we lean” (14:11), and Judah won under Abijah because “they lean on YHWH” (13:18). Now Asa buys Aram’s help with the temple’s silver (16:2). (52 words)
 
@@ -81,7 +81,7 @@
 
 **30. 17:9** · *sefer torat YHWH.* Jehoshaphat’s officials and Levites go town to town “with the Book of the Torah of YHWH in their hands,” teaching the people. It is the first such teaching mission in Israel’s story, and peace follows: “The dread of YHWH falls on all the kingdoms” (17:10). Ezra’s Levites will do it again (Neh 8:7). (53 words)
 
-**31. 20:7** 🆕 *new note, added in PR #NEWPR* · *zera Avraham ohavkha.* Jehoshaphat calls on God for “the seed of Abraham your friend.” Ohavkha, “the one who loves you,” becomes Abraham’s title. Isaiah has God say “Abraham my friend” (Isa 41:8), and James says he “got the name Friend of God” (Jas 2:23). In Arabic he is still al-Khalil, the Friend, and Hebron bears the name. (54 words)
+**31. 20:7** 🆕 *new note, added in PR #297* · *zera Avraham ohavkha.* Jehoshaphat calls on God for “the seed of Abraham your friend.” Ohavkha, “the one who loves you,” becomes Abraham’s title. Isaiah has God say “Abraham my friend” (Isa 41:8), and James says he “got the name Friend of God” (Jas 2:23). In Arabic he is still al-Khalil, the Friend, and Hebron bears the name. (54 words)
 
 **32. 20:12** · *ki alekha eineinu.* “We don’t even know what to do. But our eyes are on you.” Jehoshaphat’s prayer ends in plain helplessness, and that is its strength. Ammon, Moab and Mount Seir have come against Judah (20:22), and Judah has nothing to set against them. The answer comes through a Levite: “the battle isn’t yours, it’s God’s” (20:15). (55 words)
 
@@ -89,25 +89,25 @@
 
 **34. 24:22** · *yere YHWH veyidrosh.* “May YHWH see it, and may he seek it out!” Stoned in the temple court (24:21), Zechariah cries out. Jesus seems to remember him: “from the blood of Abel… to the blood of Zechariah son of Berekiah, the one you killed between the sanctuary and the altar” (Matt 23:35). Abel to Zechariah: first book to last. (56 words)
 
-**35. 25:9** 🆕 *new note, added in PR #NEWPR* · ✂ *cut first* · *yesh laYHWH latet lekha harbeh mizzeh.* “And the hundred talents I’ve handed to Israel’s troops?” Amaziah has hired northern soldiers, and the man of God tells him to send them home and lose the money. “YHWH has far more than that to give you.” Amaziah obeys and wins in Edom, but the troops he dismissed raid Judah’s towns (25:10, 13). (54 words)
+**35. 25:9** 🆕 *new note, added in PR #297* · ✂ *cut first* · *yesh laYHWH latet lekha harbeh mizzeh.* “And the hundred talents I’ve handed to Israel’s troops?” Amaziah has hired northern soldiers, and the man of God tells him to send them home and lose the money. “YHWH has far more than that to give you.” Amaziah obeys and wins in Edom, but the troops he dismissed raid Judah’s towns (25:10, 13). (54 words)
 
 **36. 25:14** · *elohei benei Se’ir.* Amaziah beats Edom, then brings home the gods of Seir and bows to them. A prophet asks the obvious: why seek “the gods of a people… who couldn’t snatch their own people out of your hand?” (25:15). The king silences him and hears, “God’s counsel is to destroy you” (25:16). Israel routs him next (25:22). (55 words)
 
-**37. 26:10** 🆕 *new note, added in PR #NEWPR* · ✂ *cut first* · *ki ohev adamah hayah.* Uzziah builds towers, cuts cisterns, keeps great herds, and has farmers and vinedressers on the hills, “because he loves the soil.” He is the only king the Bible calls a lover of the land. Adamah, soil, is the ground the first human was made to work, and was sent out to work (Gen 2:5; 3:23). (55 words)
+**37. 26:10** 🆕 *new note, added in PR #297* · ✂ *cut first* · *ki ohev adamah hayah.* Uzziah builds towers, cuts cisterns, keeps great herds, and has farmers and vinedressers on the hills, “because he loves the soil.” He is the only king the Bible calls a lover of the land. Adamah, soil, is the ground the first human was made to work, and was sent out to work (Gen 2:5; 3:23). (55 words)
 
 **38. 28:15** · *vayyanchilum bachamorim.* Northern soldiers bring home captives from Judah, but a prophet sends them back. Named men clothe the captives, feed them, anoint them with oil, set the weak on donkeys, and bring them to Jericho, the City of Palms. Jesus’ parable has the same pieces: a Samaritan, oil, “his own animal,” and the Jericho road (Luke 10:33–34). (56 words)
 
 **39. 28:22** · *hu hammelekh Achaz.* “In the time of his trouble he breaks faith with YHWH even more, this King Ahaz.” The Hebrew ends by pointing a finger: hu hammelekh Achaz, that one. Trouble humbles Manasseh (33:12); it hardens Ahaz. He sacrifices to the gods of Damascus because “they’ll help me” (28:23), “but they bring him down.” (52 words)
 
-**40. 30:18** 🆕 *new note, added in PR #NEWPR* · *belo khakkatuv.* At Hezekiah’s Passover many from the north eat “not as it is written,” without being ritually clean. Hezekiah prays, “May the good YHWH make atonement for everyone who sets his heart on seeking God,” and “YHWH listens to Hezekiah and heals the people” (30:19–20). A heart set on seeking God weighs more than the rite. (55 words)
+**40. 30:18** 🆕 *new note, added in PR #297* · *belo khakkatuv.* At Hezekiah’s Passover many from the north eat “not as it is written,” without being ritually clean. Hezekiah prays, “May the good YHWH make atonement for everyone who sets his heart on seeking God,” and “YHWH listens to Hezekiah and heals the people” (30:19–20). A heart set on seeking God weighs more than the rite. (55 words)
 
-**41. 32:8** 🆕 *new note, added in PR #NEWPR* · *zeroa’ basar.* “With him is an arm of flesh, but YHWH our God is with us.” Hezekiah weighs Assyria’s army against God in one line. Jeremiah curses the one “who makes mere flesh his strength” (Jer 17:5); Isaiah says of Egypt, “Its horses are meat, not spirit” (Isa 31:3). The people “lean on the words of Hezekiah.” (55 words)
+**41. 32:8** 🆕 *new note, added in PR #297* · *zeroa’ basar.* “With him is an arm of flesh, but YHWH our God is with us.” Hezekiah weighs Assyria’s army against God in one line. Jeremiah curses the one “who makes mere flesh his strength” (Jer 17:5); Isaiah says of Egypt, “Its horses are meat, not spirit” (Isa 31:3). The people “lean on the words of Hezekiah.” (55 words)
 
 **42. 32:31** · *azavo ha’Elohim lenassoto.* When Babylon’s envoys come, “God leaves him to himself, to test him, to find out all that is in his heart.” It is wilderness language: God tested Israel “to find out what was in your heart” (Deut 8:2). Kings tells what Hezekiah did: he showed them everything (2 Kgs 20:13). Chronicles says why God allowed it. (56 words)
 
 **43. 35:25** · *al-hakkinot.* “Jeremiah sings a lament over Josiah,” and the laments “are written in the Laments.” That collection is lost; our Lamentations mourns Jerusalem. Yet readers since Josephus have heard Josiah in Lamentations 4:20: “The breath of our nostrils, YHWH’s anointed, was caught in their pits.” The mourning became “a fixed custom in Israel.” (52 words)
 
-**44. 36:13** 🆕 *new note, added in PR #NEWPR* · ✂ *cut first* · *asher hishbi’o be’Lohim.* Zedekiah rebels against Nebuchadnezzar, “who made him swear by God.” The oath was taken in God’s name, so breaking it broke faith with God. Ezekiel says so: “my oath that he looked down on and my covenant that he broke, I will bring down on his own head” (Ezek 17:19). Chronicles adds his stiff neck. (55 words)
+**44. 36:13** 🆕 *new note, added in PR #297* · ✂ *cut first* · *asher hishbi’o be’Lohim.* Zedekiah rebels against Nebuchadnezzar, “who made him swear by God.” The oath was taken in God’s name, so breaking it broke faith with God. Ezekiel says so: “my oath that he looked down on and my covenant that he broke, I will bring down on his own head” (Ezek 17:19). Chronicles adds his stiff neck. (55 words)
 
 **45. 36:23** · *veya’al.* Chronicles, last in the Hebrew Bible, ends mid-sentence: “let him go up!” Cyrus sends the exiles home to build. Ezra opens with the same decree and finishes the sentence: “let him go up to Jerusalem… and build the house of YHWH” (Ezra 1:3). The Hebrew Bible ends on one word, veya’al, looking toward home. (54 words)
 
@@ -119,7 +119,7 @@
 
 **48. 19:6** · *ki lo le’adam tishpetu ki laYHWH.* Jehoshaphat, whose name means “YHWH judges,” sets judges in the towns: “you aren’t judging for a human being but for YHWH.” Moses said the same: “the judgment belongs to God” (Deut 1:17). So there must be “no crookedness, no playing favorites, no taking bribes” (19:7). The king named for God’s judging sets up courts to match. (56 words)
 
-**49. 20:20** 🆕 *new note, added in PR #NEWPR* · *ha’aminu… vete’amenu.* “Be sure of YHWH your God, and you will be secure.” The Hebrew plays on one root, aman, to be firm: ha’aminu, trust, stand firm in him; te’amenu, be made firm. Isaiah gave Ahaz the same wordplay: “If you won’t be sure of me, you won’t be secure” (Isa 7:9). Amen comes from this root. (55 words)
+**49. 20:20** 🆕 *new note, added in PR #297* · *ha’aminu… vete’amenu.* “Be sure of YHWH your God, and you will be secure.” The Hebrew plays on one root, aman, to be firm: ha’aminu, trust, stand firm in him; te’amenu, be made firm. Isaiah gave Ahaz the same wordplay: “If you won’t be sure of me, you won’t be secure” (Isa 7:9). Amen comes from this root. (55 words)
 
 **50. 26:15** · *ki hifli lehe’azer.* Uzziah “is helped in wonderful ways until he grows strong.” His two names hold the line: Azariah, “YHWH has helped” (2 Kgs 15:1), and Uzziah, “YHWH is my strength.” Help, ezer, and strength are both here. The next verse turns on it: “once he is strong, his heart is lifted up” (26:16). (52 words)
 
@@ -130,7 +130,7 @@
 - **Commentary rather than a note on the text, or weaker than the picks:** 1:7, 1:15, 2:5, 4:16, 7:16, 8:14, 8:16, 9:4, 9:29, 10:7, 10:15, 11:4, 11:17, 13:12, 14:7, 15:12, 17:3, 17:10, 18:13, 19:2, 19:11, 20:3, 21:7, 22:7, 22:9, 23:3, 23:18, 24:2, 25:2, 25:8, 27:2 (two notes), 27:6, 28:9, 29:10, 29:36, 31:10, 31:20, 31:21, 32:20, 33:23, 34:19, 35:21.
 
 ## Flags for Pop
-**New notes in the repo (PR #NEWPR):** 13:22, 20:7, 20:20, 25:9, 26:5 (a second note there, on "the visions of God"), 26:10, 30:18, 32:8, 35:22, 36:9, 36:13. 2 Chronicles now has 117 notes. **Chapter 30 had no notes at all** (the reader showed "No notes for this chapter"); it now has 30:18.
+**New notes in the repo (PR #297):** 13:22, 20:7, 20:20, 25:9, 26:5 (a second note there, on "the visions of God"), 26:10, 30:18, 32:8, 35:22, 36:9, 36:13. 2 Chronicles now has 117 notes. **Chapter 30 had no notes at all** (the reader showed "No notes for this chapter"); it now has 30:18.
 
 **Slips fixed in the repo notes (23 notes, 24 edits):**
 - 3:1 said Moriah "appears only here in Chronicles"; it appears only here and in Gen 22:2.
