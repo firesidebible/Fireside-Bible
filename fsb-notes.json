@@ -6917,7 +6917,7 @@
     },
     {
      "v": "13:48",
-     "original": "hosoi ēsan tetagmenoi eis zōēn aiŋnion — as many as were appointed/ordered for eternal life",
+     "original": "hosoi ēsan tetagmenoi eis zōēn aiōnion — as many as were appointed/ordered for eternal life",
      "rendering": "Everyone who has been appointed for eternal life comes to believe",
      "why": "Tassō — to appoint, to order, to arrange (used of military deployment, official assignment). The verse is one of the most contested in Acts on questions of divine election: does tetagmenoi mean God appointed them, or they disposed themselves? The perfect passive participle most naturally implies prior divine action. Luke does not resolve the tension between divine appointment and human response; he presents both as true within the same narrative."
     }
@@ -11715,7 +11715,7 @@
     },
     {
      "v": "11",
-     "original": "bəhaʿalŋt haggolāh mibbāvel — when the exiles go up from Babylon",
+     "original": "bəhaʿalōt haggolāh mibbāvel — when the exiles go up from Babylon",
      "rendering": "Sheshbazzar brings every one of them up when the exiles go up from Babylon to Jerusalem",
      "why": "ʿAlāh (to go up) is the standard verb for pilgrimage and Exodus movement — ʿaliyyāh. The golah community does not merely return; they ascend, re-enacting both the Exodus and the pilgrimage to Zion."
     }
@@ -11726,6 +11726,12 @@
     "The register of returnees is one of the foundational documents of Second Temple identity. Three features repay close attention."
    ],
    "notes": [
+    {
+     "v": "61",
+     "original": "vayyiqqare al-shemam — and he was called by their name",
+     "rendering": "and was called by their name",
+     "why": "A priest married a daughter of Barzillai the Gileadite, who fed David at Mahanaim (2 Sam 19:32), and took her family’s name. His descendants carry the famous name but cannot find their entry in the records, so they are barred from the priesthood (2:62). A great name could not stand in for a written record."
+    },
     {
      "v": "63",
      "original": "ha-Tirshātāʼ — the governor (Persian loanword)",
@@ -11742,7 +11748,7 @@
      "v": "64",
      "original": "ʾarbaʿīm va-shənayim ʾelef — forty-two thousand",
      "rendering": "The whole assembly together is forty-two thousand three hundred and sixty",
-     "why": "The grand total does not reconcile with the sub-totals in the chapter (which sum to ~29,818). The same discrepancy appears in Nehemiah 7. This is a known textual crux, not a scribal error; the total likely includes women, children, or members of northern tribes not listed individually."
+     "why": "The grand total does not match the families listed in the chapter, which add up to 29,818. Nehemiah 7 has the same total, though its families add up to 31,089. No one knows why: the total may count people not listed by family, or numbers may have been miscopied."
     }
    ]
   },
@@ -11753,9 +11759,9 @@
    "notes": [
     {
      "v": "2",
-     "original": "kətūb bə-tŋrat Moshēh ʾish ha-ʾelŋhīm — as written in the law of Moses the man of God",
+     "original": "kətūb bə-tōrat Moshēh ʾish ha-ʾelōhīm — as written in the law of Moses the man of God",
      "rendering": "just as it stands written in the Torah of Moses, the man of God",
-     "why": "ʾish ha-ʾelŋhīm applied to Moses is rare (Deut 33:1; Josh 14:6). The constant appeal to written Torah as authoritative norm is a defining feature of nascent Second Temple Judaism. The community reconstitutes itself around a text."
+     "why": "ʾish ha-ʾelōhīm applied to Moses is rare (Deut 33:1; Josh 14:6). The constant appeal to written Torah as authoritative norm is a defining feature of nascent Second Temple Judaism. The community reconstitutes itself around a text."
     },
     {
      "v": "3",
@@ -11765,9 +11771,15 @@
     },
     {
      "v": "11",
-     "original": "kī-ṭŋb kī lə-ʿolām ḥasdŋ ʿal-Yisrāʾel — for he is good, for his steadfast love toward Israel endures forever",
+     "original": "kī-ṭōb kī lə-ʿolām ḥasdō ʿal-Yisrāʾel — for he is good, for his steadfast love toward Israel endures forever",
      "rendering": "For he is good, for his steadfast love lasts forever toward Israel",
      "why": "This refrain appears at the dedication of Solomon’s Temple (2 Chr 5:13; 7:3) and in Pss 106, 107, 118, 136. The returning community consciously reprises the First Temple’s dedicatory liturgy. Ḥesed (covenant loyalty) is rendered ‘steadfast love’ rather than ‘mercy’ (KJV) to preserve its relational, covenantal force."
+    },
+    {
+     "v": "12",
+     "original": "bokhim beqol gadol — weeping with a loud voice",
+     "rendering": "weep out loud as this house’s foundation is laid before their eyes",
+     "why": "The old men who saw Solomon’s house weep out loud while others shout for joy, and no one can tell the two apart (v.13). Haggai asks them: “Who is left among you who saw this house in its first glory? … Doesn’t it seem like nothing at all in your eyes?” (Hag 2:3)."
     }
    ]
   },
@@ -11776,6 +11788,12 @@
     "Chapter 4 groups opposition accounts thematically rather than chronologically. The Ahasuerus and Artaxerxes episodes (both historically after Darius) are inserted here to establish a pattern of hostility before the narrative returns to the Darius period in chapters 5–6."
    ],
    "notes": [
+    {
+     "v": "2",
+     "original": "khakhem nidrosh lelohekhem — like you, we seek your God",
+     "rendering": "We seek your God just as you do",
+     "why": "“We seek your God just as you do”: these are peoples Assyria’s kings planted in Samaria (2 Kgs 17:24), who “fear YHWH and serve their carved idols too” (2 Kgs 17:41). Turned away, they become the builders’ enemies (4:4–5). The rift runs into the Gospels: “Jews don’t share anything with Samaritans” (John 4:9)."
+    },
     {
      "v": "4",
      "original": "mərappīm yədē — weakening the hands",
@@ -11786,13 +11804,13 @@
      "v": "8–23",
      "original": "lə-ʿebar — the Aramaic register",
      "rendering": "Rehum the chancellor and Shimshai the scribe write a letter against Jerusalem to King Artaxerxes, like this",
-     "why": "Imperial Aramaic (Reichsaramäisch) was the administrative lingua franca of the Persian Empire. The Aramaic source sections (4:8–6:18; 7:12–26) preserve what appear to be authentic Persian-era documents, copied into the text with their original language intact. Indented italic signals the language shift throughout."
+     "why": "Imperial Aramaic was the administrative lingua franca of the Persian Empire. The Aramaic source sections (4:8–6:18; 7:12–26) preserve what appear to be authentic Persian-era documents, copied into the text with their original language intact. The Fireside marks each change of language with a short aside (4:7; 6:19; 7:11; 7:27)."
     },
     {
      "v": "20",
      "original": "malkin taqqipīn — mighty kings",
      "rendering": "Mighty kings have ruled over Jerusalem, holding sway over the whole of Beyond the River, and tribute, tax and toll were paid to them.",
-     "why": "The letter’s authors invoke the memory of David and Solomon’s empire (which did control the Trans-Euphrates) as grounds for Persian fear of a restored Jerusalem. The irony is sharp: Israel’s former greatness becomes the argument for suppressing its restoration."
+     "why": "In his reply the king recalls the empire of David and Solomon, which held lands beyond the Euphrates, as grounds for fearing a restored Jerusalem. The irony is sharp: Israel’s former greatness becomes the argument for suppressing its restoration."
     }
    ]
   },
@@ -11802,16 +11820,22 @@
    ],
    "notes": [
     {
+     "v": "4",
+     "original": "amarna — we said (Greek and Syriac: they said)",
+     "rendering": "Then we say to them",
+     "why": "“Then we say to them”: the Aramaic slips into “we,” as if the storyteller were copying the officials’ own report, where they write, “We asked their names too” (5:10). The Greek and the Syriac smooth it to “they said,” and many translations follow them. The Fireside keeps the Aramaic as it stands, with its abrupt “we.”"
+    },
+    {
      "v": "5",
-     "original": "ʿēn ʾelāhāhŋn — the eye of their God (Aramaic)",
+     "original": "ʿēn ʾelāhāhōn — the eye of their God (Aramaic)",
      "rendering": "But their God’s eye is on the elders of the Jews",
-     "why": "ʿēn ʾelāhāhŋn is a striking Aramaic phrase. The Persian officials cannot halt the work not because of political maneuvering but because of divine oversight. The same idiom of the ‘eye of YHWH’ appears in Ps 33:18 and Prov 22:12."
+     "why": "ʿēn ʾelāhāhōn is a striking Aramaic phrase. The Persian officials cannot halt the work not because of political maneuvering but because of divine oversight. The same idiom of the ‘eye of YHWH’ appears in Ps 33:18 and Prov 22:12."
     },
     {
      "v": "11",
-     "original": "ʿabdŋhiʼ di-ʾelāh shəmayyāʼ va-ʾarʿāʼ — servants of the God of heaven and earth",
+     "original": "ʿabdōhiʼ di-ʾelāh shəmayyāʼ va-ʾarʿāʼ — servants of the God of heaven and earth",
      "rendering": "We are the servants of the God of heaven and earth",
-     "why": "The community’s self-identification in response to Persian inquiry is theologically precise: not the God of Judah or Israel only, but of heaven AND earth — a universal claim made within an imperial context. Their answer to ‘whose house is this?’ is a confession of faith."
+     "why": "The community’s self-identification in response to Persian inquiry is theologically precise: not the God of Judah or Israel only, but of heaven AND earth — a universal claim made within an imperial context. Their answer to ‘Who gave you an order to build this house?’ is a confession of faith."
     },
     {
      "v": "13",
@@ -11830,7 +11854,7 @@
      "v": "15",
      "original": "ʾAdar — the twelfth month",
      "rendering": "The house is finished on the third of Adar (the twelfth month), in the sixth year of King Darius’s reign.",
-     "why": "ʾAdar (Akkadian *addaru*) is the twelfth month (Feb–March). The temple was dedicated in 516 BCE — approximately seventy years after the destruction of Solomon’s Temple in 586 BCE — fulfilling Jeremiah’s seventy-year prophecy (Jer 25:11–12; 29:10) and completing the arc begun in Ezra 1:1."
+     "why": "ʾAdar (Akkadian *addaru*) is the twelfth month (Feb–March). The house was finished in early 515 BCE, about seventy years after Solomon’s Temple burned in 586 BCE. Ezra ties Jeremiah’s seventy years (Jer 25:11–12; 29:10) to Cyrus’s decree (1:1); Zechariah, prophesying while this house was being built, also speaks of seventy years (Zech 1:12)."
     },
     {
      "v": "14",
@@ -11852,22 +11876,28 @@
    ],
    "notes": [
     {
+     "v": "1",
+     "original": "Ezra ben Serayah — Ezra son of Seraiah",
+     "rendering": "there is Ezra son of Seraiah",
+     "why": "Ezra is “son of Seraiah,” the chief priest Nebuchadnezzar put to death at Riblah in 586 BC (2 Kgs 25:18–21), over a century before Ezra’s journey. “Son” here means descendant. The line runs back to “Aaron the chief priest” (7:5): the scribe who brings the Torah home is a priest of Aaron’s line."
+    },
+    {
      "v": "6",
-     "original": "sŋfer māhīr — a skilled / ready scribe",
+     "original": "sōfer māhīr — a skilled / ready scribe",
      "rendering": "He is a quick scribe, skilled in the Torah of Moses",
-     "why": "Māhīr (skilled, quick, ready) appears in Ps 45:2 (‘a skilled writer’) and Isa 16:5 (a swift judge). For Ezra it denotes not speed but mastery — a scribe who moves with confident competence through the Torah. The term marks him as a new kind of leader for the post-exilic age."
+     "why": "Māhīr (skilled, quick, ready) appears in Ps 45:1 (‘the pen of a quick scribe’) and Isa 16:5 (a swift judge). For Ezra it denotes not speed but mastery — a scribe who moves with confident competence through the Torah. The term marks him as a new kind of leader for the post-exilic age."
     },
     {
      "v": "9",
-     "original": "yad-ʾelŋhāw ha-ṭŋbāh — the good hand of his God",
+     "original": "yad-ʾelōhāw ha-ṭōbāh — the good hand of his God",
      "rendering": "for the good hand of his God is on him",
-     "why": "Yad YHWH / yad ha-ʾelŋhīm (the hand of God) is the signature theological lens of Ezra-Nehemiah — appearing seven times in these chapters (Ezra 7:6, 9, 28; 8:18, 22, 31; Neh 2:8, 18). Every journey, permission, and provision is interpreted through it: not diplomacy, not luck, but the active hand of God."
+     "why": "Yad YHWH / yad ha-ʾelōhīm (the hand of God) is the signature theological lens of Ezra-Nehemiah — appearing eight times in Ezra and Nehemiah (Ezra 7:6, 9, 28; 8:18, 22, 31; Neh 2:8, 18). Every journey, permission, and provision is interpreted through it: not diplomacy, not luck, but the active hand of God."
     },
     {
      "v": "10",
-     "original": "lidrŋsh… laʿasŋt… və-lə-lammēd — to study… to do… to teach",
+     "original": "lidrōsh… laʿasōt… və-lə-lammēd — to study… to do… to teach",
      "rendering": "to seek the Torah of YHWH, and to do it, and to teach in Israel its decrees and rulings",
-     "why": "The three infinitives — drŋsh (study), ʿasāh (do), lamad (teach) — form the classic scribal-rabbinic sequence: first internalize the Torah, then embody it, then transmit it. This is the earliest explicit statement in the Hebrew Bible of a vocation shaped by that triad."
+     "why": "The three infinitives — drōsh (study), ʿasāh (do), lamad (teach) — form the classic scribal-rabbinic sequence: first internalize the Torah, then embody it, then transmit it. Ezra’s calling is set out in that order."
     }
    ]
   },
@@ -11878,13 +11908,13 @@
    "notes": [
     {
      "v": "21",
-     "original": "lə-hitʿannot lipənē ʾelŋhēnū — to humble ourselves before our God",
+     "original": "lə-hitʿannot lipənē ʾelōhēnū — to humble ourselves before our God",
      "rendering": "so we can humble ourselves before our God",
      "why": "ʿAnāh (to humble, afflict) is the same root used in Lev 16:29, 31 for the Yom Kippur fast. Ezra frames the journey-fast as a liturgical act of covenantal penitence, not merely a safety measure. The community enacts its dependence on God in corporate bodily practice."
     },
     {
      "v": "22",
-     "original": "bŋshtī lishʾŋl… ḥayil — I was ashamed to ask… soldiers",
+     "original": "bōshtī lishʾōl… ḥayil — I was ashamed to ask… soldiers",
      "rendering": "I’m too ashamed to ask the king for an armed escort, soldiers and horsemen to help us against enemies along the road",
      "why": "Ezra’s shame is theological, not social. He had made a public claim about God’s protection; requesting Persian troops would contradict it. This is one of the most vivid moments of personal faith in the Hebrew Bible — a man risking his community’s safety on the truth of his own proclamation about God."
     },
@@ -11905,17 +11935,29 @@
      "v": "2",
      "original": "maʿal — unfaithfulness, betrayal, covenant breach",
      "rendering": "And the hand of the officials and the chief men has been first in this breaking of faith",
-     "why": "Maʿal is the legal-theological term for covenant treachery in the Priestly tradition (Lev 5:15; 26:40; Num 5:12). It appears four times in chapters 9–10. The mixed marriages are not framed as a social problem but as a maʿal — the same violation that brought the exile in the first place (1 Chr 9:1)."
+     "why": "Maʿal is the legal-theological term for covenant treachery in the Priestly tradition (Lev 5:15; 26:40; Num 5:12). The word comes five times in chapters 9–10 (9:2, 4; 10:2, 6, 10). The mixed marriages are not framed as a social problem but as a maʿal — the same violation that brought the exile in the first place (1 Chr 9:1)."
+    },
+    {
+     "v": "2",
+     "original": "zera haqqodesh — the holy seed",
+     "rendering": "the holy seed has mixed itself with the peoples of the lands",
+     "why": "“The holy seed has mixed itself with the peoples of the lands.” The phrase is Isaiah’s: when Israel’s tree is cut down, “The holy seed is its stump” (Isa 6:13). Ezra fears the remnant meant to regrow will be lost among the nations. Behind his alarm stands the law: “Don’t marry into them” (Deut 7:3)."
+    },
+    {
+     "v": "6",
+     "original": "boshti venikhlamti — I am ashamed and humiliated",
+     "rendering": "My God, I am ashamed, my face is hot with shame",
+     "why": "“My God, I am ashamed, my face is hot with shame.” Ezra has married no foreigner, yet he prays “our wrongs” and “our guilt,” standing inside his people’s sin. So do Daniel (Dan 9:5) and Nehemiah: “I and my father’s house, we have sinned” (Neh 1:6). Ezra asks for nothing; he only confesses."
     },
     {
      "v": "8",
-     "original": "yātēd ba-māqŋm qodshŋ — a peg in his holy place",
+     "original": "yātēd ba-māqōm qodshō — a peg in his holy place",
      "rendering": "giving us a peg in his holy place",
-     "why": "Yātēd (peg, tent-peg) is a striking metaphor. In Isa 22:23–25 a ‘peg driven in a sure place’ images a secure, load-bearing official. Ezra borrows it for the community’s fragile foothold in Zion: not yet rooted, but driven in — holding."
+     "why": "Yātēd (peg, tent-peg) is a striking metaphor. In Isa 22:23–25 ‘a peg in a sure place’ pictures a secure, load-bearing official. Ezra borrows it for the community’s fragile foothold in Zion: not yet rooted, but driven in — holding."
     },
     {
      "v": "9",
-     "original": "və-lŋ ʿazăvānū — and he has not forsaken us",
+     "original": "və-lō ʿazăvānū — and he has not forsaken us",
      "rendering": "Yet in our slavery our God has not walked away from us",
      "why": "The negated verb ʿāzav (to abandon, forsake) echoes Deut 31:6 and Josh 1:5, where YHWH promises never to forsake Israel. Ezra invokes the Deuteronomic protection clause even while confessing violation of Deuteronomic law — a measure of the community’s persistent hope."
     }
@@ -11923,14 +11965,14 @@
   },
   "10": {
    "intro": [
-    "The book ends with a deliberately open, unresolved list — an intentional literary choice that resists tidy closure and drives the reader into Nehemiah."
+    "The book ends with the list of those who had married foreign wives, and with no account of what followed; the story picks up in Nehemiah."
    ],
    "notes": [
     {
      "v": "2",
-     "original": "yēsh tiqvāh lə-Yisrāʾel — there is hope for Israel",
+     "original": "yēsh miqveh lə-Yisrāʾel — there is hope for Israel",
      "rendering": "Even so, there is hope for Israel over this, even now",
-     "why": "Tiqvāh (hope, cord) is the word used for Rahab’s crimson cord (Josh 2:18) and Jeremiah’s ‘hope and a future’ (Jer 29:11). Shecaniah’s opening word is a lifeline: not minimizing the breach, but insisting it is not fatal. The community’s capacity for repentance is itself the ground of hope."
+     "why": "Miqveh (hope) is also the word for a gathering of waters (Gen 1:10), and Jeremiah plays on both senses: ‘YHWH, the Hope of Israel … the spring where living water flows’ (Jer 17:13). Shecaniah’s opening word is a lifeline: not minimizing the breach, but insisting it is not fatal. One of the few who stand against the plan is Jahzeiah son of Tikvah, son of Hope (10:15)."
     },
     {
      "v": "9",
@@ -11942,7 +11984,7 @@
      "v": "44",
      "original": "və-yāsīmu bānīm — and they had fathered children (by them)",
      "rendering": "All these have taken foreign wives, and some of them have wives who have borne them children.",
-     "why": "The book ends here without resolution — no account of the separations, no closure for the children. The MT text is intentionally incomplete. The open ending is a literary and theological statement: the community’s work of reformation is unfinished. The story continues in Nehemiah."
+     "why": "The book ends here with no account of the separations and no word on the children. The Hebrew of the last clause is rough; the Greek 1 Esdras reads ‘and they put them away with their children’ (1 Esd 9:36). The community’s reform is left unfinished. The story continues in Nehemiah."
     }
    ]
   }
