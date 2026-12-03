@@ -921,10 +921,16 @@
      "why": "The opening ten names are presented without verbs — no 'begat,' no lifespans. The Chronicler strips the genealogy to pure lineage. The effect is stately and deliberate: these names are not biography but foundation. The list reprises Genesis 5 but without Genesis's interest in longevity. What matters is the chain, not the length of each link."
     },
     {
+     "v": "1:6",
+     "original": "Difat — Diphath (Riphath in Gen 10:3)",
+     "rendering": "The sons of Gomer: Ashkenaz, Diphath, and Togarmah.",
+     "why": "Diphath here is Riphath in Genesis (Gen 10:3), and in the next verse the Rodanim are the Dodanim (Gen 10:4). In Hebrew, d and r are written so alike that a copyist could easily mistake one for the other. Many think Rodanim, the people of Rhodes, is the better reading. The Fireside keeps each book’s Hebrew."
+    },
+    {
      "v": "1:10",
      "original": "hu hechel lihyot gibbor ba'aretz — he began to be a mighty man in the earth",
      "rendering": "Cush is the father of Nimrod, who becomes the first mighty warrior on the earth.",
-     "why": "Hechel — began (chalal, to begin, but also to profane or pierce). The same root underlies the name Nimrod, which tradition connects with marad — to rebel. The Chronicler retains this loaded figure from Genesis 10 without commentary. Nimrod is simply noted as the first warrior-king — a prototype whose lineage runs through the very nations Israel will contend with."
+     "why": "Hechel — began (chalal, to begin, but also to profane or pierce). The name Nimrod is a different word; tradition connects it with marad — to rebel. The Chronicler retains this loaded figure from Genesis 10 without commentary. Nimrod is simply noted as the first warrior-king — a prototype whose lineage runs through the very nations Israel will contend with."
     },
     {
      "v": "1:19",
@@ -936,7 +942,7 @@
      "v": "1:43",
      "original": "u'v'nei Yisrael lo-malakh — before any king reigned over the Israelites",
      "rendering": "These are the kings who reign in the land of Edom before any king reigns over the people of Israel: Bela son of Beor",
-     "why": "The Edomite king list is one of the oldest pieces of historical data in the Bible. Its formula — 'when X died, Y reigned in his place' — differs significantly from Israel's dynastic pattern because Edomite succession is not hereditary but electoral or military. The Chronicler includes the list without ideological comment: Israel is younger as a kingdom. The Chronicler's readers after the exile would have felt the irony — the kingdom that once was is now a memory like Edom's kings."
+     "why": "The Edomite king list is one of the oldest pieces of historical data in the Bible. Its formula — 'when X died, Y reigned in his place' — differs significantly from Israel's dynastic pattern because Edomite kingship seems not to pass from father to son. The Chronicler includes the list without ideological comment: Israel is younger as a kingdom. The Chronicler's readers after the exile would have felt the irony — the kingdom that once was is now a memory like Edom's kings."
     }
    ]
   },
@@ -980,7 +986,7 @@
      "v": "3:1",
      "original": "b'nei David asher noldu lo b'Chevron — the sons of David who were born to him in Hebron",
      "rendering": "These are the sons of David who are born to him in Hebron. His firstborn is Amnon, by Ahinoam of Jezreel",
-     "why": "The Chronicler lists six sons born in Hebron and nine in Jerusalem — fifteen in total from the wives, plus sons from concubines and the daughter Tamar. The parallel in 2 Samuel 3 and 5 has minor variations; Chronicles shows signs of independent tradition. The theological point is abundance: David's house is fruitful, the dynasty is established, the royal line is wide."
+     "why": "The Chronicler lists six sons born in Hebron and thirteen in Jerusalem (vv. 5–8) — nineteen in total from the wives, plus sons from concubines and the daughter Tamar. The parallel in 2 Samuel 3 and 5 has minor variations; Chronicles shows signs of independent tradition. The theological point is abundance: David's house is fruitful, the dynasty is established, the royal line is wide."
     },
     {
      "v": "3:5",
@@ -1070,10 +1076,16 @@
      "why": "The exile is presented as the LORD's own action — not merely a military defeat but a divine deportation. B'yad Nevuchadnetzar — by the hand of Nebuchadnezzar: the Babylonian king is the instrument. The priestly line does not end at the exile; it is carried into Babylon. The implication is crucial for the Chronicler's post-exilic community: the priests who serve in the restored temple are the legitimate heirs of Aaron's line."
     },
     {
+     "v": "6:28",
+     "original": "habbekhor vashni — the firstborn, Vashni (or: and the second)",
+     "rendering": "The sons of Samuel: the firstborn, Vashni, and Abijah.",
+     "why": "The Hebrew reads “the firstborn, Vashni,” but vashni means “and the second.” Samuel’s firstborn “is called Joel, and his second Abijah” (1 Sam 8:2), and verse 33 names Joel. A name seems to have dropped out. The Fireside keeps the Hebrew. Chronicles counts Samuel among the Levites; Samuel calls his father an Ephraimite (1 Sam 1:1)."
+    },
+    {
      "v": "6:31–32",
-     "original": "asher higid David al yad shir — whom David stationed for the service of song",
+     "original": "asher he'emid David al-yedei shir — whom David stationed for the service of song",
      "rendering": "David appoints these men over the singing in YHWH’s house, from the time the ark comes to rest there.",
-     "why": "The establishment of the temple musicians is one of the Chronicler's signature interests. Where Samuel-Kings barely mentions the Levitical singers, Chronicles traces their genealogies across three families (Heman / Kohath, Asaph / Gershom, Ethan / Merari) and grounds their appointment in David himself. The music of the temple is as much David's legacy as the building plans. The ark's rest (nuach — to rest, to settle; the same root as Noah and Canaan's 'rest') is the moment the liturgical music begins."
+     "why": "The establishment of the temple musicians is one of the Chronicler's signature interests. Where Samuel-Kings barely mentions the Levitical singers, Chronicles traces their genealogies across three families (Heman / Kohath, Asaph / Gershom, Ethan / Merari) and grounds their appointment in David himself. The music of the temple is as much David's legacy as the building plans. The ark's rest (nuach — to rest, to settle; the same root as Noah's name) is the moment the liturgical music begins."
     },
     {
      "v": "6:49",
@@ -1104,7 +1116,7 @@
      "v": "7:27",
      "original": "Nun bno, Yehoshua bno — Nun his son, Joshua his son",
      "rendering": "his son Nun, his son Joshua.",
-     "why": "The genealogy of Ephraim arrives at Joshua — the great general who leads Israel into the land — in verse 27. He appears at the end of a nine-generation chain from Ephraim. The placement is deliberate: Joshua belongs to the family that received Joseph's double portion, and his conquest of the land fulfils the promise given to that family. His appearance here, embedded in a list, is understated; his story is told elsewhere. The Chronicler notes the lineage and moves on."
+     "why": "The genealogy of Ephraim arrives at Joshua — the great general who leads Israel into the land — in verse 27. He appears at the end of a long chain from Ephraim (vv. 20–27). The placement is deliberate: Joshua belongs to the family that received Joseph's double portion, and his conquest of the land fulfils the promise given to that family. His appearance here, embedded in a list, is understated; his story is told elsewhere. The Chronicler notes the lineage and moves on."
     }
    ]
   },
@@ -1136,7 +1148,7 @@
      "v": "9:1",
      "original": "u'Yehudah hoglah l'Bavel b'ma'alam — and Judah was carried away captive to Babylon because of their unfaithfulness",
      "rendering": "So all Israel is entered in the family records, and look, they are written in the Book of the Kings of Israel",
-     "why": "Ma'al — unfaithfulness (the recurring Chronicler's word: used of Achan, Saul, the Transjordanian tribes). The exile is not a geopolitical accident; it is the consequence of a broken covenant. The Chronicler does not dwell on this; he states it and immediately moves to restoration. The first word of verse 2 is v'harishoniym — 'and the first ones,' the returnees. The exile is a clause; the return is the sentence."
+     "why": "Ma'al — unfaithfulness (the recurring Chronicler's word: used of Achan, Saul, the Transjordanian tribes). The exile is not a geopolitical accident; it is the consequence of a broken covenant. The Chronicler does not dwell on this; he states it and immediately moves to restoration. Verse 2 opens with harishonim — 'the first,' the returnees. The exile is a clause; the return is the sentence."
     },
     {
      "v": "9:2",
@@ -1146,9 +1158,9 @@
     },
     {
      "v": "9:22",
-     "original": "David u'Shemu'el haro'eh yissadum bi'emunatasam — David and Samuel the seer established them in their office of trust",
+     "original": "David u'Shemu'el haro'eh yissadum be'emunatam — David and Samuel the seer established them in their office of trust",
      "rendering": "Those chosen for gatekeepers at the thresholds come to two hundred and twelve in all",
-     "why": "The Chronicler reaches back to Samuel — not a figure he has discussed in the genealogies — to establish the antiquity of the gatekeeper office. Bi'emunatasam — in their office of trust (emunah — faithfulness, reliability; the same root as 'amen'). The gatekeepers are not minor functionaries; they are trusted custodians of the threshold between the holy and the common. David's organisation of the temple service is being anticipated: this verse looks forward to chapters 23–27."
+     "why": "The Chronicler reaches back to Samuel — not a figure he has discussed in the genealogies — to establish the antiquity of the gatekeeper office. Be'emunatam — in their office of trust (emunah — faithfulness, reliability; the same root as 'amen'). The gatekeepers are not minor functionaries; they are trusted custodians of the threshold between the holy and the common. David's organisation of the temple service is being anticipated: this verse looks forward to chapters 23–27."
     },
     {
      "v": "9:33",
@@ -1167,7 +1179,7 @@
      "v": "10:6",
      "original": "va'yamot Sha'ul u'shloshet banav u'chol beito yachdav metu — thus Saul died and his three sons and all his house died together",
      "rendering": "So Saul dies, and his three sons, and all his house. Together they die.",
-     "why": "The Chronicler adds 'all his house' to the 1 Samuel 31 account, which mentions only the three sons. This expands the scope of the dynastic collapse: the Saulide house is extinguished in a single day. The addition is not careless; it serves the Chronicler's purpose of showing that there is no rival claimant remaining when David comes to the throne."
+     "why": "The Chronicler has 'all his house' where 1 Samuel 31:6 has 'his armor-bearer, and all his men.' This expands the scope of the dynastic collapse: the Saulide house is extinguished in a single day. The addition is not careless; it serves the Chronicler's purpose of moving straight from Saul to David, passing over Ish-bosheth's two-year reign (2 Samuel 2:10)."
     },
     {
      "v": "10:13–14",
@@ -1267,7 +1279,7 @@
      "v": "14:2",
      "original": "va'yeda David ki hechino lo YHWH l'melekh al Yisrael — and David knew that the LORD had established him as king over Israel",
      "rendering": "And David knows that YHWH has made him king over Israel to stay",
-     "why": "Ki nisa malkhuto ma'alah ba'avur amo Yisrael — because his kingdom is lifted up on high for the sake of his people Israel. The Davidic kingdom is not established for David's own honour but for Israel's sake. This is the Chronicler's consistent corrective: the king's greatness is instrumental, not terminal. The exaltation serves the people."
+     "why": "Ki nis'et lema'lah malkhuto ba'avur ammo Yisrael — because his kingdom is lifted up on high for the sake of his people Israel. The Davidic kingdom is not established for David's own honour but for Israel's sake. This is the Chronicler's consistent corrective: the king's greatness is instrumental, not terminal. The exaltation serves the people."
     },
     {
      "v": "14:10",
@@ -1276,10 +1288,16 @@
      "why": "Va'yish'al — and he asked, inquired (sha'al — to ask, to inquire; the root of Saul's name, sha'ul — the asked-for one). The contrast is pointed: Saul (sha'ul) consulted a medium rather than asking YHWH (10:13–14); David (chapter 14) consults God directly before both Philistine engagements. The king who asks and receives divine direction is the model the Chronicler sets against the king who sought guidance elsewhere."
     },
     {
+     "v": "14:12",
+     "original": "vayyissarfu ba’esh — and they were burned in the fire",
+     "rendering": "they are burned in the fire",
+     "why": "The Philistines leave their gods behind, and David has them “burned in the fire.” Samuel says David’s men “haul them off” (2 Sam 5:21). Chronicles has him do what the Law commands: “Burn the carved images of their gods in the fire” (Deut 7:25). Israel’s ark was once their trophy (1 Sam 5:2)."
+    },
+    {
      "v": "14:15",
-     "original": "b'shmoa'kha et qol hatsead b'rashei hab'ka'im — when you hear the sound of marching in the tops of the balsam trees",
+     "original": "b'shmoa'kha et qol hatsead b'rashei hab'ka'im — when you hear the sound of marching in the tops of the baka trees (mulberry or balsam)",
      "rendering": "When you hear the sound of marching in the tops of the mulberry trees, then go out to battle",
-     "why": "The sound in the balsam trees is one of the most arresting images in Chronicles: the divine army moves through the treetops, and its rustling is the signal to advance. God goes before — panah — to face, to go forward; the same root as panim, face. The battle is already won in the unseen realm before David's army moves. The Chronicler's warfare is consistently theophanic: the human army follows where the divine army leads."
+     "why": "The sound in the treetops is one of the most arresting images in Chronicles: the divine army moves through the treetops, and its rustling is the signal to advance. God goes out before you — lefanekha, literally 'to your face' (panim, face). The battle is already won in the unseen realm before David's army moves. The Chronicler's warfare is consistently theophanic: the human army follows where the divine army leads."
     }
    ]
   },
@@ -1304,7 +1322,7 @@
      "v": "15:29",
      "original": "va'tere et ha'melekh David m'pazzez um'chakel — and she saw King David leaping and dancing",
      "rendering": "Just as the ark of YHWH’s covenant comes into the City of David, Michal, Saul’s daughter",
-     "why": "The Chronicler retains this detail from 2 Samuel 6 — Michal's contempt — but omits the confrontation that follows (2 Samuel 6:20–23). What is retained is the contrast: David in linen, dancing before the ark; Michal watching from behind glass, despising. She is identified here as 'daughter of Saul' rather than wife of David — a genealogical judgment. The house of Saul cannot celebrate what the house of David embodies."
+     "why": "The Chronicler retains this detail from 2 Samuel 6 — Michal's contempt — but omits the confrontation that follows (2 Samuel 6:20–23). What is retained is the contrast: David in linen, dancing before the ark; Michal watching from the window, despising. She is identified here as 'daughter of Saul' rather than wife of David — a genealogical judgment. The house of Saul cannot celebrate what the house of David embodies."
     }
    ]
   },
@@ -1317,19 +1335,43 @@
      "v": "16:3",
      "original": "va'yechalek l'khol ish Yisrael — and he distributed to every man of Israel",
      "rendering": "Then he hands out to every Israelite, men and women alike, a round of bread, a good piece of meat",
-     "why": "The royal feast distributed to every Israelite is David's first act after installing the ark. The addition 'both man and woman' (ish u'ishah in some textual traditions, reflected in 2 Samuel 6:19) emphasises the radical inclusiveness of the celebration. The three gifts — bread, meat, raisins — are a full meal. The king who brings the ark feeds the people. Worship and provision are inseparable."
+     "why": "The royal feast distributed to every Israelite is David's first act after installing the ark. The phrase 'men and women alike' (me'ish ve'ad-ishah, as in 2 Samuel 6:19) emphasises the radical inclusiveness of the celebration. The three gifts — bread, meat, raisins — are a full meal. The king who brings the ark feeds the people. Worship and provision are inseparable."
+    },
+    {
+     "v": "16:4",
+     "original": "ulehazkir ulehodot ulehallel — to call to mind, to thank, and to praise",
+     "rendering": "to call him to mind, to thank, and to praise YHWH",
+     "why": "The Levites are set “to call him to mind, to thank, and to praise.” Lehazkir, to call to mind, is the word in the headings of Psalms 38 and 70, “For remembrance.” Remembering is done out loud: the song that follows tells “what he has done” (v.8) and calls Israel to “remember his covenant forever” (v.15)."
+    },
+    {
+     "v": "16:22",
+     "original": "al-tigge’u bimshichai — do not touch my anointed ones",
+     "rendering": "Do not touch my anointed ones!",
+     "why": "“Do not touch my anointed ones!” In the psalm, as here, the anointed ones are Abraham, Isaac and Jacob, shielded from kings on their wanderings (vv.19–21; Ps 105:15). It is about God’s care for the patriarchs, not leaders beyond question. David, who would not lift a hand against “YHWH’s anointed” (1 Sam 24:6), sings it."
     },
     {
      "v": "16:27",
      "original": "oz v'chedvah bimqomo — strength and joy are in his place",
      "rendering": "Splendor and majesty go before him; strength and gladness fill his place.",
-     "why": "This verse adapts Psalm 96:6, which reads 'strength and beauty are in his sanctuary.' The Chronicler changes 'beauty' (tif'eret in some traditions) to chedvah — joy, gladness (from chadu — to rejoice; rare in biblical Hebrew, concentrated in Chronicles and Ezra). Joy is the Chronicler's signature note: it is what characterises authentic worship. The presence of YHWH does not produce merely awe but chedvah."
+     "why": "This verse adapts Psalm 96:6, which reads 'strength and beauty are in his sanctuary.' The Chronicler changes 'beauty' (tif'eret in Psalm 96:6) to chedvah — joy, gladness (a late word, found elsewhere only in Nehemiah 8:10 and, in Aramaic, Ezra 6:16). Joy is the Chronicler's signature note: it is what characterises authentic worship. The presence of YHWH does not produce merely awe but chedvah."
     },
     {
      "v": "16:34–35",
      "original": "hodu la'YHWH ki tov ki l'olam chasdo — give thanks to the LORD for he is good, for his steadfast love endures forever",
      "rendering": "Give thanks to YHWH, for he is good, for his steadfast love lasts forever!",
      "why": "The psalm closes by pivoting to the exile: the prayer to be gathered and delivered from among the nations is the prayer of the diaspora. The Chronicler has woven this petition into the inaugural psalm of the ark — making the worship of David's era speak directly to the concerns of the restored community. The song of thanksgiving for past covenant faithfulness becomes simultaneously a prayer for present rescue. The steadfast love (chesed — covenant loyalty, the love that does not let go) is the ground of both."
+    },
+    {
+     "v": "16:36",
+     "original": "vayyomeru khol-ha’am amen — and all the people said, Amen",
+     "rendering": "And all the people say, “Amen!”",
+     "why": "The song is a medley of psalms: Psalm 105:1–15 (vv.8–22), Psalm 96 (vv.23–33), and Psalm 106:1, 47–48 (vv.34–36). Its last lines close the fourth book of Psalms: “Blessed be YHWH, the God of Israel, from everlasting to everlasting!” The psalm says, “let all the people say, ‘Amen!’” (Ps 106:48). Here they do."
+    },
+    {
+     "v": "16:39",
+     "original": "babbamah asher beGiv’on — at the high place in Gibeon",
+     "rendering": "before the tabernacle of YHWH at the high place in Gibeon",
+     "why": "In David’s day Israel has two places of worship. The ark sits in the tent David pitched in Jerusalem (16:1), while Zadok serves at Moses’ tabernacle “at the high place in Gibeon.” So Solomon sacrifices at Gibeon, “the great high place,” and God appears to him there (1 Kgs 3:4–5; 2 Chr 1:3)."
     }
    ]
   },
@@ -1348,13 +1390,19 @@
      "v": "17:13",
      "original": "ani ehyeh lo l'av v'hu yihyeh li l'ven — I will be to him a father, and he shall be to me a son",
      "rendering": "I will be his father, and he will be my son. My steadfast love I will never pull back from him",
-     "why": "The father-son language of the Davidic covenant becomes one of the most productive theological formulas in the Bible. It is quoted in Psalm 2:7, alluded to in 2 Samuel 7, and applied to Jesus in Hebrews 1:5 and the Gospel accounts of the baptism. The crucial difference from 2 Samuel 7:14 is the omission of the discipline clause. Chronicles' version of the covenant has no 'when he sins'; the steadfast love (chesed) is permanent and unconditional."
+     "why": "The father-son language of the Davidic covenant becomes one of the most productive theological formulas in the Bible. It comes from 2 Samuel 7:14, is echoed in Psalm 2:7, and is applied to Jesus in Hebrews 1:5 and the Gospel accounts of the baptism. The crucial difference from 2 Samuel 7:14 is the omission of the discipline clause. Chronicles' version of the covenant has no 'when he sins'; the steadfast love (chesed) is permanent and unconditional."
     },
     {
      "v": "17:16",
      "original": "va'yavo ha'melekh David va'yeshev liphney YHWH — and King David went in and sat before the LORD",
      "rendering": "Then King David goes in and sits before YHWH, and he says: Who am I, YHWH God, and what is my house",
      "why": "David sits before the LORD — a posture of reception and contemplation rather than petition or prostration. The prayer that follows is one of the most theologically dense in the Hebrew Bible: it moves from personal humility (who am I?) to cosmic uniqueness (there is none like you) to the particularity of Israel (who is like your people?) to the permanence of the promise. David does not pray for more; he prays for the word already spoken to be kept."
+    },
+    {
+     "v": "17:17",
+     "original": "ketor ha’adam hamma’alah — as the rank of a man on high (obscure)",
+     "rendering": "you’ve looked on me as a man of the highest rank",
+     "why": "“You’ve looked on me as a man of the highest rank”: the Hebrew, ketor ha’adam hamma’alah, is obscure, perhaps “like the rank of a man on high.” Samuel’s line is just as hard: “this is the way for a mere man” (2 Sam 7:19). Translations guess. The Fireside reads Chronicles’ Hebrew as a word of honor."
     }
    ]
   },
@@ -1411,7 +1459,7 @@
      "v": "20:1",
      "original": "b'et tshuvat hashana l'et tzet ham'lachim — at the turn of the year, at the time of kings going out",
      "rendering": "The year turns, and spring comes, the season when kings ride out to war",
-     "why": "These are the most loaded words in the chapter. In 2 Samuel 11:1 the same phrase — 'the time when kings go out to battle' — introduces Bathsheba. In Chronicles, David staying behind in Jerusalem leads to nothing but the eventual coronation of Ammon's conquered king. The parallel is exact; the sequel is entirely different. The reader who knows Samuel understands that the Chronicler has chosen a different David — not a falsified one, but the one who matters for the post-exilic community's needs."
+     "why": "These are the most loaded words in the chapter. In 2 Samuel 11:1 the same phrase — 'the time when kings go out to battle' — introduces Bathsheba. In Chronicles, David staying behind in Jerusalem leads only to the Ammonite king's crown being set on David's head (20:2). The parallel is exact; the sequel is entirely different. The reader who knows Samuel understands that the Chronicler has chosen a different David — not a falsified one, but the one who matters for the post-exilic community's needs."
     },
     {
      "v": "20:5",
@@ -1439,6 +1487,12 @@
      "why": "David chooses divine judgment over human judgment — not because divine punishment will be lighter but because divine mercy is greater. Rachamav — his mercies, his compassions (racham — the word related to rechem, the womb; the instinctive, bodily mercy of a parent for a child). This is an extraordinary act of faith: David chooses pestilence knowing that its administrator is the one whose mercy is deeper than any human clemency."
     },
     {
+     "v": "21:16",
+     "original": "bein ha’arets uvein hashshamayim — between earth and heaven",
+     "rendering": "standing between earth and sky, his sword drawn in his hand",
+     "why": "David sees the messenger “standing between earth and sky, his sword drawn.” The Hebrew of Samuel lacks this verse (2 Sam 24:16–17), but the Dead Sea Scroll copy of Samuel has it, nearly word for word. Chronicles followed a Samuel text like that scroll. Balaam and Joshua also faced a drawn sword (Num 22:31; Josh 5:13)."
+    },
+    {
      "v": "21:24",
      "original": "lo ekach asher l'kha la'YHWH v'ha'alot olah chinnam — I will not take what is yours for the LORD and offer burnt offerings that cost me nothing",
      "rendering": "I won’t take what is yours for YHWH, or offer up a burnt offering I got for free",
@@ -1462,6 +1516,12 @@
      "original": "na'ar v'rak v'habayit livnot laYHWH l'hagdil l'ma'lah — the boy is young and tender, and the house to be built for the LORD must be exceedingly great",
      "rendering": "My son Solomon is young and tender",
      "why": "Na'ar v'rak — young and tender — is almost maternal language. David's enormous preparations are an act of love for both his son and his God. The Chronicler's David is not diminished by not building the temple; rather, his preparation is presented as equal or greater to the act of building itself."
+    },
+    {
+     "v": "22:8",
+     "original": "dam larov shafakhta — you have shed much blood",
+     "rendering": "You have shed a great deal of blood",
+     "why": "“You have shed a great deal of blood.” Kings says David could not build “because of the wars that surrounded him” (1 Kgs 5:3), a matter of time. Chronicles makes it a matter of fitness: a son whose name speaks of peace will build the house for God’s name (v.9). David repeats it (28:3)."
     },
     {
      "v": "22:9",
@@ -1495,6 +1555,12 @@
      "why": "The phrase kodesh kodashim — holiest of holies — is used of both the inner sanctuary and the holiest category of offerings and persons. Aaron's line is consecrated to the same degree as the most sacred space. The distinction between Aaron (priest, offering, sanctuary) and Moses (teacher, intercessor, tribe of Levi) is theologically significant: even Moses' sons are Levites, not priests."
     },
     {
+     "v": "23:14",
+     "original": "Mosheh ish ha’Elohim — Moses the man of God",
+     "rendering": "As for Moses the man of God, his sons are named among the tribe of Levi.",
+     "why": "“As for Moses the man of God, his sons are named among the tribe of Levi”: Levites, not priests. The priesthood belongs to Aaron and his sons alone (v.13). Moses, greatest of the prophets, founds no dynasty and no priestly line. His descendant Shebuel, “son of Gershom, son of Moses,” keeps the temple treasuries (26:24)."
+    },
+    {
      "v": "23:25",
      "original": "natan menukhah l'ammo — he has given rest to his people",
      "rendering": "YHWH, the God of Israel, has given his people rest",
@@ -1523,7 +1589,7 @@
      "v": "24:10",
      "original": "l'Abiyah — to Abijah",
      "rendering": "the seventh for Hakkoz, the eighth for Abijah",
-     "why": "The division of Abijah is the eighth course. Luke 1:5 identifies Zechariah as a priest 'of the division of Abijah.' The twenty-four courses rotate through the year, each serving one week at a time, twice a year. Scholars use this to calculate the probable birth dates of John the Baptist and Jesus. What seems like a dry administrative list carries extraordinary narrative freight."
+     "why": "The division of Abijah is the eighth course. Luke 1:5 identifies Zechariah as a priest 'of the division of Abijah.' The twenty-four courses rotate through the year, each serving one week at a time, twice a year. Some have used this to calculate the probable birth dates of John the Baptist and Jesus. What seems like a dry administrative list carries extraordinary narrative freight."
     }
    ]
   },
@@ -1537,6 +1603,12 @@
      "original": "v'yavdilu... l'nevuah b'chinorot b'nevalim uv'metziltayim — and they set apart... for prophecy with lyres, harps, and cymbals",
      "rendering": "David and the army commanders also set aside men for the service from the sons of Asaph, Heman, and Jeduthun",
      "why": "The word nevuah — prophecy — applied to instrumental music is striking. These musicians are not performers; they are prophets. Their music mediates divine presence in the same way prophetic speech does. Asaph, Heman, and Jeduthun are each called 'seers' (chozeh) elsewhere in Chronicles. The Chronicler understands worship music as a form of revelation."
+    },
+    {
+     "v": "25:4",
+     "original": "Chananyah Chanani… Machaziot — the last nine sons of Heman",
+     "rendering": "Hananiah, Hanani, Eliathah, Giddalti, Romamti-ezer, Joshbekashah, Mallothi, Hothir, and Mahazioth",
+     "why": "The last nine names of Heman’s sons read in Hebrew almost like a prayer: “Be gracious, Yah; be gracious to me; you are my God; I have made great and lifted high help; sitting in hardship I have spoken; give visions in abundance.” Perhaps a psalm line became names for the singing divisions."
     },
     {
      "v": "25:5",
@@ -1592,13 +1664,13 @@
      "v": "27:24",
      "original": "va'yachel Yo'av lispor v'lo chillah — and Joab began to count but did not finish",
      "rendering": "Joab son of Zeruiah starts the count but never finishes it. Wrath comes on Israel over it",
-     "why": "The contrast with chapter 21 is instructive: there the census is completed and the plague follows. Here, in the administrative summary, the census is noted as incomplete — and the wrath that came on Israel is referenced as past and resolved. The Chronicler's editorial hand is visible: the disgraceful episode is acknowledged but not dwelt upon. The organizational life of Israel moves forward."
+     "why": "The contrast with chapter 21 is instructive: there Joab leaves Levi and Benjamin uncounted (21:6) and the plague follows. Here, in the administrative summary, the census is noted as incomplete — and the wrath that came on Israel is referenced as past and resolved. The Chronicler's editorial hand is visible: the disgraceful episode is acknowledged but not dwelt upon. The organizational life of Israel moves forward."
     },
     {
      "v": "27:33",
      "original": "v'Chushay ha'Arki re'eh ha'melekh — and Hushai the Archite was the king's friend",
      "rendering": "Ahithophel is the king’s counselor, and Hushai the Archite is the king’s friend.",
-     "why": "The title re'eh — friend — is an official court title, not merely a description of personal intimacy. It appears in Egyptian and Canaanite court documents as a specific advisory role: the king's confidant who speaks freely and without agenda. Hushai's famous role in countering Ahithophel's advice during Absalom's revolt (2 Sam 15–17) shows the office carried real power."
+     "why": "The title re'eh — friend — is an official court title, not merely a description of personal intimacy. Solomon's court has one too (1 Kings 4:5): the king's confidant. Hushai's famous role in countering Ahithophel's advice during Absalom's revolt (2 Sam 15–17) shows the office carried real power."
     }
    ]
   },
@@ -1608,16 +1680,22 @@
    ],
    "notes": [
     {
+     "v": "28:2",
+     "original": "beit menuchah… hadom raglei Eloheinu — a house of rest… the footstool of our God’s feet",
+     "rendering": "a house of rest for the ark of YHWH’s covenant, a footstool for our God’s feet",
+     "why": "David meant to build “a house of rest for the ark,” “a footstool for our God’s feet.” The ark is where God rests his feet; his throne is heaven. A psalm says, “let’s bow down at his footstool!” (Ps 132:7). Isaiah asks: “What kind of house will you build for me?” (Isa 66:1)."
+    },
+    {
      "v": "28:9",
      "original": "darshehu v'yimmatze lach — seek him and he will be found by you",
      "rendering": "If you seek him, he will let himself be found by you",
-     "why": "The verb darash — to seek, inquire — is the Chronicler's governing theological word. It appears more in Chronicles than in any other book of the Bible. Here it reaches its most personal expression: not a cultic command but a relational invitation. The counterpart — 'if you forsake him' (azavtanu) — completes the conditional structure that defines the entire Davidic covenant in its Solomonic application."
+     "why": "The verb darash — to seek, inquire — is the Chronicler's governing theological word. It appears more in Chronicles than in any other book of the Bible. Here it reaches its most personal expression: not a cultic command but a relational invitation. The counterpart — 'if you forsake him' (ta'azvennu) — completes the conditional structure that defines the entire Davidic covenant in its Solomonic application."
     },
     {
      "v": "28:12",
      "original": "v'kol asher hayah b'ruach imo — all that was with him in spirit / in his mind",
      "rendering": "and the pattern of everything that has come to him by the Spirit",
-     "why": "The Hebrew is ambiguous: b'ruach imo can mean 'in his spirit' (divinely inspired) or 'in his mind' (mentally conceived). Most translations choose 'mind,' but the LXX and Vulgate favor a stronger sense of divine inspiration. Given verse 19 — 'all this he makes clear to me in writing from the hand of the LORD' — the plans are explicitly attributed to divine origin, not merely human genius. David is not an architect; he is a recipient."
+     "why": "The Hebrew is ambiguous: b'ruach imo can mean 'in his spirit' (divinely inspired) or 'in his mind' (mentally conceived). Translations divide between 'mind' and 'Spirit.' Given verse 19 — 'all this he makes clear to me in writing from the hand of the LORD' — the plans are explicitly attributed to divine origin, not merely human genius. David is not an architect; he is a recipient."
     },
     {
      "v": "28:19",
@@ -1633,10 +1711,22 @@
    ],
    "notes": [
     {
+     "v": "29:7",
+     "original": "adarkonim — darics",
+     "rendering": "ten thousand darics of gold",
+     "why": "“Ten thousand darics of gold.” The daric was a Persian gold coin, first struck under Darius around 515 BC, five centuries after David. The writer counts the gift in the money his readers knew, as one might give an old price in today’s dollars. It is one sign that Chronicles was written after the exile."
+    },
+    {
      "v": "29:9",
      "original": "va'yismachu ha'am al hitnadevam ki v'lev shalem hitnadvu laYHWH — and the people rejoiced over their willing offerings, for with a whole heart they offered freely to the LORD",
      "rendering": "And the people are glad that they have given so freely, because they have given freely to YHWH with a whole heart",
      "why": "The phrase lev shalem — whole heart — is the Chronicler's phrase for authentic worship. It appears in David's charge to Solomon (28:9) and now describes the entire assembly. The joy of the assembly (simchah) is not emotional manipulation but the natural response of hearts aligned with their Creator. Generosity produces joy; joy produces more generosity. The theological cycle is complete."
+    },
+    {
+     "v": "29:11",
+     "original": "lekha YHWH haggedullah — yours, YHWH, is the greatness",
+     "rendering": "Yours, YHWH, is the greatness and the power",
+     "why": "“Yours, YHWH, is the greatness and the power, the glory, the victory, and the majesty.” Later copies of Matthew close the Lord’s Prayer with words drawn from this line: “For thine is the kingdom, and the power, and the glory, for ever” (KJV). The oldest copies lack them, and the Fireside’s Matthew follows those (Matt 6:13)."
     },
     {
      "v": "29:14",
@@ -1649,6 +1739,12 @@
      "original": "va'yamot b'seyvah tovah sava yamim osher v'chavod — and he died in a good old age, full of days, riches, and honour",
      "rendering": "He dies at a good old age, full of days, of riches, and of honor, and his son Solomon reigns in his place.",
      "why": "The Chronicler's death notice for David is the most complete and dignified in the Bible. Three things are full: days (yamim), riches (osher), and honour (kavod). Notably, the Chronicler omits the deathbed scheming of 1 Kings 1–2 — the court intrigues, Adonijah's revolt, David's instructions to Solomon to settle old scores. The Chronicler's David dies in glory. This is not naivety; it is theological selectivity. The Chronicler's David is a type, not merely a biography."
+    },
+    {
+     "v": "29:29",
+     "original": "divrei Shemu’el haro’eh — the records of Samuel the seer",
+     "rendering": "written, look, in the records of Samuel the seer, the records of Nathan the prophet, and the records of Gad the seer",
+     "why": "Chronicles ends David’s story by naming its sources: the records of “Samuel the seer,” “Nathan the prophet,” and “Gad the seer.” Divrei means both words and deeds. These may be our books of Samuel: the Talmud says Samuel wrote his book, and Gad and Nathan finished it (Bava Batra 15a)."
     }
    ]
   }
@@ -4594,10 +4690,16 @@
      "why": "The garment of hair (se'ar — hair; possibly a rough camel-hair mantle) and the leather belt are Elijah's identifying marks — his prophet's uniform. The king identifies him from the description alone: it is Elijah the Tishbite. The same description will attach to John the Baptist in Matthew 3:4 — camel's hair, leather belt — the New Testament deliberately clothing the forerunner of Jesus in the garments of the forerunner of Elijah's ministry. The prophet's distinctive dress is a consistent visual signature across centuries."
     },
     {
+     "v": "1:10",
+     "original": "tered esh min-hashamayim — let fire come down from heaven",
+     "rendering": "then let fire come down from heaven and eat up you and your fifty!",
+     "why": "“If I am a man of God,” Elijah says, “then let fire come down”: in Hebrew ish, man, and esh, fire, sound alike. A third captain kneels and is spared (vv.13–15). When a Samaritan village turns Jesus away, James and John ask to “call fire down from heaven” (Luke 9:54). He rebukes them (Luke 9:55)."
+    },
+    {
      "v": "1:13",
      "original": "vayikra al birkav — he fell on his knees",
      "rendering": "Then the king sends a third captain of fifty with his fifty. This third captain goes up",
-     "why": "The third captain's kneeling is the chapter's moral pivot. The first two captains gave orders; this one petitions. He acknowledges what has happened (fire consumed my predecessors), names his own vulnerability (let my life be precious in your sight), and asks rather than commands. The angel immediately tells Elijah to go with him: do not be afraid of him. Humility is the condition of survival in this chapter. The king who does not kneel before YHWH — but kneels before Baal-zebub by proxy — dies in his bed."
+     "why": "The third captain's kneeling is the chapter's moral pivot. The first two captains gave orders; this one petitions. He acknowledges what has happened (fire consumed my predecessors), names his own vulnerability (let my life be precious in your sight), and asks rather than commands. The messenger of YHWH immediately tells Elijah to go with him: do not be afraid of him. Humility is the condition of survival in this chapter. The king who does not kneel before YHWH — but kneels before Baal-zebub by proxy — dies in his bed."
     }
    ]
   },
@@ -4623,6 +4725,12 @@
      "original": "avi avi rechev Yisrael u'farashav — my father, my father, the chariots of Israel and its horsemen",
      "rendering": "My father! My father! The chariots of Israel and its horsemen",
      "why": "The exclamation will be repeated by Joash at Elisha's deathbed in 13:14 — the identical phrase, spoken by a king rather than a prophet. It becomes the formula for lamenting the loss of a prophet: to lose such a man is to lose the military defense of the nation. The prophet, not the army, is Israel's true protection — because the prophet carries the word of YHWH, and that word is more powerful than chariots. Elisha tears his clothes: the formal gesture of mourning, the same one Reuben performs when he finds Joseph gone from the pit (Genesis 37:29)."
+    },
+    {
+     "v": "2:23",
+     "original": "aleh qereach — go up, baldhead",
+     "rendering": "Go on up, baldy!",
+     "why": "“Go on up, baldy!” The jeer may mock Elijah’s going up as well as Elisha’s head. Ne’arim qetannim can mean youths, not small children, and they come out of Bethel, where Jeroboam set up a golden calf (1 Kgs 12:29). Two she-bears tear forty-two of them (v.24). The new prophet’s word carries weight."
     }
    ]
   },
@@ -4641,7 +4749,7 @@
      "v": "3:15",
      "original": "v'hayah k'nagen ham'nagen — when the musician plays",
      "rendering": "And as the harp player plays, the hand of YHWH comes upon him",
-     "why": "Music as a medium for prophetic inspiration appears here and in 1 Samuel 10:5–6, where the band of prophets with instruments precede Saul's first experience of the Spirit. The verb yaganah — to play a stringed instrument — suggests a lyre or harp. The hand of YHWH (yad YHWH) is the standard formula for prophetic ecstasy or compulsion (Ezekiel uses it repeatedly: Ezekiel 1:3; 3:14; 8:1). Elisha needs music to enter the state of reception; the word is then given through the instrument as through a tuned vessel."
+     "why": "Music as a medium for prophetic inspiration appears here and in 1 Samuel 10:5–6, where the band of prophets with instruments precede Saul's first experience of the Spirit. The verb nagen — to play a stringed instrument — suggests a lyre or harp. The hand of YHWH (yad YHWH) is the standard formula for prophetic ecstasy or compulsion (Ezekiel uses it repeatedly: Ezekiel 1:3; 3:14; 8:1). Elisha needs music to enter the state of reception; the word is then given through the instrument as through a tuned vessel."
     },
     {
      "v": "3:27",
@@ -4660,7 +4768,7 @@
      "v": "4:6",
      "original": "vayya'amod ha-shemen — the oil stopped",
      "rendering": "And the oil stops",
-     "why": "The oil flows as long as there are empty vessels to receive it. When the last vessel is full and there are none left, the oil stops. The miracle is precisely calibrated to need: as many vessels as she borrowed, that much oil. The Shunammite's extravagance in borrowing (\"not too few\" was Elisha's instruction) directly determines her profit. The spiritual logic is exact: the woman who makes the most space receives the most filling. This is not magic but a parable about receptivity."
+     "why": "The oil flows as long as there are empty vessels to receive it. When the last vessel is full and there are none left, the oil stops. The miracle is precisely calibrated to need: as many vessels as she borrowed, that much oil. The widow's boldness in borrowing (\"don't get just a few\" was Elisha's instruction) directly determines her profit. The spiritual logic is exact: the woman who makes the most space receives the most filling. This is not magic but a parable about receptivity."
     },
     {
      "v": "4:23",
@@ -4673,6 +4781,12 @@
      "original": "vayighar al hayelad — he stretched himself upon the child",
      "rendering": "Then he climbs up and lies on the child, putting his mouth on the boy’s mouth, his eyes on his eyes",
      "why": "The gesture echoes Elijah's restoration of the widow's son in 1 Kings 17:21 (vayitmoded — he measured/stretched himself). Both prophets perform a full-body imposition: the prophet's warmth transferred to the dead child. The result here is more gradual: the flesh warms, then Elisha paces the room, then seven sneezes, then the child opens his eyes. Seven — the number of completion. The measured, seven-fold return of breath is a second creation, deliberate and unhurried."
+    },
+    {
+     "v": "4:42",
+     "original": "esrim-lechem se’orim — twenty loaves of barley",
+     "rendering": "twenty barley loaves and fresh ears of grain",
+     "why": "Twenty barley loaves from the firstfruits feed a hundred men, “and there will be some left” (v.43). The firstfruits belonged to God and his priests; here they come to the prophet, who gives them away. The Gospels tell a larger story: five barley loaves (John 6:9), thousands fed, twelve baskets left (Matt 14:20)."
     }
    ]
   },
@@ -4691,7 +4805,13 @@
      "v": "5:13",
      "original": "avi avi — my father, my father",
      "rendering": "My father... if the prophet had asked something great of you",
-     "why": "The servants' address to Naaman — avi, my father — is the same form of address Elisha will use to Elijah at the whirlwind (2:12) and Joash will use to Elisha at his deathbed (13:14). It is the term of deep affection and reverence. The servants' argument is the most logical in the chapter: you would have done a great thing; do the small thing. Naaman's rage at the ordinary instruction is the human response to grace that feels too simple. He nearly misses his healing because the cure was beneath his dignity."
+     "why": "The servants' address to Naaman — avi, my father — is the same form of address Elisha used to Elijah at the whirlwind (2:12) and Joash will use to Elisha at his deathbed (13:14). It is the term of deep affection and reverence. The servants' argument is the most logical in the chapter: you would have done a great thing; do the small thing. Naaman's rage at the ordinary instruction is the human response to grace that feels too simple. He nearly misses his healing because the cure was beneath his dignity."
+    },
+    {
+     "v": "5:14",
+     "original": "kivsar na’ar qaton — like the flesh of a little boy",
+     "rendering": "his flesh comes back like the flesh of a little boy",
+     "why": "His flesh comes back “like the flesh of a little boy,” na’ar qaton. The story began with “a little girl,” na’arah qetannah (v.2), the captive who sent him to Elisha. The great man becomes like the slave girl. He scorned the Jordan beside Damascus’s rivers (v.12); seven plunges heal him."
     },
     {
      "v": "5:17",
@@ -4717,6 +4837,12 @@
      "original": "rabbim asher ittanu me'asher itam — those with us are more than those with them",
      "rendering": "there are more with us than there are with them",
      "why": "The invisible army on the mountain around Dothan is the counterpart to Elijah's \"I alone am left\" in 1 Kings 19. Elijah thought he was the last prophet; YHWH told him there were seven thousand. Elisha's servant sees only Syrians; Elisha sees the fire-chariot escort that accompanied Elijah's departure now standing guard around himself. The opened eyes of the servant are what the entire Elisha cycle has been training its readers toward: to see that the world contains more divine presence than the visible world reveals."
+    },
+    {
+     "v": "6:25",
+     "original": "chari-yonim (read divyonim) — dove’s dung",
+     "rendering": "a quarter of a kab (about a cup) of dove’s dung for five shekels",
+     "why": "“Dove’s dung”: the written Hebrew has chari-yonim, a coarse word, and the scribes read it aloud as divyonim, a politer one. Some think it was the nickname of a plant or a cheap seed; others think the starving really bought it. Either way, a donkey’s head, unclean food, sells for eighty shekels of silver."
     },
     {
      "v": "6:28",
@@ -4747,7 +4873,7 @@
      "v": "7:20",
      "original": "vayirmesuh ha'am basha'ar vayamot — the people trampled him in the gate and he died",
      "rendering": "And so it falls out for him: the crowd tramples him underfoot in the gate, and he dies.",
-     "why": "The narrator repeats the prophecy's fulfillment verbatim twice (vv.17 and 20) — the same structure used to confirm that Elijah's oracle about Ahab's blood was fulfilled at the pool of Samaria (1 Kings 22:38). The double telling is the narrator's signature for prophetic fulfillment too significant to be mentioned once. The word of YHWH does not fail, even in its judgments."
+     "why": "The narrator tells the officer's death twice (vv.17 and 20) — the same structure used to confirm that Elijah's oracle about Ahab's blood was fulfilled at the pool of Samaria (1 Kings 22:38). The double telling is the narrator's signature for prophetic fulfillment too significant to be mentioned once. The word of YHWH does not fail, even in its judgments."
     }
    ]
   },
@@ -4757,10 +4883,16 @@
    ],
    "notes": [
     {
+     "v": "8:10",
+     "original": "emor lo (read lo) chayoh tichyeh — say, You will surely live",
+     "rendering": "Go and tell him, ‘You will surely get better,’",
+     "why": "The written Hebrew has lo, “not”: “say, ‘You will not get better.’” The scribes read it aloud as lo, “to him”: “tell him, ‘You will surely get better.’” The Fireside follows the spoken reading. Either way, the sickness is not what kills Ben-hadad: Hazael smothers him with a soaked cloth (v.15)."
+    },
+    {
      "v": "8:11",
      "original": "vayya'amad et panav — he fixed his gaze",
      "rendering": "And he fixes his face in a stare and holds it until Hazael is ashamed. Then the man of God weeps.",
-     "why": "The stare is prophetic and merciless. Elisha sees Hazael and sees through him to the massacres of 10:32–33 — ripped-open pregnant women, dashed children, burning fortresses. The weeping is not pity for Hazael but grief for Israel. Elisha knows two things simultaneously: what Hazael will do, and that YHWH has told him Hazael will be king. The combination of divine commission and human horror produces tears. This is prophecy as moral burden: to know the future without the power to prevent it."
+     "why": "The stare is prophetic and merciless. Elisha sees Hazael and sees through him to the massacres he names in v.12 — burning fortresses, dashed children, ripped-open pregnant women. The weeping is not pity for Hazael but grief for Israel. Elisha knows two things simultaneously: what Hazael will do, and that YHWH has told him Hazael will be king. The combination of divine commission and human horror produces tears. This is prophecy as moral burden: to know the future without the power to prevent it."
     },
     {
      "v": "8:13",
@@ -4773,6 +4905,12 @@
      "original": "lema'an David avdo — for the sake of David his servant",
      "rendering": "Still, YHWH won’t wipe out Judah, for his servant David’s sake",
      "why": "The lamp of David (nir — 1 Kings 11:36; 15:4) reappears here as the theological reason Judah survives a king who walks in the way of the house of Ahab and has married an Omrid princess. The southern kingdom's survival is not earned by Jehoram; it is gifted because of a promise made to a man who has been dead for a generation. Grace outlasting the merit of its recipients is the structure of the Davidic covenant in Kings."
+    },
+    {
+     "v": "8:26",
+     "original": "Atalyahu bat-Omri — Athaliah daughter of Omri",
+     "rendering": "His mother’s name is Athaliah daughter of Omri king of Israel.",
+     "why": "Athaliah is called “daughter of Omri,” though v.18 says Jehoram married “a daughter of Ahab.” Bat, daughter, can mean granddaughter. The Fireside keeps the Hebrew. Chronicles also says “daughter of Omri,” but makes Ahaziah forty-two years old, not twenty-two (2 Chr 22:2). Athaliah later rules Judah herself (11:3)."
     }
    ]
   },
@@ -4785,13 +4923,19 @@
      "v": "9:11",
      "original": "ha-meshugga — the mad fellow",
      "rendering": "Why did this madman come to you",
-     "why": "Meshugga — mad, frenzied, mentally disturbed (from shaga — to be mad, to rave; the same root as the word for prophetic ecstasy in 1 Samuel 21:14 and Hosea 9:7 — the prophet is a fool, the man of the spirit is mad). The commanders' dismissal of the prophet as a madman is the standard cultural reaction to prophetic behavior in ancient Israel. Jehu's evasion — \"you know the fellow and his talk\" — is both protective and telling. They press him. What the prophet said changes everything."
+     "why": "Meshugga — mad, frenzied, mentally disturbed (from shaga' — to be mad, to rave; the word Achish uses of David's feigned madness in 1 Samuel 21:15, and Hosea of the prophet in Hosea 9:7 — the prophet is a fool, the man of the spirit is mad). The commanders' dismissal of the prophet as a madman is the standard cultural reaction to prophetic behavior in ancient Israel. Jehu's evasion — \"you know the fellow and his talk\" — is both protective and telling. They press him. What the prophet said changes everything."
     },
     {
      "v": "9:20",
-     "original": "ki k'mishpat Yehu ben Nimshi — for he drives like Jehu",
+     "original": "keminhag Yehu ben-Nimshi ki veshiggaon yinhag — like the driving of Jehu son of Nimshi, for he drives in madness",
      "rendering": "because he drives furiously",
-     "why": "The idiom has lasted three thousand years: \"driving like Jehu\" still means reckless speed. Yehu ben Nimshi yehu bashshig'aon — he drives in frenzy/madness. The same root as meshugga (v.11): the prophet is called mad; the commander drives like a madman. The book is playing with words: madness is the medium through which YHWH executes judgment on the house of Ahab. The watchman recognizes Jehu's chariot dust before his face."
+     "why": "The idiom has lasted nearly three thousand years: \"driving like Jehu\" still means reckless speed. Beshiggaon yinhag — he drives in frenzy, in madness. The same root as meshugga (v.11): the prophet is called mad; the commander drives like a madman. The book is playing with words: madness is the medium through which YHWH executes judgment on the house of Ahab. The watchman recognizes Jehu's chariot dust before his face."
+    },
+    {
+     "v": "9:30",
+     "original": "vattasem bappukh eneha — she put kohl on her eyes",
+     "rendering": "she paints her eyes with kohl, does up her hair, and looks down from the window",
+     "why": "Jezebel “paints her eyes with kohl,” pukh, a black eye paint. She dresses as a queen to face her death. Jeremiah mocks Jerusalem the same way: “though you widen your eyes with paint, you make yourself pretty for nothing” (Jer 4:30). Job names a daughter Keren-happuch, “Jar of Eye Paint” (Job 42:14)."
     },
     {
      "v": "9:31",
@@ -4835,7 +4979,7 @@
      "v": "11:2",
      "original": "vatignov Yehosheva — Jehosheba steals him away",
      "rendering": "steals Joash son of Ahaziah out of the ranks of the king’s sons",
-     "why": "Vatignov — she steals (ganav — to steal, the word of Jacob stealing the blessing, of Joseph's brothers claiming he was stolen). The verb is precise: Jehosheba steals the child from death the way a thief takes what does not belong to the thief. In this case the theft is righteous. She is mentioned in 2 Chronicles 22:11 as the wife of Jehoiada the priest — the same man who will produce Joash at the Temple seven years later. The couple together preserve the Davidic line: she hides the child; he crowns him."
+     "why": "Vatignov — she steals (ganav — to steal, the word of Jacob stealing the blessing, of Joseph's brothers claiming he was stolen). The verb is precise: Jehosheba steals the child from death the way a thief takes what does not belong to the thief. In this case the theft is righteous. She is mentioned in 2 Chronicles 22:11 as the wife of Jehoiada the priest — the same man who will bring Joash out at the Temple in the seventh year (11:4). The couple together preserve the Davidic line: she hides the child; he crowns him."
     },
     {
      "v": "11:12",
@@ -4847,7 +4991,7 @@
      "v": "11:14",
      "original": "va'tiqra Atalya b'gadeha vatomar — Athaliah cries \"Treason! Treason!\"",
      "rendering": "Athaliah tears her clothes and screams, “Treason! Treason!”",
-     "why": "Qesher — conspiracy, treason (the same word Elijah uses at Horeb when he says the people have broken the covenant: 1 Kings 19:10). Athaliah's cry is technically accurate: this is a conspiracy. It is also without legal standing: she came to power by murdering the royal family. The narrator records her cry without pity. She sees the seven-year-old king standing at the pillar — the place where the covenant was renewed, where the people pledged to YHWH — and her kingdom ends in that moment."
+     "why": "Qesher — conspiracy, treason (the word Kings uses for every palace plot: Zimri's, 1 Kings 16:20; Jehu's, 2 Kings 9:14). Athaliah's cry is technically accurate: this is a conspiracy. It is also without legal standing: she came to power by murdering the royal family. The narrator records her cry without pity. She sees the seven-year-old king standing at the pillar — the place where the covenant was renewed, where the people pledged to YHWH — and her kingdom ends in that moment."
     }
    ]
   },
@@ -4866,7 +5010,7 @@
      "v": "12:9",
      "original": "vayiqach Yehoyada ha-kohen aron echad — Jehoiada the priest takes a chest",
      "rendering": "Jehoiada the priest takes a chest",
-     "why": "The chest-with-a-hole is institutional innovation under prophetic guidance: transparent, accountable, simple. The previous system (each priest collects from his donors) failed because the money never reached the repairs. The new system bypasses the priests for collection and goes directly to building workers. The narrator notes twice that the workers deal honestly (v.15 — they deal faithfully) — the unusual emphasis suggests that honesty in financial stewardship is itself worth naming as a theological achievement."
+     "why": "The chest-with-a-hole is institutional innovation ordered by the king: transparent, accountable, simple. The previous system (each priest collects from his donors) failed because the money never reached the repairs. The new system bypasses the priests for collection and goes directly to building workers. The narrator notes that the workers deal honestly (v.15 — they deal faithfully), and says it again of Josiah's workmen (22:7) — the unusual emphasis suggests that honesty in financial stewardship is itself worth naming as a theological achievement."
     },
     {
      "v": "12:18",
@@ -4897,7 +5041,7 @@
      "v": "13:21",
      "original": "vayigga ba'atzmot Elisha vayechi — he touches the bones of Elisha and revives",
      "rendering": "as soon as the man touches Elisha’s bones, he revives and stands up on his feet",
-     "why": "The corpse of Elisha resurrects a stranger. No prayer, no stretching, no word — just contact with the bones. The miracle is the most economical in the book: three clauses. It is also theologically the most unexpected: Elisha was the prophet who raised the dead through deliberate, agonizing prayer and bodily contact (4:34–35). After his death, his bones do what his living body did, without effort or intention. The power does not belong to the prophet but passes through him — even his remains are a channel."
+     "why": "The corpse of Elisha resurrects a stranger. No prayer, no stretching, no word — just contact with the bones. The miracle is the most economical in the book: one verse. It is also theologically the most unexpected: Elisha was the prophet who raised the dead through deliberate, agonizing prayer and bodily contact (4:34–35). After his death, his bones do what his living body did, without effort or intention. The power does not belong to the prophet but passes through him — even his remains are a channel."
     }
    ]
   },
@@ -4932,6 +5076,12 @@
    ],
    "notes": [
     {
+     "v": "15:5",
+     "original": "beit hachofshit — a house set apart",
+     "rendering": "living in a house set apart",
+     "why": "The king lives “in a house set apart,” beit hachofshit, perhaps “house of freedom”: freed from his duties, or kept apart as a leper. Kings gives no reason for his leprosy. Chronicles does: he burned incense in the temple as only priests may (2 Chr 26:16–21). Kings mostly calls him Azariah, but Uzziah appears too (15:13)."
+    },
+    {
      "v": "15:12",
      "original": "zeh dvar YHWH asher dibber el Yehu — this was the promise of YHWH to Jehu",
      "rendering": "Your sons of the fourth generation will sit on the throne of Israel",
@@ -4947,7 +5097,7 @@
      "v": "15:29",
      "original": "vayigel Tiglat-Pileser — Tiglath-pileser carries them captive",
      "rendering": "he carries the people off into exile in Assyria",
-     "why": "The first deportations. Galilee, Gilead, Naphtali — the northern territories are stripped of population and repopulated with Assyrian subjects. The practice is systematic and deliberate: remove a conquered people from their land, replace them with foreigners, prevent the formation of a resistance identity rooted in ancestral territory. The chapter notes it in one verse. Chapter 17 will explain the theological meaning. Isaiah and Hosea are preaching during these years; the silence of both in Kings makes the chapter feel like a report without a interpreter."
+     "why": "The first deportations. Galilee, Gilead, Naphtali — the northern territories are stripped of population and repopulated with Assyrian subjects. The practice is systematic and deliberate: remove a conquered people from their land, replace them with foreigners, prevent the formation of a resistance identity rooted in ancestral territory. The chapter notes it in one verse. Chapter 17 will explain the theological meaning. Isaiah and Hosea are preaching during these years; the silence of both in this chapter makes it feel like a report without an interpreter."
     }
    ]
   },
@@ -4972,7 +5122,7 @@
      "v": "16:10",
      "original": "vayar Achaz et ha-mizbeach — Ahaz sees the altar at Damascus",
      "rendering": "He sees the altar at Damascus",
-     "why": "Ahaz is not importing Assyrian religion per se — Tiglath-pileser's Damascene altar is Syrian. But the gesture is politically and spiritually identical: the new center of power gets a new altar. The bronze altar that Solomon made — with the Molten Sea, the twelve oxen, the careful craftsmanship of Hiram son of the widow — is pushed to the side. Ahaz will use it \"for inquiry\" — a residual, marginal function. YHWH's altar demoted to the status of a private oracle while the new model takes the liturgical center stage."
+     "why": "Ahaz is not importing Assyrian religion per se — the altar Ahaz sees at Damascus, where he goes to meet Tiglath-pileser, is likely Aramean. But the gesture is politically and spiritually identical: the new center of power gets a new altar. The bronze altar that Solomon made — with the Molten Sea, the twelve oxen, the careful craftsmanship of Hiram son of the widow — is pushed to the side. Ahaz will use it \"for inquiry\" — a residual, marginal function. YHWH's altar demoted to the status of a private oracle while the new model takes the liturgical center stage."
     }
    ]
   },
@@ -4985,7 +5135,7 @@
      "v": "17:13",
      "original": "vayya'ed YHWH b'Yisrael u'vi'Yehudah b'yad kol nevi'aw — YHWH warned Israel and Judah by every prophet",
      "rendering": "Yet YHWH warns Israel and Judah through every prophet and every seer",
-     "why": "The great thesis: prophecy is not prediction but warning. The prophets from Elijah through Isaiah are here summarized in a single sentence — every prophet, every seer, the same message: shuvu — turn, return, repent. The same word from Elisha's prayer at Carmel (18:37 — you have turned their hearts back). YHWH's method was consistent and persistent. The failure is not divine; it is human."
+     "why": "The great thesis: prophecy is not prediction but warning. The prophets from Elijah through Isaiah are here summarized in a single sentence — every prophet, every seer, the same message: shuvu — turn, return, repent. The same word as in Elijah's prayer at Carmel (1 Kings 18:37 — you are turning their hearts back around). YHWH's method was consistent and persistent. The failure is not divine; it is human."
     },
     {
      "v": "17:15",
@@ -4998,6 +5148,12 @@
      "original": "ad hayom ha-zeh — until this day",
      "rendering": "and there it is to this day",
      "why": "Ad hayom ha-zeh — until this day. The narrator writes from within the exile or just after it. The phrase is not rhetorical; it is a historical marker. The exiled northern Israelites — the ten tribes — did not return. When the narrator says \"until this day\" he means: they are still there. The phrase appears throughout Kings to confirm that certain things remain true in the narrator's own time. This one is the most haunting: the exile is not a past event but a present condition."
+    },
+    {
+     "v": "17:24",
+     "original": "vayyeshvu be’areha — and they settled in its towns",
+     "rendering": "plants them in the towns of Samaria where the people of Israel used to be",
+     "why": "Assyria fills Samaria with settlers from Babylon, Cuthah and elsewhere. They learn to “fear YHWH” and still “serve their own gods” (v.33). Later Jews called the Samaritans “Cutheans” after this verse; the Samaritans trace their own line to the old northern tribes. By Jesus’ day, “Jews don’t share anything with Samaritans” (John 4:9)."
     }
    ]
   },
@@ -5019,6 +5175,12 @@
      "why": "The Rabshakeh's metaphor is shrewd and accurate: Egypt is unreliable (the Israelites discovered this at the Exodus; Judah will discover it again). The image of the broken reed — strong enough to look like a staff, fragile enough to splinter and wound the hand that grips it — is picked up by Isaiah (36:6) and Ezekiel (29:6–7). The Rabshakeh is not wrong about Egypt. His error is applying the same logic to YHWH."
     },
     {
+     "v": "18:26",
+     "original": "aramit — Aramaic",
+     "rendering": "Speak Aramaic to your servants, please.",
+     "why": "“Speak Aramaic”: the language of diplomats across the empire, which Jerusalem’s common people did not know. Hebrew is “the Jews’ language.” So the Rabshakeh shouts in Hebrew to the men on the wall (v.28). In time Aramaic became the Jews’ everyday speech; parts of Ezra and Daniel are written in it."
+    },
+    {
      "v": "18:36",
      "original": "velo anu oto davar — the people answer him not a word",
      "rendering": "But the people keep quiet and do not answer him a word",
@@ -5035,7 +5197,7 @@
      "v": "19:14",
      "original": "vayiphres Yechizqiyahu al penei YHWH — Hezekiah spreads it before YHWH",
      "rendering": "Up he goes to YHWH’s house and lays it open in front of YHWH",
-     "why": "The gesture of spreading the letter before YHWH is unique in the Hebrew Bible. Hezekiah does not read the letter to the priests or the prophet; he takes it into the Temple and lays it out on the floor before the ark. It is an act of radical literalism: here is what they said about you. The prayer that follows begins with theology (you alone are God of all kingdoms; you made heaven and earth) and ends with a missionary purpose: save us so that all kingdoms may know that you are God alone. The crisis becomes an opportunity for YHWH's name among the nations."
+     "why": "The gesture of spreading the letter before YHWH is unique in the Hebrew Bible. Hezekiah does not read the letter to the priests or the prophet; he takes it into the Temple and lays it open before YHWH. It is an act of radical literalism: here is what they said about you. The prayer that follows begins with theology (you alone are God of all kingdoms; you made heaven and earth) and ends with a missionary purpose: save us so that all kingdoms may know that you are God alone. The crisis becomes an opportunity for YHWH's name among the nations."
     },
     {
      "v": "19:18",
@@ -5045,9 +5207,9 @@
     },
     {
      "v": "19:35",
-     "original": "vayhi ba-layelah ha-hu — that night the angel of YHWH goes out",
+     "original": "vayhi ba-layelah ha-hu — that night the messenger of YHWH goes out",
      "rendering": "That very night",
-     "why": "The text is famous for what it does not say: it gives no mechanism, no battle, no confrontation. The camp is alive at nightfall; it is 185,000 corpses at dawn. The angel of YHWH acts in the dark while everyone sleeps. Sennacherib leaves the next morning and goes home. He is killed by his own sons in his own temple while worshipping his own god. The implicit contrast is complete: the god he trusted (Nisroch) could not protect him in his own sanctuary; the God he mocked protected Jerusalem without a sword."
+     "why": "The text is famous for what it does not say: it gives no mechanism, no battle, no confrontation. The camp is alive at nightfall; it is 185,000 corpses at dawn. The messenger of YHWH acts in the dark while everyone sleeps. Sennacherib leaves the next morning and goes home. He is killed by his own sons in his own temple while worshipping his own god. The implicit contrast is complete: the god he trusted (Nisroch) could not protect him in his own sanctuary; the God he mocked protected Jerusalem without a sword."
     }
    ]
   },
@@ -5073,6 +5235,12 @@
      "original": "shalom v'emet yiyeh b'yamai — there will be peace and security in my days",
      "rendering": "Why not, if there will be peace and faithfulness in my days",
      "why": "Hezekiah's response to the Babylonian prophecy is the most morally ambiguous moment of his reign. He accepts the sentence — all your wealth, your sons as eunuchs — and notes that at least it won't happen in his lifetime. The text does not condemn him explicitly. But the words stand. The best king since David hears that his descendants will go into Babylonian captivity and responds with what amounts to relief that he won't see it. The reader, who knows the ending, hears the words differently than Hezekiah intends them."
+    },
+    {
+     "v": "20:20",
+     "original": "habberekhah vehatte’alah — the pool and the channel",
+     "rendering": "how he built the pool and the channel and brought the water into the town",
+     "why": "Hezekiah “built the pool and the channel and brought the water into the town.” His tunnel still runs 533 meters through rock from the Gihon spring to the Pool of Siloam. An inscription found in it in 1880 tells how two crews digging from either end met. Chronicles describes the work (2 Chr 32:30)."
     }
    ]
   },
@@ -5108,7 +5276,7 @@
    "notes": [
     {
      "v": "22:8",
-     "original": "va'yimtza Chilqiyahu ha-kohen et sefer ha-Torah — Hilkiah the priest found the Book of the Torah",
+     "original": "va'yimtza Chilqiyahu ha-kohen hagadol et sefer ha-Torah — Hilkiah the high priest found the Book of the Torah",
      "rendering": "I’ve found the book of the Torah in the house of YHWH",
      "why": "The finding of the book (sefer ha-Torah — the Book of the Law, the Torah scroll) is the narrative hinge of the Deuteronomistic History. Scholars have long noted that what Josiah's reform enacts corresponds precisely to the laws of Deuteronomy: the centralization of worship in Jerusalem, the destruction of high places, the observance of Passover as prescribed. The discovery is therefore almost certainly the book of Deuteronomy itself — whether genuinely ancient and forgotten, or newly composed and planted, is a matter of ongoing debate. Kings treats it as a discovery that changes everything."
     },
@@ -5148,6 +5316,12 @@
      "original": "v'acharav lo qam kamohu... ach lo shav YHWH — there was none like him... still YHWH did not turn",
      "rendering": "And like him there was no king before him",
      "why": "The juxtaposition is the theological thesis of the Josiah narrative. Verse 25 is the highest commendation Kings ever gives: no king turned to YHWH with all his heart and all his soul and all his might — the Shema words, the covenant's complete demand. Verse 26 is the verdict: it was not enough. Fifty-five years of Manasseh weigh more than thirty-one years of Josiah. The structure is the Deuteronomistic historian's most honest moment: obedience matters, but inherited evil has consequences that outlast the reformer."
+    },
+    {
+     "v": "23:29",
+     "original": "al-melekh Ashur — to (or against) the king of Assyria",
+     "rendering": "Pharaoh Neco king of Egypt goes up to the king of Assyria at the river Euphrates",
+     "why": "Neco goes up “to the king of Assyria”: al can be “to” or “against,” and the KJV says “against.” Babylonian records show Egypt marching to help Assyria against Babylon in 609 BC. Josiah dies facing him at Megiddo. Huldah had promised him a grave “in peace” (22:20). Chronicles gives a reason (2 Chr 35:22)."
     }
    ]
   },
@@ -5160,7 +5334,7 @@
      "v": "24:4",
      "original": "v'gam dam ha-naqi asher shafach v'malle et Yerushalayim — the innocent blood he shed and filled Jerusalem",
      "rendering": "He filled Jerusalem with innocent blood, and YHWH would not pardon it",
-     "why": "Lo avah YHWH lislach — YHWH would not be willing to forgive (avah — to be willing, to consent; the same verb used of YHWH's willingness to save in Deuteronomy 1:26 and elsewhere). The double negative is precise: YHWH chose not to be willing to forgive. This is not inability but refusal — a judicial determination that the blood of the innocent cries too loud to be covered. The sentence passed in Manasseh's chapter (21:12–15) is here being executed. Manasseh is dead; his innocent blood lives on."
+     "why": "Lo avah YHWH lislach — YHWH would not be willing to forgive (avah — to be willing, to consent; the same phrase as Deuteronomy 29:20, YHWH won't be willing to pardon him). The double negative is precise: YHWH chose not to be willing to forgive. This is not inability but refusal — a judicial determination that the blood of the innocent cries too loud to be covered. The sentence passed in Manasseh's chapter (21:12–15) is here being executed. Manasseh is dead; his innocent blood lives on."
     },
     {
      "v": "24:14",
