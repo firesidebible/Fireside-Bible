@@ -149,7 +149,7 @@
 
 **Verse markers: 13 moved** with `movemk.py`: 4:36, 5:5, 5:6, 6:37, 6:38, 7:26, 11:17, 12:17, 12:34, 15:18, 17:10, 28:12, 29:17. Most are list verses where the marker sat one name too late. `bcheck.py` now gives 1 flag, read and noise (28:3). `bcheck23.py` shows no lead-ins left; its pass-2 length flags (2:18, 4:37, 7:23, 8:7, 16:21) are read and fine.
 
-**No text wording changed.** Nothing here needs a voice decision.
+**Text wording changed once, on Pop's decision:** 6:28 (see above). Nothing else here needs a voice decision.
 
 ## Next
 Pop marks any swaps or cuts. Then 2 Chronicles. With Matthew through 1 Chronicles done (742 notes), about 750–1,150 remain.

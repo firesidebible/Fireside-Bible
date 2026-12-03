@@ -1077,9 +1077,9 @@
     },
     {
      "v": "6:28",
-     "original": "habbekhor vashni — the firstborn, Vashni (or: and the second)",
-     "rendering": "The sons of Samuel: the firstborn, Vashni, and Abijah.",
-     "why": "The Hebrew reads “the firstborn, Vashni,” but vashni means “and the second.” Samuel’s firstborn “is called Joel, and his second Abijah” (1 Sam 8:2), and verse 33 names Joel. A name seems to have dropped out. The Fireside keeps the Hebrew. Chronicles counts Samuel among the Levites; Samuel calls his father an Ephraimite (1 Sam 1:1)."
+     "original": "habbekhor vashni — the firstborn, Vashni (read: and the second; Joel restored from 1 Sam 8:2)",
+     "rendering": "Joel the firstborn, and Abijah the second",
+     "why": "The Hebrew reads “the firstborn, Vashni, and Abijah,” but vashni means “and the second”: the firstborn’s name has dropped out. Samuel’s firstborn “is called Joel, and his second Abijah” (1 Sam 8:2), and verse 33 names Joel. The Fireside restores him. Chronicles counts Samuel among the Levites; Samuel calls his father an Ephraimite (1 Sam 1:1)."
     },
     {
      "v": "6:31–32",
@@ -3440,18 +3440,18 @@
      "v": "3:1",
      "original": "b'har ha'Moriyah — on Mount Moriah",
      "rendering": "Then Solomon starts building YHWH’s house in Jerusalem, on Mount Moriah, where YHWH showed himself to his father David",
-     "why": "The identification of the temple site with Moriah appears only here in Chronicles. Genesis 22:2 mentions the 'land of Moriah' where Abraham nearly sacrifices Isaac. The Chronicler intentionally joins these two mountain moments: the place where God provided a substitute becomes the place where the perpetual offering of substitutionary sacrifice is institutionalized. Every sacrifice in the temple is, theologically, a replay of Moriah."
+     "why": "The name Moriah appears only here and in Genesis 22:2, which mentions the 'land of Moriah' where Abraham nearly sacrifices Isaac. The Chronicler intentionally joins these two mountain moments: the place where God provided a substitute becomes the place where the perpetual offering of substitutionary sacrifice is institutionalized. Every sacrifice in the temple is, theologically, a replay of Moriah."
     },
     {
      "v": "3:4",
      "original": "v'gavoha me'ah v'esrim — and its height was one hundred and twenty cubits",
      "rendering": "The porch across the front, running the width of the house, is twenty cubits long, and it rises a hundred and twenty cubits",
-     "why": "A height of 120 cubits (~60 meters) for the vestibule would make it extraordinarily tall — taller than almost any ancient structure. Most scholars regard this as either a scribal error (for 20 cubits, matching 1 Kings 6:2) or a deliberate theological hyperbole signaling the temple's cosmic grandeur. The Chronicler often intensifies numbers to communicate theological weight."
+     "why": "A height of 120 cubits (~60 meters) for the vestibule would make it extraordinarily tall — taller than almost any ancient structure. Most scholars regard this as either a scribal error (for 20 cubits, as some Greek and Syriac copies read; 1 Kings 6:3 gives the porch no height) or a deliberate theological hyperbole signaling the temple's cosmic grandeur. The Chronicler often intensifies numbers to communicate theological weight."
     },
     {
      "v": "3:17",
      "original": "va'yiqra et shem ha'yemani Yakhin v'et shem ha'sma'li Bo'az — he called the name of the right one Jachin and the name of the left one Boaz",
-     "rendering": "He sets up the pillars in front of the hall, one on the right and one on the left",
+     "rendering": "He names the one on the right Jachin, He Makes Firm, and the one on the left Boaz, In Him Is Strength",
      "why": "Jachin means 'he establishes' (from kun — to establish, to make firm); Boaz means 'in him is strength.' The two pillars together form a theological statement: God establishes, and in him is strength. They are not structural supports — they stand in front of the temple, not inside it. They are proclamatory monuments at the threshold of the holy."
     }
    ]
@@ -3470,7 +3470,7 @@
     {
      "v": "4:5",
      "original": "u'miqveh shlosh alafim bat — its capacity was three thousand baths",
-     "rendering": "It is a handbreadth thick, and its rim is made like the rim of a cup, like a lily blossom",
+     "rendering": "It holds three thousand baths",
      "why": "Three thousand baths is approximately 66,000 liters — an enormous quantity. 1 Kings 7:26 gives the capacity as two thousand baths. The Chronicler's larger figure (as with other enlarged numbers) may signal the temple's eschatological abundance: this is not merely functional; it is the overflowing provision of God. The same dynamic appears in the Chronicler's temple-building budgets throughout."
     },
     {
@@ -3495,7 +3495,7 @@
     {
      "v": "5:13",
      "original": "ki tov ki l'olam chasdo — for he is good, for his steadfast love endures forever",
-     "rendering": "then the trumpeters and the singers join as one, to make one sound heard in praising and thanking YHWH",
+     "rendering": "For he is good, for his steadfast love lasts forever",
      "why": "This phrase — ki tov ki l'olam chasdo — is the liturgical refrain of the Psalter (Pss 100, 106, 107, 118, 136) and the great psalm David composes in 1 Chr 16. Here it is the specific lyric that triggers the glory-cloud. The Chronicler is making a precise claim: it is this particular theological statement, sung in unison, that opens heaven. Truth sung together becomes a conduit of divine presence."
     },
     {
@@ -3521,7 +3521,7 @@
      "v": "6:32",
      "original": "v'gam el ha'nokri asher lo me'amkha Yisrael — also to the foreigner who is not of your people Israel",
      "rendering": "And the foreigner too, who is not one of your people Israel",
-     "why": "The petition for the foreigner (nokri) is the most theologically expansive moment in Solomon's prayer. The temple is not only Israel's house of prayer; it is the place where all the nations may call on the LORD. This verse is echoed in Isaiah 56:7 ('my house shall be called a house of prayer for all peoples') and quoted by Jesus when he cleanses the temple (Mark 11:17). The Chronicler's universalism is not peripheral; it is built into the temple's charter."
+     "why": "The petition for the foreigner (nokri) is the most theologically expansive moment in Solomon's prayer. The temple is not only Israel's house of prayer; it is the place where all the nations may call on the LORD. This verse is echoed in Isaiah 56:7 ('a house of prayer for all the peoples') and quoted by Jesus when he cleanses the temple (Mark 11:17). The Chronicler's universalism is not peripheral; it is built into the temple's charter."
     },
     {
      "v": "6:41",
@@ -3589,7 +3589,7 @@
     {
      "v": "9:4",
      "original": "v'lo hayah bah od ruach — there was no more breath in her",
-     "rendering": "the food on his table, the seating of his officials, the service of his attendants and their clothes, his cupbearers and their clothes",
+     "rendering": "it takes her breath away",
      "why": "The phrase is vivid almost beyond translation: the queen of Sheba is breathless — the Hebrew word ruach (spirit, breath) has simply left her. It is the most dramatic expression of astonishment in the narrative. She came to test; she is overwhelmed. The Chronicler presents this moment as a kind of conversion scene: a foreign ruler confronting the reality of Israel's God through Solomon's wisdom."
     },
     {
@@ -3615,7 +3615,7 @@
      "v": "10:7",
      "original": "im tihyeh tov la'am hazeh... v'hayu l'kha avadim kol ha'yamim — if you will be good to this people... they will be your servants forever",
      "rendering": "If you’ll be good to this people...and speak kind words to them",
-     "why": "The elders' counsel is a masterclass in covenantal leadership: service produces loyalty; harshness produces rebellion. Rehoboam's rejection of this wisdom is presented without editorial comment — the Chronicler lets the consequences speak. The young men's advice ('my little finger is thicker than my father's thighs') is boastful political theatre that achieves the opposite of its intended effect."
+     "why": "The elders' counsel is a masterclass in covenantal leadership: service produces loyalty; harshness produces rebellion. Rehoboam's rejection of this wisdom is presented without editorial comment — the Chronicler lets the consequences speak. The young men's advice ('my little finger is thicker than my father's loins') is boastful political theatre that achieves the opposite of its intended effect."
     },
     {
      "v": "10:15",
@@ -3702,7 +3702,13 @@
      "v": "13:18",
      "original": "ki nish'anu al YHWH Elohey avotam — because they leaned on the LORD the God of their fathers",
      "rendering": "So the children of Israel are brought low at that time, and the children of Judah prevail, because they lean on YHWH",
-     "why": "The verb sha'an — to lean, to rely — is a key term in the Chronicler's theology of trust. It appears in Asa's great speech (16:7-8) as the defining contrast between faith and foreign alliances. To lean on the LORD is to receive his strength; to lean on human power is to lose access to divine strength. The battle of Zemaraim is a worked example of this principle."
+     "why": "The verb sha'an — to lean, to rely — is a key term in the Chronicler's theology of trust. It appears in Hanani's rebuke of Asa (16:7-8) as the defining contrast between faith and foreign alliances. To lean on the LORD is to receive his strength; to lean on human power is to lose access to divine strength. The battle of Zemaraim is a worked example of this principle."
+    },
+    {
+     "v": "13:22",
+     "original": "bemidrash hannavi Iddo — in the midrash (commentary) of the prophet Iddo",
+     "rendering": "they are written in the commentary of the prophet Iddo",
+     "why": "Abijah’s story is written “in the commentary of the prophet Iddo.” The word is midrash, from darash, to seek or search out. It appears here and in “the commentary on the Book of the Kings” (24:27), and nowhere else in the Bible. Later Jewish teachers gave the name midrash to their searching interpretation of Scripture."
     }
    ]
   },
@@ -3771,13 +3777,13 @@
      "v": "16:9",
      "original": "ki YHWH einav m'shototot b'khol ha'aretz l'hitchazeq im l'vavam shalem elav — for the eyes of the LORD roam throughout all the earth to strengthen those whose heart is wholly toward him",
      "rendering": "For the eyes of YHWH roam back and forth through the whole earth, to show his strength for those whose hearts are whole toward him",
-     "why": "This verse — one of the most quoted in the Chronicler's theology — is the inverse of Asa's failure. God is actively searching for people to strengthen. Asa qualified earlier (14:11 — 'we rely on you'); he has disqualified himself by shifting reliance. The tragedy is not that God has stopped searching; it is that Asa has moved out of the category God is searching for."
+     "why": "This verse — one of the most quoted in the Chronicler's theology — is the inverse of Asa's failure. God is actively searching for people to strengthen. Asa qualified earlier (14:11 — 'on you we lean'); he has disqualified himself by shifting reliance. The tragedy is not that God has stopped searching; it is that Asa has moved out of the category God is searching for."
     },
     {
      "v": "16:12",
      "original": "gam b'cholyo lo darash et YHWH ki b'rofim — even in his illness he did not seek the LORD but the physicians",
      "rendering": "Yet even in his sickness he doesn’t seek YHWH. He seeks the healers",
-     "why": "The Chronicler is not condemning medicine per se; he is condemning the substitution of medicine for God. The word darash (seek) appears here in its most painful application: the king who was commanded to seek (14:4), who led his nation into a covenant of seeking (15:12), now at the end of his life does not seek. The arc is complete and tragic."
+     "why": "The Chronicler is not condemning medicine per se; he is condemning the substitution of medicine for God. The word darash (seek) appears here in its most painful application: the king who commanded Judah to seek (14:4), who led his nation into a covenant of seeking (15:12), now at the end of his life does not seek. The arc is complete and tragic."
     }
    ]
   },
@@ -3838,7 +3844,7 @@
    "notes": [
     {
      "v": "19:2",
-     "original": "ha'larashe l'azor u'l'ohavey son'ey YHWH te'ahav — should you help the wicked and love those who hate the LORD?",
+     "original": "halarasha la'zor u'l'ohavey son'ey YHWH te'ahav — should you help the wicked and love those who hate the LORD?",
      "rendering": "Is it the wicked you should be helping",
      "why": "The prophetic rebuke names the theological category of Jehoshaphat's error: not merely a bad political alliance but loving those who hate God. The Chronicler does not condemn the treaty per se but the relational allegiance it implied. Yet the correction is immediate and Jehoshaphat responds by returning to his judicial reform — the fall is real but not fatal."
     },
@@ -3868,10 +3874,22 @@
      "why": "The fear is named, not hidden. The Chronicler does not pretend Jehoshaphat is fearless; he shows fear transformed by decision. 'Setting his face to seek' (natan panim lidrosh) is a posture of deliberate orientation — turning toward God in the moment of terror rather than away. This is the pattern the Chronicler commends: not the absence of fear but its redirection toward the LORD."
     },
     {
+     "v": "20:7",
+     "original": "zera Avraham ohavkha — the seed of Abraham your friend (the one who loves you)",
+     "rendering": "to the seed of Abraham your friend",
+     "why": "Jehoshaphat calls on God for “the seed of Abraham your friend.” Ohavkha, “the one who loves you,” becomes Abraham’s title. Isaiah has God say “Abraham my friend” (Isa 41:8), and James says he “got the name Friend of God” (Jas 2:23). In Arabic he is still al-Khalil, the Friend, and Hebron bears the name."
+    },
+    {
      "v": "20:12",
      "original": "ki en banu koach lifney he'hamon ha'rav hazeh... v'aleynu eyneynu — for there is no strength in us before this great horde... our eyes are upon you",
      "rendering": "We don’t even know what to do. But our eyes are on you",
      "why": "This is perhaps the most honest prayer in Chronicles. Jehoshaphat does not pretend to have a strategy. He confesses total inadequacy — no strength, no plan — and then makes the single posture that changes everything: our eyes are on you. The Hebrew eyneynu (our eyes) is the final word of the prayer, and it is the hinge on which the entire chapter turns."
+    },
+    {
+     "v": "20:20",
+     "original": "ha’aminu… vete’amenu — be firm in him… and be made firm",
+     "rendering": "Be sure of YHWH your God, and you will be secure",
+     "why": "“Be sure of YHWH your God, and you will be secure.” The Hebrew plays on one root, aman, to be firm: ha’aminu, trust, stand firm in him; te’amenu, be made firm. Isaiah gave Ahaz the same wordplay: “If you won’t be sure of me, you won’t be secure” (Isa 7:9). Amen comes from this root."
     },
     {
      "v": "20:21",
@@ -3890,7 +3908,7 @@
      "v": "21:7",
      "original": "v'lo avah YHWH l'hashchit et beit David l'ma'an ha'b'rit asher karat l'David — the LORD was not willing to destroy the house of David because of the covenant he had made with David",
      "rendering": "Still, YHWH won’t wipe out the house of David, because of the covenant he cut with David",
-     "why": "This verse is the theological lifeline of the entire monarchic period. When the king fails catastrophically, the covenant holds. The lamp (ner) promised to David and his sons is the continuity of the dynasty — even through its worst representatives. The Davidic covenant is the Chronicler's guarantee that history has a direction, even when individual kings derail it."
+     "why": "This verse is the theological lifeline of the entire monarchic period. When the king fails catastrophically, the covenant holds. The lamp (nir) promised to David and his sons is the continuity of the dynasty — even through its worst representatives. The Davidic covenant is the Chronicler's guarantee that history has a direction, even when individual kings derail it."
     },
     {
      "v": "21:12",
@@ -3902,7 +3920,7 @@
      "v": "21:20",
      "original": "va'yelekh b'lo chemdah — he departed without desire/regret",
      "rendering": "He passes away with no one to miss him",
-     "why": "The phrase b'lo chemdah (without desire, without longing) is the Chronicler's harshest epitaph: no one wants him back. The burial notice — in the city of David but not in the tombs of the kings — marks his exclusion from the dynasty's honor even in death. The contrast with David dying 'full of days, riches, and honour' (1 Chr 29:28) could not be more complete."
+     "why": "The phrase b'lo chemdah (without desire, without longing) is the Chronicler's harshest epitaph: no one wants him back. The burial notice — in the city of David but not in the tombs of the kings — marks his exclusion from the dynasty's honor even in death. The contrast with David dying 'full of days, of riches, and of honor' (1 Chr 29:28) could not be more complete."
     }
    ]
   },
@@ -3940,7 +3958,7 @@
      "v": "23:3",
      "original": "va'yikrot ha'kahal b'rit im ha'melekh b'veit ha'Elohim — the assembly made a covenant with the king in the house of God",
      "rendering": "The whole assembly makes a covenant with the king in the house of God",
-     "why": "The covenant is made in the house of God, not the palace — signaling that the restoration of the king is a sacred act, not merely a political one. The phrase 'as the LORD spoke concerning the sons of David' grounds the coup in covenant theology: this is not rebellion but restoration, not treason against Athaliah but fidelity to God."
+     "why": "The covenant is made in the house of God, not the palace — signaling that the restoration of the king is a sacred act, not merely a political one. The phrase 'just as YHWH promised about the sons of David' grounds the coup in covenant theology: this is not rebellion but restoration, not treason against Athaliah but fidelity to God."
     },
     {
      "v": "23:11",
@@ -3971,7 +3989,7 @@
      "v": "24:20",
      "original": "v'talash bo ruach Elohim et Zekharyah... va'ya'amod mimaʿal la'am — the Spirit of God clothed Zechariah... and he stood above the people",
      "rendering": "Then the Spirit of God clothes himself with Zechariah son of Jehoiada the priest",
-     "why": "The verb lavash — to clothe, to put on — is used for the Spirit coming on Amasai (1 Chr 12:18) and Gideon (Judg 6:34). The Spirit does not merely inspire Zechariah; it envelops him. He is wearing the Spirit as a garment. And the message he delivers — 'because you have forsaken the LORD, he has forsaken you' — is the negative form of the Chronicler's great promise (2 Chr 15:2)."
+     "why": "The verb lavash — to clothe, to put on — is used for the Spirit coming on Amasai (1 Chr 12:18) and Gideon (Judg 6:34). The Spirit does not merely inspire Zechariah; it envelops him. He is wearing the Spirit as a garment. And the message he delivers — 'Because you have walked away from YHWH, he has walked away from you' — is the negative form of the Chronicler's great promise (2 Chr 15:2)."
     },
     {
      "v": "24:22",
@@ -3990,13 +4008,19 @@
      "v": "25:2",
      "original": "va'ya'as ha'yashar b'eyney YHWH raq lo b'levav shalem — he did what was right in the eyes of the LORD, but not with a whole heart",
      "rendering": "He does what is right in YHWH’s eyes, though not with a whole heart.",
-     "why": "The qualification 'not with a whole heart' (lo b'levav shalem) is the Chronicler's most ominous opening note. The whole heart (lev shalem) is the defining standard for faithful kings in Chronicles (David: 1 Chr 28:9; the covenant assembly: 2 Chr 15:12). A partial heart produces partial faithfulness — and, here, eventual apostasy."
+     "why": "The qualification 'not with a whole heart' (lo b'levav shalem) is the Chronicler's most ominous opening note. The whole heart (lev shalem) is the defining standard for faithful kings in Chronicles (1 Chr 28:9; Asa's heart, 2 Chr 15:17). A partial heart produces partial faithfulness — and, here, eventual apostasy."
     },
     {
      "v": "25:8",
      "original": "ki yesh el ha'Elohim la'azor v'likhshil — for God has the power to help or to cast down",
      "rendering": "With God is the strength to help and to trip up",
      "why": "The man of God's speech contains a principle that the Chronicler applies throughout the book: God's ability to help is not limited by numbers, alliances, or human strength. But crucially, God's ability to cast down is equally unlimited. The dismissal of the northern troops is an act of faith in divine self-sufficiency — a faith Amaziah briefly possesses but cannot sustain."
+    },
+    {
+     "v": "25:9",
+     "original": "yesh laYHWH latet lekha harbeh mizzeh — YHWH has more than this to give you",
+     "rendering": "YHWH has far more than that to give you",
+     "why": "“And the hundred talents I’ve handed to Israel’s troops?” Amaziah has hired northern soldiers, and the man of God tells him to send them home and lose the money. “YHWH has far more than that to give you.” Amaziah obeys and wins in Edom, but the troops he dismissed raid Judah’s towns (25:10, 13)."
     },
     {
      "v": "25:14",
@@ -4016,6 +4040,18 @@
      "original": "u'vivqosh YHWH hitzlicho ha'Elohim — as long as he sought the LORD, God made him prosper",
      "rendering": "He sets himself to seek God in the days of Zechariah, who understands the visions of God, and as long as he seeks YHWH",
      "why": "This is the Chronicler's great equation stated as plainly as it ever is. The seeking (darash) produces the prospering (hitzliach). The length of Uzziah's success is the exact length of his seeking. When the seeking stops — when he enters the temple in pride — the prosperity inverts immediately into judgment. The verse functions as both explanation and warning."
+    },
+    {
+     "v": "26:5",
+     "original": "bir’ot ha’Elohim — in the seeing of God (many copies: beyir’at, in the fear of God)",
+     "rendering": "who understands the visions of God",
+     "why": "Zechariah “understands the visions of God.” The Hebrew is bir’ot, in the seeing of God. Many Hebrew copies and the Greek read beyir’at, “in the fear of God,” a single letter more, and many translations follow them. The Fireside keeps the received Hebrew: Zechariah is a seer who guides the young king, as Jehoiada guided Joash."
+    },
+    {
+     "v": "26:10",
+     "original": "ki ohev adamah hayah — for he was a lover of the soil",
+     "rendering": "because he loves the soil",
+     "why": "Uzziah builds towers, cuts cisterns, keeps great herds, and has farmers and vinedressers on the hills, “because he loves the soil.” He is the only king the Bible calls a lover of the land. Adamah, soil, is the ground the first human was made to work, and was sent out to work (Gen 2:5; 3:23)."
     },
     {
      "v": "26:15",
@@ -4077,7 +4113,7 @@
      "v": "28:22",
      "original": "u'v'et tzar lo va'yoseph limol b'YHWH hu ha'melekh Achaz — and in the time of his distress he became yet more faithless — this same King Ahaz",
      "rendering": "In the time of his trouble he breaks faith with YHWH even more, this King Ahaz.",
-     "why": "The phrase 'this same King Ahaz' (hu ha'melekh Achaz) is an unusual insertion — a pointing finger. In any other king, distress might produce the seeking of God that brings deliverance (as it did for Jehoshaphat, Asa, Hezekiah). In Ahaz, distress produces greater apostasy. He is the anti-type of the Chronicler's repentance pattern, making him unique among Judah's kings in his total imperviousness to divine correction."
+     "why": "The phrase 'this King Ahaz' (hu ha'melekh Achaz) is an unusual insertion — a pointing finger. In any other king, distress might produce the seeking of God that brings deliverance (as it did for Jehoshaphat, Asa, Hezekiah). In Ahaz, distress produces greater apostasy. He is the anti-type of the Chronicler's repentance pattern, making him unique among Judah's kings in his total imperviousness to divine correction."
     }
    ]
   },
@@ -4096,13 +4132,23 @@
      "v": "29:10",
      "original": "b'libi livrot b'rit laYHWH Elohey Yisrael — it is in my heart to make a covenant with the LORD God of Israel",
      "rendering": "Now it’s in my heart to cut a covenant with YHWH, the God of Israel",
-     "why": "The phrase b'libi (in my heart) echoes David's great desire to build the temple (1 Chr 28:2: 'I had it in my heart'). Hezekiah is cast in David's image: a king whose heart is aligned with divine purposes before the institutional structures are in place. The covenant proposed here is not a new one — it is the renewal of what has always been the covenant of Israel. Hezekiah recognizes that Israel's crisis is a covenant crisis."
+     "why": "The phrase b'libi (in my heart) echoes David's great desire to build the temple (1 Chr 28:2: 'It was in my heart'). Hezekiah is cast in David's image: a king whose heart is aligned with divine purposes before the institutional structures are in place. The covenant proposed here is not a new one — it is the renewal of what has always been the covenant of Israel. Hezekiah recognizes that Israel's crisis is a covenant crisis."
     },
     {
      "v": "29:36",
      "original": "va'yismach Yechizkiyahu v'khol ha'am al asher hekhim ha'Elohim la'am ki p'tom hayah ha'davar — Hezekiah and all the people rejoiced because of what God had prepared for the people, for the thing happened suddenly",
      "rendering": "And Hezekiah and all the people are glad at what God has made ready for the people",
      "why": "The word pitom — suddenly — is the Chronicler's marker of divine surprise. God had been preparing (hekhim — established, made ready) what the people receive; but it arrives as gift, not as achievement. The joy (simchah) is the signature note. Revival in Chronicles is never grim; it is always accompanied by music, abundance, and rejoicing."
+    }
+   ]
+  },
+  "30": {
+   "notes": [
+    {
+     "v": "30:18",
+     "original": "belo khakkatuv — not as it is written",
+     "rendering": "yet they eat the Passover not as it is written",
+     "why": "At Hezekiah’s Passover many from the north eat “not as it is written,” without being ritually clean. Hezekiah prays, “May the good YHWH make atonement for everyone who sets his heart on seeking God,” and “YHWH listens to Hezekiah and heals the people” (30:19–20). A heart set on seeking God weighs more than the rite."
     }
    ]
   },
@@ -4140,13 +4186,19 @@
      "v": "32:7",
      "original": "chizqu v'imtzu al tir'u v'al techat mip'ney melekh Ashur — be strong and courageous, do not be afraid or dismayed before the king of Assyria",
      "rendering": "Be strong and bold. Don’t be afraid or shaken before the king of Assyria and all the horde that is with him",
-     "why": "The exhortation chizqu v'imtzu (be strong and courageous) is the royal phrase par excellence in Chronicles, descending from Moses to Joshua to David to Solomon. Hezekiah deploys it now to his people in a military crisis. The theological grounding is precise: 'with him is an arm of flesh (zero'a basar), but with us is the LORD our God.' The contrast between flesh-arm and divine presence is the entire theology of the Chronicler's warfare in three words."
+     "why": "The exhortation chizqu v'imtzu (be strong and courageous) is the royal phrase par excellence in Chronicles, descending from Moses to Joshua to David to Solomon. Hezekiah deploys it now to his people in a military crisis. The theological grounding is precise: 'With him is an arm of flesh (zero'a basar), but YHWH our God is with us.' The contrast between flesh-arm and divine presence is the entire theology of the Chronicler's warfare in three words."
+    },
+    {
+     "v": "32:8",
+     "original": "zeroa’ basar — an arm of flesh",
+     "rendering": "With him is an arm of flesh, but YHWH our God is with us",
+     "why": "“With him is an arm of flesh, but YHWH our God is with us.” Hezekiah weighs Assyria’s army against God in one line. Jeremiah curses the one “who makes mere flesh his strength” (Jer 17:5); Isaiah says of Egypt, “Its horses are meat, not spirit” (Isa 31:3). The people “lean on the words of Hezekiah.”"
     },
     {
      "v": "32:20",
      "original": "va'yitpallel Yechizkyahu ha'melekh v'Yesha'yahu ben Amoz ha'navi va'yitz'aku ha'shamayim — Hezekiah the king and Isaiah the prophet... prayed and cried to heaven",
      "rendering": "Then King Hezekiah and Isaiah son of Amoz the prophet pray about this, and they cry out to heaven.",
-     "why": "The Chronicler collapses Isaiah's lengthy oracle (2 Kgs 19:20-34) into a single verse of joint prayer. The action that matters is the crying to heaven (va'yitz'aku hashamayim). Heaven answers by sending an angel (v.21). The Chronicler's theology of prayer is consistent: the cry to heaven is the hinge between human crisis and divine action."
+     "why": "The Chronicler collapses Isaiah's lengthy oracle (2 Kgs 19:20-34) into a single verse of joint prayer. The action that matters is the crying to heaven (va'yitz'aku hashamayim). Heaven answers by sending a messenger (v.21). The Chronicler's theology of prayer is consistent: the cry to heaven is the hinge between human crisis and divine action."
     },
     {
      "v": "32:31",
@@ -4171,7 +4223,7 @@
      "v": "33:13",
      "original": "va'yit'atar elav va'yishma tachinnato va'yeshivehu Y'rushalayim l'malkhuto va'yeda Manashe ki YHWH hu ha'Elohim — God was moved by his entreaty and heard his plea and brought him back to Jerusalem into his kingdom. Then Manasseh knew that the LORD is God",
      "rendering": "He listens to his plea and brings him back to Jerusalem, to his kingdom. Then Manasseh knows that YHWH, he is God.",
-     "why": "The phrase va'yeda Manashe ki YHWH hu ha'Elohim — Manasseh knew that the LORD, he is God — is the Chronicler's most stunning conversion notice. It echoes Solomon's prayer for foreigners (6:33: 'that they may know your name') and Elijah on Carmel ('let it be known that you are God in Israel'). The worst king arrives at the same knowledge. The Chronicler will not limit the reach of repentance."
+     "why": "The phrase va'yeda Manashe ki YHWH hu ha'Elohim — Manasseh knew that the LORD, he is God — is the Chronicler's most stunning conversion notice. It echoes Solomon's prayer for foreigners (6:33: 'so that all the peoples of the earth will know your name') and Elijah on Carmel ('let it be known today that you are God in Israel'). The worst king arrives at the same knowledge. The Chronicler will not limit the reach of repentance."
     },
     {
      "v": "33:23",
@@ -4224,6 +4276,12 @@
      "why": "The theological crisis of Josiah's death: a foreign king delivers a genuine word from God, and the godly king of Judah does not hear it. The Chronicler uses the same verb (shama — hear, listen) that defines Josiah's entire reign (hearing the Torah, hearing Huldah) to mark its failure: he does not listen (lo shama, v.22). Even the best king is not infallible, and divine speech through unexpected channels requires discernment."
     },
     {
+     "v": "35:22",
+     "original": "mippi Elohim — from the mouth of God",
+     "rendering": "He doesn’t listen to the words of Neco from the mouth of God",
+     "why": "Josiah “doesn’t listen to the words of Neco from the mouth of God.” Pharaoh speaks for God, and the good king will not hear. He “disguises himself,” as Ahab did (18:29), and cries, “I’m hit, and hit badly,” Ahab’s very words (35:23; 18:33). Kings gives no reason for his death (2 Kgs 23:29)."
+    },
+    {
      "v": "35:25",
      "original": "va'y'qonen Yirmeyahu al Yoshiyahu — Jeremiah also uttered a lament for Josiah",
      "rendering": "Jeremiah sings a lament over Josiah, and all the singing men and singing women speak of Josiah in their laments to this day",
@@ -4237,10 +4295,22 @@
    ],
    "notes": [
     {
+     "v": "36:9",
+     "original": "ben-shemoneh shanim — eight years old (2 Kgs 24:8: eighteen)",
+     "rendering": "Jehoiachin is eight years old when he becomes king",
+     "why": "Jehoiachin “is eight years old,” but Kings says “eighteen” (2 Kgs 24:8), and Chronicles adds ten days to his three months. Eighteen fits better: he has wives when he is taken to Babylon (2 Kgs 24:15), and some Hebrew copies and the Greek read eighteen here. The Fireside keeps each book’s Hebrew."
+    },
+    {
+     "v": "36:13",
+     "original": "asher hishbi’o be’Lohim — who had made him swear by God",
+     "rendering": "who made him swear by God",
+     "why": "Zedekiah rebels against Nebuchadnezzar, “who made him swear by God.” The oath was taken in God’s name, so breaking it broke faith with God. Ezekiel says so: “my oath that he looked down on and my covenant that he broke, I will bring down on his own head” (Ezek 17:19). Chronicles adds his stiff neck."
+    },
+    {
      "v": "36:15",
      "original": "va'yishlach YHWH Elohey avoteyhem aleyhem b'yad mal'akhav hashkem v'shaloach ki chamal al amo v'al me'ono — the LORD God of their fathers sent persistently to them by his messengers, for he had compassion on his people and on his dwelling place",
      "rendering": "YHWH, the God of their fathers, sends word to them by his messengers, again and again, early and late",
-     "why": "The adverb hashkem v'shaloach — rising early and sending — is a Hebrew idiom for persistent, urgent, repeated action (also used by Jeremiah: 'I sent you all my servants the prophets again and again'). God does not send once and withdraw. The fall of Jerusalem is not the consequence of God's abandonment but of Israel's repeated rejection of God's repeated mercy. The compassion (chamal) is the last thing to go."
+     "why": "The adverb hashkem v'shaloach — rising early and sending — is a Hebrew idiom for persistent, urgent, repeated action (also used by Jeremiah: 'I have sent you all my servants the prophets, day after day, early and often' (Jer 7:25)). God does not send once and withdraw. The fall of Jerusalem is not the consequence of God's abandonment but of Israel's repeated rejection of God's repeated mercy. The compassion (chamal) is the last thing to go."
     },
     {
      "v": "36:16",
