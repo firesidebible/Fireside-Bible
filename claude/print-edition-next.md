@@ -41,6 +41,7 @@ Read this together with `claude/print-edition-plan.md` (decisions, specs) and `c
   - Matt 15:5: keep "Korban."
   - Matt 23:24: "galma" → "qalma."
   - Matthew's *splanchnizomai*: keep both renderings.
+- **Text decision (Pop, Dec 3):** 1 Chr 6:28 restores Joel: "The sons of Samuel: Joel the firstborn, and Abijah the second." (Hebrew "the firstborn, Vashni"; *vashni* = "and the second"; Joel from 1 Sam 8:2.)
 
 ## Next steps, in order
 1. ~~Switch the print build to the pinned markers~~ (done).
