@@ -115,7 +115,7 @@
 
 **46. 28:7** 🆕 *new note, added in PR #295* · *eshet ba’alat-ov.* The famous “witch of Endor” is never called a witch. She is “a woman who calls up the dead,” ba’alat ov. Saul himself had driven such people out (v.3), as the Law forbids consulting them (Lev 19:31; Deut 18:11). Chronicles counts this visit among the reasons Saul died (1 Chr 10:13). (51 words)
 
-**47. 28:13** · *elohim ra’iti olim min-ha’arets.* The woman sees elohim, the word usually translated “God,” with a plural verb, “rising up.” The Fireside says “a godlike being.” It is Samuel, in his old robe and with his old message (vv.14–19). Ben Sira marvels, “Even after he fell asleep he prophesied” (Sir 46:20). (46 words)
+**47. 28:13** · *elohim ra’iti olim min-ha’arets.* The woman sees elohim, usually translated “God,” and its participle, olim, “rising up,” is plural: she likely sees divine beings, or gods. Saul asks about one figure (v.14), and she describes an old man in a robe. The Fireside says “a godlike being.” Ben Sira marvels that Samuel prophesied even after death (Sir 46:20). (54 words)
 
 **48. 30:24** · *kecheleq hayyored bammilchamah.* Two hundred men were too worn out to cross the Besor ravine (v.10). David rules that those who guard the gear share alike with those who fight, and it becomes “a law and a rule for Israel” (v.25). Moses had split the Midianite spoil between the fighters and the whole community (Num 31:27). (53 words)
 
@@ -149,7 +149,7 @@
 - 6:9 spelled *mikreh*; now *miqreh*, as in Ruth 2:3.
 - Stale quotations of the Fireside text: 6:20 (now "where can he go from here, away from us?"), 9:2 (16:7's "Don't go by his looks or how tall he stands"), 13:14 ("a man after his own heart"), 14:45 ("YHWH is with him"), 19:24 ("Is Saul one of the prophets now?"), 23:2 (David's questions at 23:11–12), 30:6 (23:16's "strengthens his hand in God").
 
-**Not changed, for a look if Pop wants:** 21:7 says Doeg's name "means 'anxious' or 'fearful'" (from *da'ag*, a fair reading but not certain); 28:13 calls *elohim* "singular in function" though its participle is plural.
+**Changed on Pop's word (Dec 3):** the repo notes on 21:7 and 28:13 were rewritten. 21:7 now hedges Doeg's name ("may come from a root meaning to worry or be anxious"). 28:13 now says the participle with *elohim* is plural, so she likely sees divine beings, while Saul asks about one figure; the print note matches. The Bible text ("a godlike being") is unchanged.
 
 **Verse markers: none moved.** #292 already moved 18. `bcheck.py` gives the same ten flags the plan listed as noise (3:18, 6:8, 11:5, 12:22, 14:48, 16:17, 19:22, 20:10, 21:4, 24:22); `bcheck23.py` pass 2 (10 pairs), the lead-in check (none) and pass 3 (about 210 pairs, all read) found nothing else.
 
