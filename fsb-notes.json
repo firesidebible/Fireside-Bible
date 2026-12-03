@@ -16056,7 +16056,7 @@
  "Job": {
   "1": {
    "intro": [
-    "Job 1 establishes the book's frame narrative in prose — a world of patriarchal wealth, a divine court with a prosecuting figure, and a man of unquestioned integrity. The Accuser (ha-Satan) is not yet the Devil of later theology; he is a member of the heavenly court whose role is adversarial testing. The frame is ancient and possibly the oldest stratum of the text."
+    "Job 1 establishes the book's frame narrative in prose — a world of patriarchal wealth, a divine court with a prosecuting figure, and a man of unquestioned integrity. The Adversary (ha-Satan) is not yet the Devil of later theology; he is a member of the heavenly court whose role is adversarial testing. The frame is ancient and possibly the oldest stratum of the text."
    ],
    "notes": [
     {
@@ -16067,34 +16067,52 @@
     },
     {
      "v": "1:6",
-     "original": "ha-Satan — the Accuser",
+     "original": "ha-Satan — the Adversary",
      "rendering": "Now one day the sons of God come to present themselves before YHWH, and among them comes the Adversary too",
-     "why": "Ha-Satan with the definite article is not a proper name but a title: the one who accuses, the prosecuting attorney of the heavenly court (cf. Zechariah 3:1–2). He roams the earth as an investigator. He is subject to YHWH's authority and operates within set limits. The translation 'the Accuser' preserves the functional sense without importing later demonological freight."
+     "why": "Ha-Satan with the definite article is not a proper name but a title: the one who accuses, the prosecuting attorney of the heavenly court (cf. Zechariah 3:1–2). He roams the earth as an investigator. He is subject to YHWH's authority and operates within set limits. The translation 'the Adversary' preserves the functional sense without importing later demonological freight."
+    },
+    {
+     "v": "1:9",
+     "original": "hachinnam yare Iyyov Elohim — is it for nothing that Job fears God?",
+     "rendering": "Is it for nothing that Job fears God?",
+     "why": "“Is it for nothing that Job fears God?” Chinnam, for nothing, is the Adversary’s question and the book’s. YHWH turns the word back on him: “you stirred me up against him … for nothing” (2:3). Job, not knowing, uses it too: God “piles up my wounds for nothing” (9:17). Will anyone love God for no reward?"
     },
     {
      "v": "1:21",
      "original": "YHWH natan v'YHWH laqach — YHWH gave and YHWH took",
      "rendering": "YHWH gave, and YHWH has taken away. Blessed be the name of YHWH",
-     "why": "The most compressed theology in the book. Job does not blame the Sabeans or the wind or the Chaldeans — he names YHWH as the agent behind all secondary causes. Whether this is faith or fatalism the book will spend forty-one more chapters interrogating. The blessing of the divine name after catastrophe is the counter-intuitive movement the Accuser said would not happen."
+     "why": "The most compressed theology in the book. Job does not blame the Sabeans or the wind or the Chaldeans — he names YHWH as the agent behind all secondary causes. Whether this is faith or fatalism the book will spend forty-one more chapters interrogating. The blessing of the divine name after catastrophe is the counter-intuitive movement the Adversary said would not happen."
     }
    ]
   },
   "2": {
    "intro": [
-    "Job 2 doubles the frame structure of chapter 1, with a second heavenly assembly and a second escalation of testing. The Accuser's thesis shifts from possessions to personhood: a man will give everything for his own skin. The arrival of the three friends and their seven-day silence is one of the great acts of pastoral care in Scripture — and the last thing they do right."
+    "Job 2 doubles the frame structure of chapter 1, with a second heavenly assembly and a second escalation of testing. The Adversary's thesis shifts from possessions to personhood: a man will give everything for his own skin. The arrival of the three friends and their seven-day silence is one of the great acts of pastoral care in Scripture — and the last thing they do right."
    ],
    "notes": [
     {
      "v": "2:3",
      "original": "va'tesiteini vo l'val'o chinnam — you incited me against him to ruin him for no reason",
      "rendering": "though you stirred me up against him to swallow him up for nothing",
-     "why": "Chinnam — for nothing, without cause (the same word the Accuser uses in 1:9: 'Does Job fear God for nothing?'). YHWH uses the Accuser's own word back at him. And YHWH admits the incitement — he did not resist. The theological weight of this admission is enormous: God consented to Job's suffering, and the text does not soften it."
+     "why": "Chinnam — for nothing, without cause (the same word the Adversary uses in 1:9: 'Does Job fear God for nothing?'). YHWH uses the Adversary's own word back at him. And YHWH admits the incitement — he did not resist. The theological weight of this admission is enormous: God consented to Job's suffering, and the text does not soften it."
     },
     {
      "v": "2:4",
      "original": "or b'ad or — skin for skin",
      "rendering": "Skin for skin! A man will hand over everything he has to keep his life",
-     "why": "A proverbial exchange formula: you give one skin (hide) to get another, tit for tat. The Accuser argues that Job's piety is purely self-interested: he tolerates losing property and children because he still has his own skin. The argument is cynical and, the narrative will show, wrong — but it is not obviously wrong. The book takes the Accuser's hypothesis seriously before demolishing it."
+     "why": "A proverbial exchange formula: you give one skin (hide) to get another, tit for tat. The Adversary argues that Job's piety is purely self-interested: he tolerates losing property and children because he still has his own skin. The argument is cynical and, the narrative will show, wrong — but it is not obviously wrong. The book takes the Adversary's hypothesis seriously before demolishing it."
+    },
+    {
+     "v": "2:9",
+     "original": "barekh Elohim vamut — curse God, and die (the Greek's longer speech)",
+     "rendering": "Curse God, and die.",
+     "why": "In the Hebrew, Job’s wife speaks six words. The Greek gives her a long speech: their children are dead, her labor in bearing them was for nothing, and she drifts from house to house as a hired servant, waiting for sunset so she can rest. The Fireside keeps the Hebrew, terse and unexplained."
+    },
+    {
+     "v": "2:11",
+     "original": "Elifaz hattemani uVildad hashuchi veTsofar hana'amati — Eliphaz the Temanite, Bildad the Shuhite, Zophar the Naamathite",
+     "rendering": "Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite",
+     "why": "Eliphaz the Temanite bears the name of Esau’s son, the father of Teman (Gen 36:11), and Teman was famous for wisdom (Jer 49:7). Bildad the Shuhite may descend from Shuah, a son of Abraham and Keturah (Gen 25:2). Zophar the Naamathite’s home is unknown. Wise men from the east come to comfort Job."
     },
     {
      "v": "2:13",
@@ -16125,7 +16143,7 @@
      "v": "3:23",
      "original": "l'gever asher darko nistarah — a man whose way is hidden",
      "rendering": "Why give light to a man whose way is hidden, whom God has fenced in?",
-     "why": "Nistarah — hidden, concealed (sathar — to hide, to conceal). The word 'fenced in' (yasech — to hedge, to fence) deliberately echoes the Accuser's description of the divine protection around Job in 1:10 ('Have you not put a fence around him?'). What was presented as protection has become imprisonment. The same fence. The same word. The meaning reversed. This is Job's first indirect accusation against God."
+     "why": "Nistarah — hidden, concealed (sathar — to hide, to conceal). The word 'fenced in' (yasech — to hedge, to fence) deliberately echoes the Adversary's description of the divine protection around Job in 1:10 ('Have you not put a fence around him?'). What was presented as protection has become imprisonment. The same fence. The same word. The meaning reversed. This is Job's first indirect accusation against God."
     }
    ]
   },
@@ -16150,7 +16168,7 @@
      "v": "4:17",
      "original": "ha'enosh me'Eloah yitzdak — can a mortal be more righteous than God?",
      "rendering": "Can a mortal be more just than God? Can a man be cleaner than the one who made him?",
-     "why": "The night-voice's question shapes all three friends' argument. The answer is intended to be obviously no — and so any human claim to innocence before God is presumption. But the book subverts this: YHWH himself will say in 42:7 that Job has spoken what is right (nachon) about him, and the friends have not. The theologically 'correct' humility turns out to be the theological error."
+     "why": "The night-voice's question shapes all three friends' argument. The answer is intended to be obviously no — and so any human claim to innocence before God is presumption. But the book subverts this: YHWH himself will say in 42:7 that Job has spoken what is right (nekhonah) about him, and the friends have not. The theologically 'correct' humility turns out to be the theological error."
     }
    ]
   },
@@ -16163,7 +16181,13 @@
      "v": "5:7",
      "original": "adam l'amal yulad — human beings are born to trouble",
      "rendering": "No, a human being is born for hardship, the way sparks leap up from the fire.",
-     "why": "Reshef benei rish'pah ya'ufu — the sons of flame-sparks fly upward (reshef — a fiery spark, also a Canaanite deity of plague). The image is double: sparks naturally rise, trouble naturally finds human beings. Eliphaz means it as a general observation to soften Job's particularity. But the image 'sparks fly upward' is beautiful enough that the reader barely notices it is being used to silence Job's complaint."
+     "why": "Uvnei reshef yagbihu uf — the sons of flame-sparks fly high (reshef — a fiery spark, also a Canaanite deity of plague). The image is double: sparks naturally rise, trouble naturally finds human beings. Eliphaz means it as a general observation to soften Job's particularity. But the image 'sparks fly upward' is beautiful enough that the reader barely notices it is being used to silence Job's complaint."
+    },
+    {
+     "v": "5:13",
+     "original": "lokhed chakhamim be'ormam — he catches the wise in their craftiness",
+     "rendering": "He takes the wise in their own craftiness",
+     "why": "“He takes the wise in their own craftiness.” Paul quotes it (1 Cor 3:19), one of only two lines of Job quoted in the New Testament (with 41:11). Yet the speaker is Eliphaz, whom God rebukes at the end (42:7). The friends say many true things; their fault is to aim them at Job."
     },
     {
      "v": "5:17",
@@ -16226,6 +16250,12 @@
      "original": "mah enosh ki tegadlenu — what is a human being that you make so much of him",
      "rendering": "What is a human being, that you make him so great, that you set your mind on him",
      "why": "The echo of Psalm 8:4 (mah enosh ki tizkerenu — what is a human being that you are mindful of him?) is deliberate and precise. Psalm 8 uses divine attention as grounds for human dignity and praise. Job uses the same phrase as grounds for complaint: the attention is unbearable. The visitation (paqad — to visit, to inspect, also used for divine care and divine punishment) here means surveillance, testing, harassment. Same theology, opposite affect."
+    },
+    {
+     "v": "7:20",
+     "original": "va'ehyeh alai lemassa — so that I am a burden to myself (a scribes' correction)",
+     "rendering": "so that I am a burden to myself",
+     "why": "“So that I am a burden to myself.” Jewish tradition counts this among the scribes’ corrections, tiqqune soferim: Job first said “a burden to you,” and the scribes softened it. The Greek still reads “to you.” Another is 32:3, where “declared Job guilty” is said to stand for “declared God guilty.” The Fireside keeps the Hebrew."
     }
    ]
   },
@@ -16238,7 +16268,7 @@
      "v": "8:4",
      "original": "im banecha chata'u lo — if your children have sinned against him",
      "rendering": "If your children sinned against him, he handed them over to the power of their own wrongdoing.",
-     "why": "The most pastoral failure in the dialogue. Bildad implies that Job's children died because they deserved to. The book's reader already knows from the frame narrative that the children died because of the Accuser's wager, not their own sin. Bildad's theology is not only cold — it is simply wrong. The cruelty of applying a correct theological principle (sin has consequences) to bereaved parents is the book's indictment of retributive theology at its most raw."
+     "why": "The most pastoral failure in the dialogue. Bildad implies that Job's children died because they deserved to. The book's reader already knows from the frame narrative that the children died because of the Adversary's wager, not their own sin. Bildad's theology is not only cold — it is simply wrong. The cruelty of applying a correct theological principle (sin has consequences) to bereaved parents is the book's indictment of retributive theology at its most raw."
     },
     {
      "v": "8:8",
@@ -16361,7 +16391,7 @@
    "notes": [
     {
      "v": "13:4",
-     "original": "tiphlei shaqar — you whitewash with lies",
+     "original": "tofelei sheqer — you whitewash with lies",
      "rendering": "But you, you smear on lies like plaster. You are doctors who heal nothing, all of you.",
      "why": "Tophelei shaqer — plasters of falsehood, daubers with lies (tapal — to smear, to plaster; shaqer — falsehood, deception). The image is of physicians applying a plaster to a wound — but the plaster is made of lies. Rophe elilim — physicians of worthlessness (elilim — nothings, zeros, the same word used for idols in Psalm 96:5). Job accuses the friends not of malice but of incompetent, dishonest medicine: they are treating the wrong disease with the wrong remedy."
     },
@@ -16369,13 +16399,13 @@
      "v": "13:15",
      "original": "hen yiqteleni lo ayachel — though he slay me, yet I will hope",
      "rendering": "Though he slay me, yet I will hope in him. But I will still plead my ways before his face.",
-     "why": "The textual crux of Job. The Ketib (what is written) reads lo — 'not' (lo ayachel — I have no hope). The Qere (what is read aloud) reads lo — 'him' (lo ayachel — I will hope in him). Both are valid Hebrew. Most modern translations follow the Ketib (no hope) as the harder and more contextually consistent reading. The Fireside translation follows the Qere (hope in him) because the paradox it creates — I will sue God while trusting God — captures the deepest movement of the book. Job's quarrel is not atheism; it is intimate accusation."
+     "why": "The textual crux of Job. The Ketib (what is written) reads lo' — 'not' (lo ayachel — I have no hope). The Qere (what is read aloud) reads lo — 'him' (lo ayachel — I will hope in him). Both are valid Hebrew. Many modern translations follow the Ketib (no hope) as the harder and more contextually consistent reading. The Fireside translation follows the Qere (hope in him) because the paradox it creates — I will sue God while trusting God — captures the deepest movement of the book. Job's quarrel is not atheism; it is intimate accusation."
     },
     {
      "v": "13:24",
      "original": "lamah panecha tastir — why do you hide your face?",
      "rendering": "Why do you hide your face from me and treat me like your enemy?",
-     "why": "Hester panim — the hiding of the face, the divine withdrawal. The phrase occurs throughout the Psalms as the experience of divine absence (Psalm 13:1; 27:9; 44:24; 88:14). Job uses it here as an accusation: the hidden face is not natural absence but active hostility. YHWH is not absent; he is hiding. The theological category of divine hiddenness (deus absconditus) finds its most raw expression here. Luther made this verse foundational to his theology of the cross."
+     "why": "Hester panim — the hiding of the face, the divine withdrawal. The phrase occurs throughout the Psalms as the experience of divine absence (Psalm 13:1; 27:9; 44:24; 88:14). Job uses it here as an accusation: the hidden face is not natural absence but active hostility. YHWH is not absent; he is hiding. The theological category of divine hiddenness (deus absconditus) finds its most raw expression here."
     }
    ]
   },
@@ -16463,7 +16493,7 @@
      "v": "17:3",
      "original": "simah na arveini imach — lay down a pledge for me with yourself",
      "rendering": "Put down a pledge for me, please, with yourself. Who else is there who will shake my hand on it?",
-     "why": "Aravah — pledge, surety, collateral (the guarantee a borrower provides). Imach — with you. Job asks God to be his own guarantor — to put up security for Job with himself. The self-referential circularity is deliberate: there is no one else to appeal to. God must somehow be both the judge who requires the bond and the guarantor who provides it. The legal vocabulary accumulates across the dialogues — arbiter (9:33), witness (16:19), pledge (17:3), redeemer (19:25) — building toward a transaction only God can perform."
+     "why": "Arav — to give a pledge, to stand surety (the guarantee a borrower provides). Imach — with you. Job asks God to be his own guarantor — to put up security for Job with himself. The self-referential circularity is deliberate: there is no one else to appeal to. God must somehow be both the judge who requires the bond and the guarantor who provides it. The legal vocabulary accumulates across the dialogues — arbiter (9:33), witness (16:19), pledge (17:3), redeemer (19:25) — building toward a transaction only God can perform."
     },
     {
      "v": "17:14",
@@ -16519,7 +16549,7 @@
      "v": "19:26",
      "original": "mibasari echezeh Eloah — in my flesh I shall see God",
      "rendering": "After my skin is stripped away like this, still, out of my flesh, I will see God.",
-     "why": "The most debated line in Job. The Hebrew is genuinely uncertain: achar ori niqqu zot — 'after they strike off this skin of mine'; mibasari echezeh Eloah — 'from/in my flesh I shall see God.' Does 'from my flesh' mean in a body (resurrection)? Or out of a body (after death)? The translation 'in my flesh' follows the bodily reading. Either way, Job claims that there will be a personal encounter with God — not a legal technicality but a face-to-face vision. This claim drives the rest of the book."
+     "why": "The most debated line in Job. The Hebrew is genuinely uncertain: achar ori niqqu zot — 'after they strike off this skin of mine'; mibasari echezeh Eloah — 'from/in my flesh I shall see God.' Does 'from my flesh' mean in a body (resurrection)? Or out of a body (after death)? The Fireside's 'out of my flesh' keeps both readings open. Either way, Job claims that there will be a personal encounter with God — not a legal technicality but a face-to-face vision. This claim drives the rest of the book."
     }
    ]
   },
@@ -16611,9 +16641,9 @@
     },
     {
      "v": "23:17",
-     "original": "ki lo nichmedti mipnei choshek — yet I am not silenced because of the darkness",
+     "original": "ki lo nitsmatti mipnei choshekh — yet I am not silenced because of the darkness",
      "rendering": "Yet the darkness hasn’t silenced me, nor the thick gloom that covers my face.",
-     "why": "The closing defiance. Despite the terror, despite God's fixed will that he cannot change, despite the thick darkness — Job will not be silent. The verb is nichmedti — I am not cut off, annihilated, silenced (the root tsamed — to cease, to be cut off; here in negative: I have not ceased). The refusal of silence in the face of divine mystery is the book's ethical center. Job's complaint is itself an act of faith."
+     "why": "The closing defiance. Despite the terror, despite God's fixed will that he cannot change, despite the thick darkness — Job will not be silent. The verb is nitsmatti — cut off, silenced (the root tsamat — to put an end to, to silence; here with lo: I have not been silenced). The refusal of silence in the face of divine mystery is the book's ethical center. Job's complaint is itself an act of faith."
     }
    ]
   },
@@ -16747,9 +16777,9 @@
     },
     {
      "v": "27:6",
-     "original": "tummah — integrity",
+     "original": "tsidqati — my righteousness",
      "rendering": "I hold on to my righteousness and won’t loosen my grip. My heart won’t taunt me over any day I’ve lived.",
-     "why": "The same root as Job's name (Iyyob may relate to ayab, to be hostile, but his character is tamim — blameless, whole). He refuses to surrender his moral self."
+     "why": "In 27:5 Job will not let go of his integrity (tummah); here he holds on to his righteousness (tsedaqah). He refuses to surrender his moral self."
     },
     {
      "v": "27:7-23",
@@ -16759,7 +16789,7 @@
     },
     {
      "v": "27:18",
-     "original": "kobah — spider's web / sukkah — booth",
+     "original": "ka'ash — moth / sukkah — booth",
      "rendering": "The house he builds is like a moth’s cocoon, like a shelter a watchman puts up.",
      "why": "The wicked man's house: a temporary structure, gossamer-fragile. The booth (sukkah) was the harvest shelter — seasonal, disposable."
     },
@@ -16767,7 +16797,7 @@
      "v": "27:20",
      "original": "ballahot — terrors",
      "rendering": "Terrors overtake him like a flood. A storm steals him away in the night.",
-     "why": "The same root as the 'terrors of God' Job describes attacking him (6:4). The wicked man meets the same terrors — but without Job's innocence to anchor him."
+     "why": "Ballahot is Bildad's word for death, 'the king of terrors' (18:14). The wicked man meets the same terrors — but without Job's innocence to anchor him."
     }
    ]
   },
@@ -16847,7 +16877,7 @@
      "v": "29:18",
      "original": "ke-chol — like sand",
      "rendering": "I will die in my own nest, and my days will be as many as the sand",
-     "why": "Some MSS and traditions read 'like the phoenix (chol).' The same Hebrew word can mean both sand and the mythological phoenix bird. Most modern scholars prefer 'sand' for days; others argue 'phoenix' for the resurrection imagery. Both readings are preserved in the notes."
+     "why": "Jewish tradition reads 'like the phoenix (chol).' The same Hebrew word can mean both sand and the mythological phoenix bird. Most modern scholars prefer 'sand' for days; others argue 'phoenix' for the resurrection imagery. Both readings are preserved in the notes."
     },
     {
      "v": "29:22",
@@ -17210,7 +17240,7 @@
      "v": "38:1",
      "original": "min ha-se'arah — from the storm/whirlwind",
      "rendering": "Then YHWH answers Job out of the whirlwind",
-     "why": "Se'arah is storm, tempest, whirlwind. The same word Elihu used at the end of his speech (37:9). God arrives in what Elihu was already describing. The boundary between Elihu's vision and God's presence is seamless."
+     "why": "Se'arah is storm, tempest, whirlwind. Elihu has just described the storm, sufah, coming out of its chamber (37:9). God arrives in what Elihu was already describing. The boundary between Elihu's vision and God's presence is seamless."
     },
     {
      "v": "38:2",
@@ -17223,6 +17253,12 @@
      "original": "ezor-na ke-gever chalatzecha — gird up your loins like a man",
      "rendering": "Tie up your robe like a man. I will ask the questions, and you will tell me the answers.",
      "why": "A challenge-to-duel formula. God summons Job as an equal to answer — not to be crushed. This is important: God does not come to condemn Job. He comes to question him. The questioning is itself a form of relationship."
+    },
+    {
+     "v": "38:4",
+     "original": "efoh hayita beyosdi-arets — where were you when I founded the earth?",
+     "rendering": "Where were you when I set the earth on its foundations?",
+     "why": "“Where were you when I set the earth on its foundations?” God answers out of the whirlwind, se’arah. Job had said, “He crushes me with a storm,” bis’arah (9:17); the Talmud notes that he complained of a storm and was answered from one. God never mentions the wager in heaven. He asks questions."
     },
     {
      "v": "38:7",
@@ -17240,7 +17276,7 @@
      "v": "38:31",
      "original": "Kimah — Pleiades / Kesil — Orion",
      "rendering": "Can you tie up the Pleiades in their cluster, or untie the ropes of Orion?",
-     "why": "Ancient constellation names. The 'chains' of the Pleiades and 'belt' of Orion are poetic: can Job alter the gravitational order of the stars?"
+     "why": "Ancient constellation names. The 'chains' of the Pleiades and 'belt' of Orion are poetic: can Job alter the order of the stars?"
     },
     {
      "v": "38:32",
@@ -17406,11 +17442,11 @@
      "v": "42:6",
      "original": "al ken em'as ve-nichamti al afar va-efer — therefore I despise myself and repent in dust and ashes",
      "rendering": "So I loathe myself, and I repent in dust and ashes.",
-     "why": "This verse is the most debated in Job. Em'as (from mas, to reject/loathe): does Job loathe himself, or does he reject (retract) his earlier words? Nichamti (from nacham, to repent, be comforted, change): does he repent, or is he comforted? The Fireside renders the traditional reading, but the alternate — 'I reject and am comforted, in dust and ashes' — is equally defensible and deeply beautiful: Job, sitting in the ash-heap, is finally comforted."
+     "why": "This verse is the most debated in Job. Em'as (from ma'as, to reject/loathe): does Job loathe himself, or does he reject (retract) his earlier words? Nichamti (from nacham, to repent, be comforted, change): does he repent, or is he comforted? The Fireside renders the traditional reading, but the alternate — 'I reject and am comforted, in dust and ashes' — is equally defensible and deeply beautiful: Job, sitting in the ash-heap, is finally comforted."
     },
     {
      "v": "42:7",
-     "original": "dibartem elai nachon — you have not spoken of me what is right",
+     "original": "lo dibartem elai nekhonah — you have not spoken of me what is right",
      "rendering": "you have not spoken what is right about me, as my servant Job has",
      "why": "This is the book's most startling verdict. The friends, who defended God, are condemned for not speaking rightly. Job, who accused God, is commended. The book vindicates protest over piety, honesty over orthodoxy."
     },
@@ -17424,13 +17460,19 @@
      "v": "42:14-15",
      "original": "Yemimah, Qetziah, Qeren Happuch — Job's daughters",
      "rendering": "He names the first daughter Jemimah, Dove, the second Keziah, Cinnamon, and the third Keren-happuch, Jar of Eye Paint.",
-     "why": "Their names: Jemimah (dove), Keziah (cassia — a fragrant spice), Keren-happuch (horn of eye-paint — antimony, used for eye cosmetics). These are names of beauty and delight. Uniquely, they receive an inheritance alongside their brothers — a striking legal equality in the ancient Near East."
+     "why": "Their names: Jemimah (dove), Keziah (cassia, a kind of cinnamon), Keren-happuch (horn or jar of eye paint, kohl made from antimony). These are names of beauty and delight. Uniquely, they receive an inheritance alongside their brothers — a striking legal equality in the ancient Near East."
     },
     {
      "v": "42:16-17",
      "original": "Job dies full of days",
      "rendering": "After this Job lives a hundred and forty years. He sees his children and his children’s children, four generations.",
      "why": "Seba yamim — full/satisfied with days. The same phrase used of Abraham (Gen. 25:8) and Isaac (Gen. 35:29). It is the Hebrew idiom for a complete and blessed life. The book that began with disaster ends with satiety."
+    },
+    {
+     "v": "42:17",
+     "original": "vayyamot Iyyov zaqen usva yamim — and Job dies, old and full of days (the Greek's addition)",
+     "rendering": "And so Job dies, old and full of days.",
+     "why": "The Hebrew ends here. The Greek adds: “It is written that he will rise again with those the Lord raises up.” It goes on to name Job as Jobab, a king of Edom (Gen 36:33). The Fireside ends where the Hebrew does, with Job “old and full of days,” like Isaac (Gen 35:29)."
     }
    ]
   }
