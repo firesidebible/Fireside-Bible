@@ -8310,6 +8310,12 @@
    ],
    "notes": [
     {
+     "v": "1:1",
+     "original": "megillat Ester — the scroll of Esther (and the Greek additions)",
+     "rendering": "This is the story of the days of Ahasuerus",
+     "why": "The Hebrew book of Esther never names God. The Greek translation adds six passages: Mordecai’s dream and its meaning, two royal letters, the prayers of Mordecai and Esther, and Esther before the king. In them God is named again and again. The Fireside sets each one inside the book, under a heading marked “Greek addition.”"
+    },
+    {
      "v": "1:12",
      "original": "vatma'en hammalka Vashti — but Queen Vashti refuses",
      "rendering": "But Queen Vashti refuses. She won’t come at the king’s command brought by the eunuchs. So the king is furious",
@@ -8328,6 +8334,12 @@
     "Esther 2 introduces Mordecai and Esther with deliberate care, establishing the concealment of identity that is the book's central structural tension, and planting the detail — Mordecai's unrewarded service in saving the king — that will pivot the entire story in chapter 6."
    ],
    "notes": [
+    {
+     "v": "2:5",
+     "original": "Mordokhai ben-Ya'ir ben-Shim'i ben-Kish — Mordecai son of Jair, son of Shimei, son of Kish",
+     "rendering": "Mordecai, son of Jair, son of Shimei, son of Kish, a Benjaminite",
+     "why": "Mordecai’s name comes from Marduk, Babylon’s god. His forebears’ names are Saul’s: Kish was Saul’s father (1 Sam 9:1), and Shimei of Saul’s clan cursed David (2 Sam 16:5). Haman is an Agagite. Saul spared Agag and the plunder (1 Sam 15:9); Mordecai’s people “don’t lay a hand on the plunder” (9:10)."
+    },
     {
      "v": "2:7",
      "original": "Hadassah hi Esther — Hadassah, that is Esther",
@@ -8369,7 +8381,7 @@
      "v": "3:15",
      "original": "hamelech v'Haman yasvu lishtot — the king and Haman sat down to drink",
      "rendering": "And the king and Haman sit down to drink, while all Susa reels in confusion.",
-     "why": "The juxtaposition is the book's most pointed irony in the first half: imperial power signs a genocide and reaches for wine, while the city it rules breaks into horrified confusion. Nevocha — confusion, perplexity, turmoil (from navach — to be confused, perplexed). The city that has just been condemned to lose its Jewish population responds with the only rational reaction. The king who caused the confusion notices nothing."
+     "why": "The juxtaposition is the book's most pointed irony in the first half: imperial power signs a genocide and reaches for wine, while the city it rules breaks into horrified confusion. Navokhah — thrown into confusion, perplexed, in turmoil (from bukh — to be confused, perplexed). The city that has just been condemned to lose its Jewish population responds with the only rational reaction. The king who caused the confusion notices nothing."
     }
    ]
   },
@@ -8388,7 +8400,7 @@
      "v": "4:16",
      "original": "v'cha'asher avadti avadti — and if I perish, I perish",
      "rendering": "And then I’ll go in to the king, law or no law. And if I perish, I perish.",
-     "why": "Ka'asher avadti avadti — five Hebrew words, literally 'and as I am lost, I am lost.' The doubled verb (avadti avadti) uses the perfect tense twice, accepting the possibility of death as already determined. Esther does not say 'if YHWH wills' or 'if I am saved.' She accepts the risk and proceeds. This is the most compressed statement of courage in the book — and perhaps the most honest: she does not know she will survive. The three-day fast that precedes her action is the closest thing to prayer in the book, and it is communal. Esther acts with preparation and community behind her, but with no guarantee of outcome."
+     "why": "Vekha'asher avadti avadti — three Hebrew words, literally 'and as I am lost, I am lost.' The doubled verb (avadti avadti) uses the perfect tense twice, accepting the possibility of death as already determined. Esther does not say 'if YHWH wills' or 'if I am saved.' She accepts the risk and proceeds. This is the most compressed statement of courage in the book — and perhaps the most honest: she does not know she will survive. The three-day fast that precedes her action is the closest thing to prayer in the book, and it is communal. Esther acts with preparation and community behind her, but with no guarantee of outcome."
     }
    ]
   },
@@ -8401,13 +8413,19 @@
      "v": "5:2",
      "original": "vatisa chen b'einav — and she won favour in his sight",
      "rendering": "When the king sees Queen Esther standing in the court, she wins favor in his eyes",
-     "why": "Vatisa chen — and she lifted grace, and she found favour (nasa chen — to lift/carry grace, an idiom meaning to find favour in someone's eyes). The same phrase is used of Esther finding favour with Hegai in 2:17. The sceptre extended is the king's formal acknowledgement that she will not be killed for her unsummoned appearance. The gesture that saves her life is so small — the extension of a golden rod — and so total. The whole reversal of the book depends on this moment."
+     "why": "Vatisa chen — and she lifted grace, and she found favour (nasa chen — to lift/carry grace, an idiom meaning to find favour in someone's eyes). The same idiom is used of Esther in 2:15, winning the favour of all who saw her, and in 2:17, of the king. The sceptre extended is the king's formal acknowledgement that she will not be killed for her unsummoned appearance. The gesture that saves her life is so small — the extension of a golden rod — and so total. The whole reversal of the book depends on this moment."
     },
     {
      "v": "5:13",
      "original": "v'chol zeh einenu shaveh li — yet all this is worth nothing to me",
      "rendering": "But all this is worth nothing to me, as long as I see that Jew Mordecai sitting at the king’s gate.",
      "why": "The admission is as psychologically precise as anything in the book. Haman has wealth, family, status, royal favour, a private feast with the queen — and one man who will not bow undoes all of it. The word einenu shaveh — it is not equal, it does not balance, it is not worth. Envy and rage consume what ambition has built. The narrator presents Haman's confession as a moment of terrible self-revelation: a man whose happiness is hostage to one Jew's posture."
+    },
+    {
+     "v": "5:14",
+     "original": "ets gavoah chamishim ammah — a post fifty cubits high",
+     "rendering": "Have a gallows built, fifty cubits high",
+     "why": "Haman’s “gallows,” fifty cubits high, is in Hebrew an ets, a tree or wooden post. The Persians impaled their enemies; Herodotus says Darius impaled three thousand men of Babylon. So the gallows may be a stake. The Fireside keeps the familiar word, and Haman hangs on the post he set up for Mordecai (7:10)."
     }
    ]
   },
@@ -8432,7 +8450,7 @@
      "v": "6:13",
      "original": "naphol tipol l'fanav — you will surely fall before him",
      "rendering": "You’ll fall and keep on falling before him.",
-     "why": "Haman's own advisors and wife now pronounce his doom using the absolute infinitive construction (naphol tipol — falling you will fall). The same grammatical form that Genesis uses for death (mot tamut — dying you will die) and Zephaniah uses for divine destruction (asof asof — sweeping I will sweep) is here used for Haman's inevitable fall. His own household has read the trajectory and can see where it ends. The gallows he built for Mordecai will be his own."
+     "why": "Haman's own advisors and wife now pronounce his doom using the absolute infinitive construction (naphol tipol — falling you will fall). The same grammatical form that Genesis uses for death (mot tamut — dying you will die) and Zephaniah uses for divine destruction (asof asef — sweeping I will sweep, Zeph 1:2) is here used for Haman's inevitable fall. His own household has read the trajectory and can see where it ends. The gallows he built for Mordecai will be his own."
     }
    ]
   },
@@ -8489,7 +8507,7 @@
      "v": "9:1",
      "original": "v'nahafoch hu — and it was reversed",
      "rendering": "the whole thing turns upside down: the Jews overpower the ones who hate them",
-     "why": "V'nahafoch hu — and it turned over, and the opposite happened (nahafoch — to be overturned, reversed; the same root as Jonah's nehpakhat, 'the city will be overturned'). This is the book's summary theology in three Hebrew words. The pur that Haman cast to determine the best date for massacre becomes the date of Jewish deliverance. The festival named for the lot — Purim — celebrates the reversal of the lot. Chance deployed against the Jews becomes the occasion of their salvation."
+     "why": "V'nahafoch hu — and it turned over, and the opposite happened (nahafoch — to be overturned, reversed; the same root as Jonah's nehpakhet (Jonah 3:4), 'the city will be overturned'). This is the book's summary theology in three Hebrew words. The pur that Haman cast to determine the best date for massacre becomes the date of Jewish deliverance. The festival named for the lot — Purim — celebrates the reversal of the lot. Chance deployed against the Jews becomes the occasion of their salvation."
     },
     {
      "v": "9:10, 15, 16",
@@ -8499,9 +8517,9 @@
     },
     {
      "v": "9:22",
-     "original": "me'evel l'simchah umine'vel l'yom tov — from mourning into gladness and from mourning into a holiday",
+     "original": "miyyagon lesimchah ume'evel leyom tov — from sorrow into gladness and from mourning into a holiday",
      "rendering": "the month that turned for them, sorrow into gladness, mourning into a good day",
-     "why": "The turning formula — from X into Y — is the Purim theology in miniature. Evel (sorrow, mourning) becomes simchah (gladness, joy). Misphed (lamentation, dirge) becomes yom tov (a good day, a holiday). The gifts of food and the gifts to the poor extend the reversal outward into community: personal deliverance becomes social celebration. The sending of gifts (mishloach manot) and giving to the poor (mattanot la'evyonim) become the defining practices of Purim."
+     "why": "The turning formula — from X into Y — is the Purim theology in miniature. Yagon (sorrow, grief) becomes simchah (gladness, joy). Evel (mourning) becomes yom tov (a good day, a holiday). The gifts of food and the gifts to the poor extend the reversal outward into community: personal deliverance becomes social celebration. The sending of gifts (mishloach manot) and giving to the poor (mattanot la'evyonim) become the defining practices of Purim."
     }
    ]
   },
