@@ -30569,6 +30569,12 @@
    ],
    "notes": [
     {
+     "v": "1",
+     "original": "mizmor le’Asaf — a psalm of Asaph (Book Three opens)",
+     "rendering": "A psalm of Asaph.",
+     "why": "“A psalm of Asaph.” Asaph led David’s singers before the ark (1 Chr 16:5), and twelve psalms carry his name: Psalm 50 and Psalms 73–83, which open Book Three. The sons of Korah, another family of temple singers, have eleven. Psalm 73 begins “Truly God is good,” then confesses how nearly the singer stumbled."
+    },
+    {
      "v": "2",
      "original": "ke-me'at shofekhu raglai",
      "rendering": "But as for me, my feet had almost stumbled; I very nearly lost my footing.",
@@ -30847,7 +30853,7 @@
     },
     {
      "v": "19",
-     "original": "YHWH Elohim Tsvaot",
+     "original": "YHWH Elohim Tseva’ot",
      "rendering": "YHWH, the God of hosts, bring us back; let your face shine, and we will be saved.",
      "why": "The fullest divine name in the psalm’s refrain. The congregation has exhausted lesser addresses and now calls on the complete name of the divine commander."
     }
@@ -31448,7 +31454,7 @@
      "v": "7",
      "original": "hishtakhavu-lo kol-elohim",
      "rendering": "Let all who serve carved images be ashamed, who boast in worthless idols. Bow down to him, all you gods!",
-     "why": "Hebrews 1:6 quotes this as the Father’s command at the Son’s entry into the world. The lesser divine beings bow before the incarnate Son."
+     "why": "Hebrews 1:6 may echo this line (or the Greek of Deut 32:43) as the Father’s command at the Son’s entry into the world. The lesser divine beings bow before the incarnate Son."
     },
     {
      "v": "11",
@@ -31541,7 +31547,7 @@
      "v": "3",
      "original": "hu asanu ve-lo anakhnu",
      "rendering": "Be sure of this: YHWH is God. He made us, and we are his: his people, the flock he feeds.",
-     "why": "Some manuscripts read lo (not) instead of lo (his/him). The MT reading “we are his” is contextually superior: belonging flows from being made."
+     "why": "The written Hebrew reads lo with an aleph, “not”; the reading tradition reads lo with a vav, “his.” The Fireside’s “we are his” follows the reading tradition, which fits the context: belonging flows from being made."
     },
     {
      "v": "5",
@@ -31621,7 +31627,7 @@
      "v": "27",
      "original": "ve-attah hu u-shenotekha lo yitamu",
      "rendering": "But you are the same, and your years have no end.",
-     "why": "Attah hu: “you are he” — the same divine self-identification used in Isaiah 43:10; 48:12. God’s identity does not change with circumstances or time."
+     "why": "Attah hu: “you are he,” the answer to God’s own “I am he” in Isaiah 43:10 and 48:12. God’s identity does not change with circumstances or time."
     }
    ]
   },
@@ -31630,6 +31636,12 @@
     "Psalm 103 is among the most beloved psalms in the entire Psalter — a sustained meditation on divine compassion that opens and closes with the same call: “Bless the LORD, O my soul.” The psalm moves from personal experience (vv. 1–5) to Israel’s covenant history (vv. 6–8) to universal declaration (vv. 17–22), expanding in concentric circles until the whole cosmos is summoned to praise. Verse 12 — “as far as the east is from the west, so far does he remove our transgressions” — is one of the most quoted verses in Christian preaching. Verse 13 gives the most intimate image of God in the Psalter: a father looking on his children with compassion."
    ],
    "notes": [
+    {
+     "v": "1",
+     "original": "barkhi nafshi et-YHWH — bless YHWH, my soul",
+     "rendering": "Bless YHWH, my soul! All that is within me, bless his holy name!",
+     "why": "“Bless YHWH, my soul!” David speaks to his own soul and tells it not to forget God’s kindnesses: he forgives, heals, redeems your life from the pit and crowns you with steadfast love (vv.2–4). The psalm ends as it began (v.22), and Psalm 104 opens and closes with the same words, a pair of hymns."
+    },
     {
      "v": "3,4",
      "original": "ha-solelakh...ha-go'el...ha-me'atter",
@@ -31757,7 +31769,7 @@
      "v": "45",
      "original": "va-yinnakhem ke-rov khasdav",
      "rendering": "For their sake he remembers his covenant and relents according to his great steadfast love.",
-     "why": "Nakhum again (cf. Ps 77:2; Amos 7:3). God’s relenting is not weakness but the expression of khesed — covenant faithfulness overriding the full measure of deserved judgment."
+     "why": "Nacham again (cf. Ps 77:2; Amos 7:3). God’s relenting is not weakness but the expression of khesed — covenant faithfulness overriding the full measure of deserved judgment."
     }
    ]
   },
@@ -31965,6 +31977,12 @@
    ],
    "notes": [
     {
+     "v": "1",
+     "original": "halelu Yah — praise Yah (the Hallel begins)",
+     "rendering": "Praise Yah!",
+     "why": "“Praise Yah!” Psalms 113–118 are the Hallel, sung at Passover and the other pilgrim feasts. At the Passover meal, 113 and 114 come before supper and 115–118 after it. So the hymn Jesus and his disciples sing before they go out to the Mount of Olives (Matt 26:30) was very likely this Hallel."
+    },
+    {
      "v": "3",
      "original": "mi-mizrakh shemesh ad mevo'o",
      "rendering": "From where the sun comes up to where it goes down, let the name of YHWH be praised.",
@@ -32054,7 +32072,7 @@
   },
   "116": {
    "intro": [
-    "Psalm 116 is a thanksgiving song after near-death deliverance, sung as part of the Hallel at Passover. Paul quotes verse 10 in 2 Corinthians 4:13: “I believed, and so I spoke.” Verse 15 — “precious in the sight of the LORD is the death of his saints” — is one of the most theologically dense lines in the Psalter: God does not take lightly the death of those who belong to him. The cup of salvation (v. 13) became deeply resonant in the Christian tradition — at the Last Supper, Jesus took the cup after singing this very Hallel."
+    "Psalm 116 is a thanksgiving song after near-death deliverance, sung as part of the Hallel at Passover. Paul quotes verse 10 in 2 Corinthians 4:13: “I trusted, and so I spoke.” Verse 15 — “precious in the sight of the LORD is the death of his saints” — is one of the most theologically dense lines in the Psalter: God does not take lightly the death of those who belong to him. The cup of salvation (v. 13) became deeply resonant in the Christian tradition — at the Last Supper, Jesus took the cup after singing this very Hallel."
    ],
    "notes": [
     {
@@ -32070,10 +32088,16 @@
      "why": "Peti: the simple, the naive, the unsophisticated — one without the resources or wisdom to protect themselves. God’s care for the vulnerable extends even to the unwary."
     },
     {
+     "v": "10",
+     "original": "he’emanti ki adabber — I trusted, for I will speak (the Greek: I believed, therefore I spoke)",
+     "rendering": "I trusted, and so I spoke",
+     "why": "“I trusted, and so I spoke.” The Hebrew is hard: perhaps “I kept trusting even when I said, ‘I am crushed.’” The Greek reads “I believed, therefore I spoke,” and Paul quotes it of preaching under pressure (2 Cor 4:13). The Fireside uses the same words in both places: “I trusted, and so I spoke.”"
+    },
+    {
      "v": "13",
      "original": "kos yeshu'ot essa",
      "rendering": "I will lift up the cup of rescue and call out the name of YHWH.",
-     "why": "At Passover, the third cup was called “the cup of salvation.” Jesus takes this cup at the Last Supper and identifies it with the new covenant in his blood (Luke 22:20)."
+     "why": "Psalm 116 belongs to the Hallel, sung over the cups of the Passover meal. Jesus takes this cup at the Last Supper and identifies it with the new covenant in his blood (Luke 22:20)."
     },
     {
      "v": "15",
@@ -32211,6 +32235,18 @@
      "why": "The spoken utterance, the verbal pledge. Often used where the psalmist hopes in a specific divine promise."
     },
     {
+     "v": "1",
+     "original": "ashrei temimei-darekh — happy are those whole in the way (aleph, the first of 22 stanzas)",
+     "rendering": "Happy are those whose road runs whole and true, who walk in the Torah of YHWH.",
+     "why": "Psalm 119 is the longest chapter in the Bible: 176 verses, eight for each of the twenty-two Hebrew letters, every verse of a stanza beginning with its letter. Nearly every verse names God’s word with one of eight words: Torah, testimonies, precepts, statutes, commands, judgments, word and promise. The Fireside heads each stanza with its letter."
+    },
+    {
+     "v": "11",
+     "original": "belibbi tsafanti imratekha — in my heart I have treasured your promise",
+     "rendering": "I have stored up your promise in my heart, so that I won’t sin against you.",
+     "why": "“I have stored up your promise in my heart.” Imrah is a thing said, in Psalm 119 often God’s promise. Tsafan is to treasure, to put away safe like grain. The King James’s “Thy word have I hid in mine heart” made it a memory verse. The Fireside says “promise,” keeping it apart from davar, word."
+    },
+    {
      "v": "89",
      "original": "le-olam YHWH devarekha nitsav ba-shamayim",
      "rendering": "Forever, YHWH, your word stands firm in the heavens.",
@@ -32235,6 +32271,12 @@
     "Psalm 120 is the first of fifteen Songs of Ascents (Psalms 120–134) — a collection of pilgrimage songs sung as worshipers made their way up to Jerusalem for the three great festivals. The collection begins with the pilgrim still far from home, surrounded by hostile people (Meshech and Kedar are distant, warlike peoples), longing for peace. The journey toward Zion begins in exile. The deceitful tongue as the central enemy is apt: before the pilgrim can arrive at the place of blessing, they must navigate a world of lies."
    ],
    "notes": [
+    {
+     "v": "1",
+     "original": "shir hamma’alot — a song of ascents (the first of fifteen)",
+     "rendering": "A song of ascents.",
+     "why": "“A song of ascents.” Fifteen psalms, 120–134, carry this heading. They were probably sung by pilgrims going up to Jerusalem; the Mishnah links them to the fifteen steps where the Levites sang in the temple. They begin far off, among strangers “in Meshech” (120:5), and end in the temple at night (134:1)."
+    },
     {
      "v": "4",
      "original": "gakhali retamim",
@@ -32420,7 +32462,7 @@
      "v": "1",
      "original": "im-YHWH lo-yivneh bayit shav amlu vonaiv bo",
      "rendering": "Unless YHWH builds the house, its builders labor for nothing. Unless YHWH guards the city, the watchman stays awake for nothing.",
-     "why": "Shav: emptiness, vanity, nothingness. The same word as Ecclesiastes’ hevel. Effort without God’s undergirding produces not accomplishment but void."
+     "why": "Shav: emptiness, vanity, nothingness. A near neighbor of Ecclesiastes’ hevel. Effort without God’s undergirding produces not accomplishment but void."
     },
     {
      "v": "2",
@@ -32501,7 +32543,7 @@
      "v": "1",
      "original": "mi-ma'amaqqim qeratikha YHWH",
      "rendering": "Out of the depths I cry to you, YHWH.",
-     "why": "Ma'amaqqim: the deep places, the bottom of the pit (cf. Ezek 27:34 of the sea’s depths). Luther said this was the psalm that taught him the Reformation’s central insight: grace alone."
+     "why": "Ma'amaqqim: the deep places, the bottom of the pit (cf. Ezek 27:34 of the sea’s depths). Luther made it a hymn and counted it among his “Pauline psalms,” for teaching grace alone."
     },
     {
      "v": "3",
@@ -32612,7 +32654,7 @@
      "v": "3",
      "original": "tal-Khermon she-yored al-harei Tsion",
      "rendering": "It is like the dew of Hermon falling on the mountains of Zion. For that is where YHWH has ordered his blessing",
-     "why": "Hermon (9,000 ft) receives heavy moisture; Zion is 150 miles south. The image is of blessing flowing beyond all natural boundaries. God’s commanded blessing similarly exceeds geography."
+     "why": "Hermon (over 9,000 ft) receives heavy dew; Zion is about 120 miles south. The image is of blessing flowing beyond all natural boundaries. God’s commanded blessing similarly exceeds geography."
     }
    ]
   },
@@ -32784,15 +32826,21 @@
     },
     {
      "v": "13",
-     "original": "ki-attah qanitah kilyotai tsesakhtani be-veten immi",
+     "original": "ki-attah qanitah kilyotai tesukkeni be-veten immi",
      "rendering": "For you shaped my inner parts. You knit me together in my mother’s womb.",
-     "why": "Kilyotai: kidneys, inner organs — the seat of emotion and deep feeling. Tsesakhtani: wove, knitted together (used of embroidery). The body is intricate divine weaving."
+     "why": "Kilyotai: kidneys, inner organs — the seat of emotion and deep feeling. Tesukkeni: you wove, knitted together (used of embroidery). The body is intricate divine weaving."
     },
     {
      "v": "14",
      "original": "niflaytah ma'asekha",
      "rendering": "I thank you, for I am made in an awesome and wonderful way. Your works are wonders",
      "why": "Niflaytah: awe-inspiring, beyond human explanation. The psalmist places himself within the category of God’s wonders — my own existence is a marvellous act of God."
+    },
+    {
+     "v": "16",
+     "original": "golmi ra’u einekha — your eyes saw my unformed shape",
+     "rendering": "Your eyes saw me before I had a shape.",
+     "why": "“Your eyes saw me before I had a shape.” Golem, found only here, is something rolled up and unformed: the body in the womb before it is finished (v.15). Later Jewish legend gave the word to a clay man brought to life. God’s book already holds every day “before a single one of them had come.”"
     },
     {
      "v": "23",
@@ -33003,7 +33051,7 @@
      "v": "7,8,9",
      "original": "YHWH...YHWH...YHWH",
      "rendering": "who sets things right for the crushed and hands bread to the hungry. YHWH lets the prisoners go",
-     "why": "Seven actions of God in three verses, each introduced by YHWH as subject. The sevenfold enumeration mirrors creation’s completeness — God’s care for the vulnerable is total."
+     "why": "YHWH is named as the one who acts five times in three verses, each time for someone helpless: the crushed, the hungry, prisoners, the blind, the bowed down, the stranger, the orphan and the widow. God’s care for the vulnerable is the substance of his reign (v.10)."
     },
     {
      "v": "8",
