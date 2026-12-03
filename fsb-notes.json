@@ -37594,6 +37594,12 @@
    ],
    "notes": [
     {
+     "v": "1:1",
+     "original": "vayhi acharei mot Mosheh — 'and it was after the death of Moses'",
+     "rendering": "After Moses the servant of YHWH has died",
+     "why": "Joshua opens the second part of the Hebrew Bible, the Prophets, and a history that runs on through Kings. The Talmud says Joshua wrote his book and the Torah’s last eight verses, on Moses’ death (Deut 34:5–12), and that Eleazar and Phinehas finished Joshua’s. The Torah ends at a grave, and Joshua begins there."
+    },
+    {
      "v": "1:5",
      "original": "lo arpecha v'lo eshqevecha — I will not leave you or forsake you",
      "rendering": "I won’t let go of you, and I won’t walk away from you",
@@ -37603,7 +37609,7 @@
      "v": "1:7–8",
      "original": "rak chazaq ve'ematz me'od lishomor la'asot k'chol ha-Torah asher tzivkha Moshe avdi... v'hagita bo yomam va-layla — only be strong and very courageous to do according to all the law... you shall meditate on it day and night",
      "rendering": "Only be strong, and be very bold. Take care to do everything the Torah says, all that Moses my servant laid on you",
-     "why": "The commission is not primarily military but Torahic. Joshua's strength and courage are not about battlefield tactics; they are about not deviating from the Book of the Law — not turning to the right or to the left (lo tasur mimenu yamin u-smol — do not turn from it right or left). Lo yamush sefer ha-Torah ha-zeh mipicha — this book of the law shall not depart from your mouth. Higita bo — you shall meditate on it (from hagah — to mutter, to murmur, to ponder aloud; the word for the lion's growl in Isaiah 31:4 and the dove's moaning in Isaiah 38:14; meditation is a physical, audible practice). The leader's primary qualification is not military skill but sustained engagement with Torah."
+     "why": "The commission is not primarily military but Torahic. Joshua's strength and courage are not about battlefield tactics; they are about not deviating from the Book of the Law — not turning to the right or to the left (lo tasur mimenu yamin u-smol — do not turn from it right or left). Lo yamush sefer ha-Torah ha-zeh mipicha — this book of the law shall not depart from your mouth. Vehagita bo — you shall meditate on it (from hagah — to mutter, to murmur, to ponder aloud; the word for the lion's growl in Isaiah 31:4 and the dove's moaning in Isaiah 38:14; meditation is a physical, audible practice). The leader's primary qualification is not military skill but sustained engagement with Torah."
     }
    ]
   },
@@ -37612,6 +37618,12 @@
     "Joshua 2 introduces Rahab — a Canaanite prostitute who becomes one of the most celebrated figures in all of Scripture. She has heard the reports about YHWH; she has drawn a theological conclusion that the spies themselves have not yet stated; and she acts on it at personal risk. Her confession of faith (v.11) is among the most theologically precise in the Former Prophets."
    ],
    "notes": [
+    {
+     "v": "2:1",
+     "original": "ishah zonah — 'a woman, a prostitute'",
+     "rendering": "a woman who sells herself, named Rahab",
+     "why": "Rahab is a zonah, a woman who sells herself. The Aramaic Targum softened the word to “innkeeper,” and Josephus has the spies lodge at her inn. The Fireside keeps the Hebrew, as the New Testament does: “Rahab the prostitute” is honored for her faith (Heb 11:31) and for what she did (Jas 2:25)."
+    },
     {
      "v": "2:11",
      "original": "ki YHWH Eloheichem hu Elohim ba-shamayim mima'al v'al ha-aretz mitachat — for YHWH your God, he is God in the heavens above and on the earth beneath",
@@ -37622,7 +37634,7 @@
      "v": "2:18",
      "original": "et-tiqvat chut ha-shani ha-zeh — this scarlet cord",
      "rendering": "Look, when we come into the land, you tie this cord of scarlet thread in the window you let us down through",
-     "why": "Tiqvat chut ha-shani — the cord of scarlet thread (tiqvah — cord; also hope, expectation — the same word as the hope of Israel in Jeremiah 31:17 and the festival name Tikvah). The double meaning of tiqvah — both the physical cord hanging in the window and the hope that sustains the household — has generated extensive interpretive reflection. The scarlet cord that marks Rahab's house echoes the blood on the doorposts of the Exodus (Exodus 12:7): in both cases a marking on a threshold saves those inside from death. The cord is the sign of the covenant she has made; it stays in the window until salvation comes."
+     "why": "Tiqvat chut ha-shani — the cord of scarlet thread (tiqvah — cord; also hope, expectation — the same word as the hope of Israel in Jeremiah 31:17 and Hatikvah, “The Hope,” Israel’s national anthem). The double meaning of tiqvah — both the physical cord hanging in the window and the hope that sustains the household — has generated extensive interpretive reflection. The scarlet cord that marks Rahab's house echoes the blood on the doorposts of the Exodus (Exodus 12:7): in both cases a marking on a threshold saves those inside from death. The cord is the sign of the covenant she has made; it stays in the window until salvation comes."
     }
    ]
   },
@@ -37638,10 +37650,22 @@
      "why": "Ki lo avar'tem baderech mitemol shilshom — for you have not passed in this way before yesterday and the day before (the Hebrew idiom for 'previously, ever before'). The instruction to keep distance from the ark (two thousand cubits — roughly a kilometre) is explicitly grounded in unfamiliarity: this is new territory, and the ark is the navigational instrument. What the people cannot know from experience must be known from following the presence of YHWH. The sentence is as much theological as geographical."
     },
     {
+     "v": "3:10",
+     "original": "El chai — 'a living God'",
+     "rendering": "there is a living God in the middle of you",
+     "why": "“A living God”: the first time the Bible says El chai, here beside “the Lord of all the earth” (v.11). The psalms take it up, “My soul is thirsty for God, for the living God” (Ps 42:2), and so does Peter: “You are the Son of the living God” (Matt 16:16)."
+    },
+    {
      "v": "3:15–16",
      "original": "v'raglei ha-kohanim noshe ha-aron nitbelu b'qtze ha-mayim — the feet of the priests bearing the ark are dipped in the brink of the water",
      "rendering": "Now the Jordan runs over all its banks the whole time of harvest",
      "why": "The waters do not stop before the priests enter; they stop when the priests enter. The miracle is triggered by the step of faith, not announced in advance of it. The Jordan is at flood stage (overflows all its banks throughout the time of harvest — the most dangerous possible crossing conditions). The priests step into the flooding river and the water stops. The theology is consistent with Exodus: YHWH parts the water; human obedience is the occasion of the parting."
+    },
+    {
+     "v": "3:16",
+     "original": "be'adam (ketiv) / me'adam (qere) — 'at Adam' / 'from Adam'",
+     "rendering": "It rises up in one heap a long way off, at Adam",
+     "why": "The written text says the water heaps up “at Adam”; the scribes’ reading says “from Adam.” Either way it is far upstream, near today’s Damiya bridge, where landslides from the clay banks dammed the Jordan for hours in 1267 and again in 1927. The text tells it as God’s doing, the moment the priests step in."
     }
    ]
   },
@@ -37676,10 +37700,22 @@
      "why": "Galoti — I have rolled (from galal — to roll; the wordplay gives the place its name: Gilgal = the rolling). Cherpat Mitzrayim — the reproach of Egypt (cherpah — reproach, shame, disgrace). What the reproach of Egypt specifically means is debated: it may refer to the shame of slavery (the uncircumcised condition in which they wandered being a kind of spiritual vulnerability), or to Egypt's mockery of Israel in the wilderness (Exodus 32:12), or to the sense of incompleteness that forty years of delayed promise carried. Whatever its precise content, YHWH declares it rolled away at the moment the covenant sign is restored and the land is entered. Gilgal becomes Israel's base camp for the entire first phase of the campaign."
     },
     {
+     "v": "5:12",
+     "original": "vayyishbot hamman — 'and the manna ceased'",
+     "rendering": "And the manna stops, the day after they eat food grown in the land",
+     "why": "Israel crosses on the tenth day of the first month (4:19), the day the Passover lambs were chosen (Exod 12:3). They keep Passover at Gilgal and eat grain grown in the land, and the next day the manna stops, after forty years (Exod 16:35). The wilderness bread ends the day the land’s bread begins."
+    },
+    {
      "v": "5:13–14",
      "original": "lo ki ani sar-tzeva YHWH atah vati — no; but I am the commander of YHWH's army",
      "rendering": "I have come now as the commander of YHWH’s army",
      "why": "Joshua's question — are you for us or for our adversaries? — receives neither answer: the figure is not on either human side. Lo — no (a refusal of the binary). Ki ani sar-tzeva YHWH — but I am the commander (sar — prince, commander, chief officer) of YHWH's army. The encounter echoes Moses at the burning bush: Joshua falls on his face, worships, and is told to remove his sandals because the place is holy (compare Exodus 3:5). The drawn sword is neither sheathed nor explained; the chapter ends without a battle plan being given. The encounter establishes who is in command: not Joshua but the commander of YHWH's army. Joshua is the human commander under a divine one."
+    },
+    {
+     "v": "5:14",
+     "original": "vayyomer lo — 'and he said, No'",
+     "rendering": "“No,” he says",
+     "why": "“No.” Another Hebrew word sounds the same, lo, “to him,” and the Greek reads that one: “And he said to him.” The Fireside keeps the Hebrew. The commander takes no side; the question is whose side Joshua is on. His order echoes the bush (Exod 3:5), but here it is one sandal, one foot."
     }
    ]
   },
@@ -37705,6 +37741,12 @@
      "original": "ki hitspi'ah et ha-malakhim asher shalach Yehoshua laragel et Yericho — because she hid the messengers whom Joshua sent to spy out Jericho",
      "rendering": "She still lives among the children of Israel to this day, because she hid the messengers Joshua sent to spy out Jericho",
      "why": "Rahab's integration into Israel is stated simply: hi yoshevet b'kerev Yisrael ad ha-yom ha-zeh — she dwells in the midst of Israel to this day. The Canaanite prostitute who confessed the sovereignty of YHWH (2:11) is not merely spared; she becomes part of the covenant community. Matthew 1:5 includes her in the genealogy of Jesus as the mother of Boaz and ancestor of David. Her story is one of the book's clearest testimonies that the covenant people is defined by faith and covenant loyalty, not by ethnic origin."
+    },
+    {
+     "v": "6:26",
+     "original": "bivkhoro yeyassedennah — 'with his firstborn he will lay its foundation'",
+     "rendering": "With his firstborn he will pay for its foundation",
+     "why": "The curse comes true centuries later, in Ahab’s day: Hiel of Bethel rebuilds Jericho at the cost of his firstborn Abiram and his youngest, Segub, “just as YHWH said through Joshua son of Nun” (1 Kgs 16:34). The Greek of Joshua tells the fulfillment here as well. The Hebrew leaves it for Kings to tell."
     }
    ]
   },
@@ -37720,10 +37762,22 @@
      "why": "Ma'al — broke faith, acted unfaithfully, committed a trespass (from ma'al — to be unfaithful, to act treacherously in a covenant context; the word used for spousal unfaithfulness and covenant violation). Ba-cherem — in regard to the devoted things (cherem — the ban, the devotion to destruction; what belongs wholly to YHWH and cannot be appropriated for human use). The verse names the sin before it names the sinner: Israel has broken faith, and only then is Achan identified. The corporate dimension is built into the grammar: the people's faithlessness is YHWH's experience before Achan's identity is disclosed."
     },
     {
+     "v": "7:19",
+     "original": "sim-na khavod laYHWH — 'give glory to YHWH'",
+     "rendering": "give glory to YHWH, the God of Israel, please",
+     "why": "“Give glory to YHWH” is the formula for telling the truth under oath: confess, because God sees. The Pharisees put the same words to the man born blind, “Give glory to God,” before demanding that he call Jesus a sinner (John 9:24). Joshua speaks gently, “My son,” and Achan tells everything."
+    },
+    {
      "v": "7:21",
      "original": "va-ere ba-shalal aderet Shin'ar achat tovah — when I saw among the spoil a beautiful cloak from Shinar",
      "rendering": "Among the plunder I saw a fine robe from Shinar... I saw them, I wanted them, I took them",
      "why": "Va-ere... va-echmod... va-ekach — I saw... I coveted... I took. The three verbs trace the trajectory of temptation: seeing (passive), coveting (internal desire), taking (external act). The sequence echoes the garden: Eve saw, desired, took (Genesis 3:6). Achan's confession is not an excuse but a precise self-analysis. The aderet Shin'ar — the cloak from Shinar (Babylon; shinar is the word for Babylon in Genesis 10:10 and 11:2, and Daniel 1:2) — is an irony: Babylon has already entered the camp of Israel through desire for Babylonian luxury before Babylon ever becomes a political threat."
+    },
+    {
+     "v": "7:26",
+     "original": "emeq Akhor — 'the Valley of Trouble'",
+     "rendering": "the Valley of Achor, Trouble Valley",
+     "why": "Akhor, Trouble, is the verb Joshua throws at Achan: “You troubled us!” (v.25, akhartanu). Chronicles spells his name Achar, “the one who brings trouble on Israel” (1 Chr 2:7). Hosea turns the valley around: God will make Trouble Valley “a door of hope” (Hos 2:15). Hope, tiqvah, is the word of Rahab’s cord (2:18)."
     }
    ]
   },
@@ -37733,10 +37787,22 @@
    ],
    "notes": [
     {
+     "v": "8:28",
+     "original": "tel olam — 'a mound forever'",
+     "rendering": "turns it into a tel, a ruin mound, forever",
+     "why": "Ai means “the Ruin,” and the Hebrew nearly always writes it with “the,” ha-Ai. Joshua makes it what its name says: a tel, a ruin mound, forever. The site usually identified as Ai had lain in ruins for a thousand years before Israel’s day, a puzzle archaeologists still discuss."
+    },
+    {
      "v": "8:30–31",
      "original": "az yivneh Yehoshua mizbeach l'YHWH Elohei Yisrael b'Har Eval — at that time Joshua builds an altar to YHWH on Mount Ebal",
      "rendering": "Then Joshua builds an altar to YHWH, the God of Israel, on Mount Ebal",
      "why": "Az — at that time, then (the temporal marker of immediate fulfilment: as soon as Ai falls, Joshua acts on the command Moses gave in Deuteronomy 27:4–8). The altar at Ebal is built in the middle of enemy territory, not after the conquest is complete. The military campaign pauses for covenant ceremony. The uncut stones (avanim shelemot — whole stones, upon which no iron tool has been wielded) are the Mosaic specification: what is holy is not humanly shaped. The altar is simple; the act is comprehensive."
+    },
+    {
+     "v": "8:30",
+     "original": "az yivneh Yehoshua mizbeach — 'then Joshua builds an altar'",
+     "rendering": "Then Joshua builds an altar to YHWH, the God of Israel, on Mount Ebal",
+     "why": "Where does this altar belong? The Hebrew sets it after Ai falls. The Greek moves it to after 9:2, and a scroll from Qumran puts the Torah reading right after the crossing, before Gilgal (5:2), as Moses seemed to ask: “on the day you cross the Jordan” (Deut 27:2). The Fireside keeps the Hebrew order."
     },
     {
      "v": "8:35",
@@ -37751,6 +37817,12 @@
     "Joshua 9 is the book's most theologically nuanced episode. The Gibeonites deceive Israel, obtain a peace treaty, and are then protected by the oath Israel swore — even after the deception is discovered. The oath made in YHWH's name holds regardless of the circumstances under which it was obtained. The principle is: an oath is an oath."
    ],
    "notes": [
+    {
+     "v": "9:4",
+     "original": "vayyitstayyaru — 'they made themselves envoys'",
+     "rendering": "They set out dressed up as envoys",
+     "why": "A rare verb: they “made themselves envoys,” dressed for the part. Some Hebrew manuscripts and the ancient translations read one letter differently, vayyitstayyadu, “they packed provisions,” the verb used of their bread in verse 12. The Fireside keeps the Hebrew: the Gibeonites are actors, costume and all, and Israel’s leaders believe the show."
+    },
     {
      "v": "9:14",
      "original": "v'lo sha'alu et-pi YHWH — but they do not ask counsel from the mouth of YHWH",
@@ -37771,16 +37843,28 @@
    ],
    "notes": [
     {
+     "v": "10:1",
+     "original": "Adoni-tsedeq — 'my lord is righteousness'",
+     "rendering": "Adoni-zedek king of Jerusalem",
+     "why": "Adoni-zedek means “my lord is righteousness.” His name echoes an earlier king of the same city: Melchizedek, “king of righteousness,” king of Salem, who blessed Abraham with bread and wine (Gen 14:18). That king blessed Abraham; this one leads five kings against Abraham’s children."
+    },
+    {
      "v": "10:12–14",
      "original": "Shemesh b'Giv'on dom v'yareach b'Emeq Ayalon — sun, stand still at Gibeon, and moon, in the Valley of Aijalon",
      "rendering": "Sun, be still at Gibeon! Moon, at the Valley of Aijalon",
-     "why": "Dom — be still, be silent, cease (the same word used in Psalm 4:4 — be still and know; and Habakkuk 2:20 — let all the earth be silent before him). Joshua's command is addressed to the sun and moon as if they can hear him — and they do. The text says the sun stops in the midst of heaven (ba-chatzi ha-shamayim — in the middle of the sky) for about a whole day (k'yom tamim — like a complete day). The Book of Jashar (sefer ha-yashar — the book of the upright; also quoted in 2 Samuel 1:18) is cited as a prior source. The miracle's meaning is theological: YHWH heeds the voice of a man (shama YHWH b'qol ish). Joshua asks; YHWH responds. YHWH fights for Israel, and when a man asks him to extend the day for the battle, he does."
+     "why": "Dom — be still, be silent, cease (the same verb as Psalm 4:4, be still, and Psalm 37:7, be still before YHWH). Joshua's command is addressed to the sun and moon as if they can hear him — and they do. The text says the sun stops in the midst of heaven (ba-chatzi ha-shamayim — in the middle of the sky) for about a whole day (k'yom tamim — like a complete day). The Book of Jashar (sefer ha-yashar — the book of the upright; also quoted in 2 Samuel 1:18) is cited as a prior source. The miracle's meaning is theological: YHWH heeds the voice of a man (shama YHWH b'qol ish). Joshua asks; YHWH responds. YHWH fights for Israel, and when a man asks him to extend the day for the battle, he does."
+    },
+    {
+     "v": "10:13",
+     "original": "halo-hi khetuvah al-sefer hayyashar — 'is it not written in the Book of Jashar?'",
+     "rendering": "Isn’t it written in the Book of Jashar, the Book of the Upright?",
+     "why": "The Greek does not mention the Book of Jashar here. In the Hebrew the narrator stops to name his source, a lost collection of old songs, where David’s lament for Saul and Jonathan is also written (2 Sam 1:18). The Fireside keeps the Hebrew: Joshua’s cry to sun and moon comes from an older poem."
     },
     {
      "v": "10:42",
      "original": "v'et-kol-ha-melachim ha-eleh v'et-artzam laqach Yehoshua pa'am achat ki YHWH Elohei Yisrael nilcham l'Yisrael — Joshua captures all these kings and their land at one time, because YHWH God of Israel fights for Israel",
      "rendering": "Joshua takes all these kings and all their land at one stroke, because YHWH, the God of Israel, is fighting for Israel.",
-     "why": "Pa'am achat — at one time, in one campaign (pa'am — a stroke, a beat, an occasion; used of a single time or occurrence). The summary compresses the campaign to its theological core: the speed and totality of the conquest is not Joshua's military genius but YHWH's engagement. Ki YHWH Elohei Yisrael nilcham l'Yisrael — for YHWH God of Israel fought for Israel. The verb nilcham is the niphal of lacham (to fight, to do battle), suggesting a reflex, a fully engaged fighting. YHWH is not merely supervising the battle; he is in it."
+     "why": "Pa'am achat — at one time, in one campaign (pa'am — a stroke, a beat, an occasion; used of a single time or occurrence). The summary compresses the campaign to its theological core: the speed and totality of the conquest is not Joshua's military genius but YHWH's engagement. Ki YHWH Elohei Yisrael nilcham l'Yisrael — for YHWH God of Israel fought for Israel. Nilcham is the ordinary verb for fighting a battle, and its subject here is YHWH: he is not merely supervising the battle; he is in it."
     }
    ]
   },
@@ -37799,7 +37883,7 @@
      "v": "11:23",
      "original": "va-tishqot ha-aretz min-ha-milchamah — and the land has rest from war",
      "rendering": "And the land is quiet, at rest from war",
-     "why": "Va-tishqot ha-aretz min-ha-milchamah — and the land rested from war (shaqat — to be quiet, to be at rest, to have peace from; the word for the Sabbath-like quietness of a land no longer convulsed by conflict). This is the first of four occurrences of this phrase in Joshua (11:23; 14:15; 21:44; 22:4) — each marking a milestone of completion. The land resting from war is the land being given its Sabbath, its shalom. The conquest is not celebrated as a military achievement but as the arrival of rest — the fulfilment of the promise of a place where Israel can dwell with YHWH."
+     "why": "Va-tishqot ha-aretz min-ha-milchamah — and the land rested from war (shaqat — to be quiet, to be at rest, to have peace from; the word for the Sabbath-like quietness of a land no longer convulsed by conflict). The phrase occurs twice in Joshua (11:23; 14:15), each time marking a milestone; 21:44 and 22:4 speak of the rest YHWH gives with another verb (nuach). Judges makes it a refrain: the land had rest forty years (Judg 3:11; 5:31; 8:28). The land resting from war is the land being given its Sabbath, its shalom. The conquest is not celebrated as a military achievement but as the arrival of rest — the fulfilment of the promise of a place where Israel can dwell with YHWH."
     }
    ]
   },
@@ -37812,7 +37896,7 @@
      "v": "12:24",
      "original": "kol melachim shloshim v'echad — in all, thirty-one kings",
      "rendering": "the king of Tirzah, one. All the kings: thirty-one.",
-     "why": "The list of thirty-one kings is the account of the conquest's scope. Verse 9 begins: the king of Jericho, one; the king of Ai, one — and the word echad (one) follows each name like a drumbeat for fifteen verses. The repetition is deliberate: each king is counted, each defeat named. The book keeps careful record of what was promised and what was delivered. The transition from chapters 1–12 (taking the land) to chapters 13–24 (distributing the land) turns on this summary. The land now belongs to Israel by right of conquest and divine gift; the question is how it shall be apportioned among the tribes."
+     "why": "The list of thirty-one kings is the account of the conquest's scope. Verse 9 begins: the king of Jericho, one; the king of Ai, one — and the word echad (one) follows each name like a drumbeat for sixteen verses. The repetition is deliberate: each king is counted, each defeat named. The book keeps careful record of what was promised and what was delivered. The transition from chapters 1–12 (taking the land) to chapters 13–24 (distributing the land) turns on this summary. The land now belongs to Israel by right of conquest and divine gift; the question is how it shall be apportioned among the tribes."
     }
    ]
   },
@@ -37844,7 +37928,7 @@
      "v": "14:10–12",
      "original": "v'atah hineni hayom shmonim v'chamesh shanah — behold, I am this day eighty-five years old. I am still as strong today as I was in the day that Moses sent me",
      "rendering": "And today, look at me: eighty-five years old... I’m as strong this day as on the day Moses sent me off",
-     "why": "Od anochi hayom chazaq — I am still strong today (od — still, yet; chazaq — strong, firm; the same word as the repeated command to Joshua: be strong and courageous). Caleb has waited forty-five years for this moment. He is not diminished by the waiting. The hill country he asks for is Hebron — the location of the Anakim — the very giants whose presence caused the other spies to despair (Numbers 13:33 — we seemed to ourselves like grasshoppers). Caleb's request is the faith of chapter 2 (the spies who trusted) lived to its full conclusion: after forty-five years, still strong, still asking for the hardest promise."
+     "why": "Od anochi hayom chazaq — I am still strong today (od — still, yet; chazaq — strong, firm; the same word as the repeated command to Joshua: be strong and courageous). Caleb has waited forty-five years for this moment. He is not diminished by the waiting. The hill country he asks for is Hebron — the location of the Anakim — the very giants whose presence caused the other spies to despair (Numbers 13:33 — we seemed to ourselves like grasshoppers). Caleb's request is the faith of Numbers 14 (the two scouts who trusted) lived to its full conclusion: after forty-five years, still strong, still asking for the hardest promise."
     }
    ]
   },
@@ -37854,10 +37938,22 @@
    ],
    "notes": [
     {
+     "v": "15:8",
+     "original": "gei ven-Hinnom — 'the Valley of the Son of Hinnom'",
+     "rendering": "the Valley of the Son of Hinnom",
+     "why": "The Valley of the Son of Hinnom runs along Jerusalem’s south side. Later, children were burned there at Topheth (Jer 7:31; 2 Kgs 23:10). Its Hebrew name, Ge-Hinnom, became Gehenna, the word Jesus uses for the fire of judgment (Matt 5:22). A line on Judah’s border became the Bible’s name for hell."
+    },
+    {
      "v": "15:18–19",
      "original": "vat'si-ehu lish'ol me-et aviha sadeh vatitz-nach me-al ha-chamor — she urges him to ask her father for a field, and she gets off her donkey",
      "rendering": "She arrives as his bride, and she prods him to ask her father for a field. Then she slips down from her donkey",
      "why": "Achsah is one of the few women in Joshua who speaks and acts with initiative. She urges her husband to ask for the field; when that is not enough, she goes herself to her father and asks. The getting off the donkey (vatitz-nach — and she got down, alighted) is a formal gesture of petition — the one approaching a superior dismounts as a sign of humility. Her request is practical: the Negeb without water is unusable. Caleb gives her both upper and lower springs. The episode shows the land distribution is not merely tribal assignment but a living process of inheritance claimed, negotiated, and secured."
+    },
+    {
+     "v": "15:59",
+     "original": "arim shesh vechatsrehen — 'six towns and their villages'",
+     "rendering": "six towns with their villages",
+     "why": "The Greek has eleven more towns after this verse, among them Tekoa, home of the prophet Amos, and Ephrathah, “that is, Bethlehem.” A copyist’s eye likely jumped from one “with their villages” to the next, and the Hebrew lost the line. So Bethlehem, David’s town, is missing from Judah’s list. The Fireside follows the Hebrew."
     },
     {
      "v": "15:63",
@@ -37876,7 +37972,7 @@
      "v": "16:10",
      "original": "v'lo horishu et ha-Kena'ani ha-yoshev b'Gezer — they did not drive out the Canaanites who lived in Gezer",
      "rendering": "But they do not drive out the Canaanites who live in Gezer. The Canaanites live among Ephraim to this day",
-     "why": "The refrain of incomplete possession: lo horishu — they did not drive out (horishu — the hiphil of yarash, to dispossess, drive out). The Canaanites of Gezer become vassals (forced labour — lemas oved — a tribute-worker). This repeated pattern (Judah cannot drive out the Jebusites of Jerusalem, Ephraim cannot drive out the Canaanites of Gezer) is the book's honest reckoning with the gap between what was commanded and what was accomplished. The book of Judges will develop the consequences of this gap."
+     "why": "The refrain of incomplete possession: lo horishu — they did not drive out (horishu — the hiphil of yarash, to dispossess, drive out). The Canaanites of Gezer become vassals (forced labour — lemas oved — a tribute-worker). This repeated pattern (Judah cannot drive out the Jebusites of Jerusalem, Ephraim does not drive out the Canaanites of Gezer) is the book's honest reckoning with the gap between what was commanded and what was accomplished. The book of Judges will develop the consequences of this gap."
     }
    ]
   },
@@ -37895,7 +37991,7 @@
      "v": "17:15, 18",
      "original": "yesh lecha yaar bila a'ela v'berata lecha sham b'eretz ha-Perizi v'ha-Refaim — go up to the forest, and there clear ground for yourselves",
      "rendering": "go up into the forest and clear yourselves room there... It’s forest, but you’ll clear it",
-     "why": "Joshua's response to Joseph's complaint about insufficient land is not to give them more — it is to tell them to develop what they have. Bila — clear it, cut it down (from bala — to consume, to swallow up; used of clearing forest). The hill country is forest; the Canaanites have chariots of iron in the valley. Joshua's answer: the forest is your territory — clear it. The chariots of iron are formidable — ki-rechev barzel lo v'ki-chazaq hu — but you shall drive them out. The promise does not exempt from the work."
+     "why": "Joshua's response to Joseph's complaint about insufficient land is not to hand them more open land — it is to tell them to develop what they have. Uvere'ta — clear it, cut it down (from bara in the Piel, to cut down; the same letters spell bara, to create, in Genesis 1:1). The hill country is forest; the Canaanites have chariots of iron in the valley. Joshua's answer: the forest is your territory — clear it. The chariots of iron are formidable — ki-rechev barzel lo v'ki-chazaq hu — but you shall drive them out. The promise does not exempt from the work."
     }
    ]
   },
@@ -37915,6 +38011,12 @@
      "original": "ad matai atem mitrapim lavo lareshot et ha-aretz asher natan lachem YHWH Elohei avoteichem — how long will you put off going in to take possession",
      "rendering": "How long are you going to hang back",
      "why": "Mitrapim — you are being slack, you are lingering, delaying (from raphah — to be slack, to let drop; the same root as the raphah in lo arpecha, I will not let go of you in 1:5, reversed: YHWH will not let go of them, but they are letting go of the promise). Seven tribes have not yet pursued their allotments. The land is available; the promise is given; and they are not going in. Joshua's rebuke is the same theology as the conquest narrative: the inheritance is YHWH's gift, but the possession requires human action."
+    },
+    {
+     "v": "18:6",
+     "original": "veyariti lakhem goral — 'I will cast a lot for you'",
+     "rendering": "I will cast lots for you here before YHWH our God",
+     "why": "The land is shared out by goral, the lot, cast “before YHWH,” so no one picks his own share. “Every way it falls is YHWH’s decision” (Prov 16:33), and the apostles draw lots for Matthias (Acts 1:26). The psalmist sings of his share: “The measuring lines have fallen for me in lovely places” (Ps 16:6)."
     }
    ]
   },
@@ -37927,7 +38029,13 @@
      "v": "19:49–50",
      "original": "nat'nu vnei Yisrael nachalah l'Yehoshua bin-Nun b'tocham al-pi YHWH — the people of Israel give an inheritance to Joshua the son of Nun in their midst, by the command of YHWH",
      "rendering": "So they finish handing out the land as inheritance, border by border",
-     "why": "B'tocham — in their midst, among them (toch — the middle, the inside). Joshua's inheritance is received as a gift from the people, not seized by right of office. The reversal is deliberate: Joshua led the conquest but is the last to take a portion. Al-pi YHWH — by the mouth of YHWH — the same phrase used for the daughters of Zelophehad's case in 17:4. Even the leader's inheritance is given by divine word, not personal claim. Timnath-serah (timnat-serach — portion of the abundance, or perhaps 'remaining portion') becomes Joshua's home and burial place (24:30)."
+     "why": "B'tocham — in their midst, among them (toch — the middle, the inside). Joshua's inheritance is received as a gift from the people, not seized by right of office. The reversal is deliberate: Joshua led the conquest but is the last to take a portion. Al-pi YHWH — by the mouth of YHWH — nearly the same phrase (el-pi YHWH) used for the daughters of Zelophehad's case in 17:4. Even the leader's inheritance is given by divine word, not personal claim. Timnath-serah (timnat-serach — portion of the abundance, or perhaps 'remaining portion') becomes Joshua's home and burial place (24:30)."
+    },
+    {
+     "v": "19:50",
+     "original": "Timnat-serach — 'portion left over'",
+     "rendering": "Timnath-serah in the hill country of Ephraim",
+     "why": "Joshua takes his own land last: Timnath-serah, perhaps “portion left over.” Judges calls it Timnath-heres (Judg 2:9), with the letters turned around; heres means sun. Rashi explains the name from the day the sun stood still: an image of the sun was set on Joshua’s tomb, to say, this is the man who stopped the sun."
     },
     {
      "v": "19:51",
@@ -38025,6 +38133,12 @@
    ],
    "notes": [
     {
+     "v": "24:2",
+     "original": "vayya'avdu elohim acherim — 'and they served other gods'",
+     "rendering": "and they served other gods",
+     "why": "Abraham’s family “served other gods.” Genesis never says so; Joshua does. Jewish legend filled in the story: young Abraham smashed the idols in his father Terah’s shop and put the hammer in the hand of the biggest one (Genesis Rabbah 38). Israel’s story begins with a family called out of idolatry."
+    },
+    {
      "v": "24:14–15",
      "original": "bachru lachem ha-yom et-mi ta'avodun... v'anochi u'veiti na'avod et-YHWH — choose for yourselves today whom you will serve... but as for me and my house, we will serve YHWH",
      "rendering": "choose this day whom you will serve... But as for me and my house, we will serve YHWH",
@@ -38037,10 +38151,34 @@
      "why": "The most surprising line in the chapter. After the people have just pledged to serve YHWH, Joshua says: lo tuchlu — you are not able. Tuchlu (yakhol — to be able, to manage, to be capable). The grammar is not 'you should not' but 'you cannot.' The warning is theologically loaded: serving YHWH is not a matter of casual goodwill; it requires capacity the people do not naturally possess. Joshua's word here is a forerunner of the prophets' insistence that covenant faithfulness is not a human achievement but a divine gift — the new heart and new spirit promised by Ezekiel (Ezekiel 36:26). Joshua's warning is the question to which the rest of the OT writes its long answer."
     },
     {
+     "v": "24:26",
+     "original": "tachat ha'allah — 'beneath the oak'",
+     "rendering": "beneath the oak at YHWH’s holy place",
+     "why": "At Shechem, beneath the oak, Joshua sets up a stone that “has heard every word.” Under the oak near Shechem Jacob once buried his household’s foreign gods (Gen 35:2–4); here Joshua tells Israel to put theirs away (v.23). Abimelech will be crowned king at “the oak of the standing stone” (Judg 9:6)."
+    },
+    {
      "v": "24:29–32",
      "original": "va-yamot Yehoshua bin-Nun eved YHWH — Joshua the son of Nun, the servant of YHWH, dies",
      "rendering": "After these things Joshua son of Nun, the servant of YHWH, dies, a hundred and ten years old.",
      "why": "Yehoshua bin-Nun eved YHWH — Joshua son of Nun, the servant of YHWH. The title eved YHWH (servant of YHWH) belonged throughout the book to Moses (1:1, 7, 13, 15; 8:31, 33; 9:24; 11:12, 15; 12:6; 13:8; 14:7; 18:7; 22:2, 4, 5). Only now, in the verse announcing his death, is Joshua himself given that title. The book closes by elevating Joshua to the rank Moses held. He has finished his work and earned his name. The burial of Joseph's bones at Shechem (v.32) closes a loop opened in Genesis 50:25: Joseph asked his brothers to carry his bones up from Egypt when God would surely visit them. Four hundred years later the bones come home. The book of Joshua ends with the Exodus promise complete: Joseph is buried in the land of his fathers."
+    },
+    {
+     "v": "24:29",
+     "original": "ben-me'ah va'eser shanim — 'a hundred and ten years old'",
+     "rendering": "a hundred and ten years old",
+     "why": "A hundred and ten years: Joseph’s age at his death (Gen 50:26), and the ideal length of a life in Egyptian writings. Joseph died in Egypt; Joshua is buried in his own land, and Joseph’s bones beside him in it (v.32). Judges tells Joshua’s death and burial again almost word for word (Judg 2:8–9)."
+    },
+    {
+     "v": "24:30",
+     "original": "vayyiqberu oto — 'and they buried him'",
+     "rendering": "They bury him within the borders of his inheritance at Timnath-serah",
+     "why": "The Greek adds a striking line: the flint knives Joshua used to circumcise Israel at Gilgal (5:2) were buried with him, “and they are there to this day.” After verse 33 the Greek runs on into the story of Judges. The Hebrew ends quietly, with three graves: Joshua’s, Joseph’s bones, and Eleazar’s."
+    },
+    {
+     "v": "24:32",
+     "original": "bemeah qesitah — 'for a hundred qesitahs'",
+     "rendering": "for a hundred pieces of silver",
+     "why": "Qesitah, found only here, in Genesis 33:19 and in Job 42:11, was probably a weight of silver; the Greek translators made it “a hundred lambs.” Joseph’s bones come home to the field Jacob bought. Stephen tells it in brief, as “the tomb Abraham had bought … from the sons of Hamor” (Acts 7:16)."
     }
    ]
   }
