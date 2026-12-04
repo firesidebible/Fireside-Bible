@@ -24100,6 +24100,12 @@
      "why": "Archē means beginning, origin, the first principle of a thing. Mark’s opening word echoes Genesis 1:1 in the LXX. He signals new creation from the first syllable."
     },
     {
+     "v": "1:1",
+     "original": "huiou theou",
+     "rendering": "the Son of God",
+     "why": "Missing from a few early copies, including the first hand of Codex Sinaiticus; most manuscripts have it, and NA28 prints it in brackets. The title frames the book: God says it (1:11), unclean spirits cry it (3:11), and no human says it until the centurion at the cross (15:39)."
+    },
+    {
      "v": "1:2",
      "original": "Hēsaïā tō prophētē",
      "rendering": "the prophet Isaiah",
@@ -24191,7 +24197,7 @@
     },
     {
      "v": "1:36",
-     "original": "katedíōxen",
+     "original": "katediōxen",
      "rendering": "hunted for him",
      "why": "Katadiōkō means to pursue intently, to hunt down. Simon does not look; he hunts. He can only be found in the place of prayer."
     },
@@ -24199,7 +24205,7 @@
      "v": "1:41",
      "original": "splagchnistheis / orgistheis",
      "rendering": "moved in his very gut",
-     "why": "The most significant textual variant in Mark. The majority of manuscripts read splagchnistheis — moved with visceral compassion from the intestines. But ancient witnesses including Codex Bezae read orgistheis — he was angry. The principle of the harder reading applies. The translation follows the majority text; the note preserves the question."
+     "why": "The most significant textual variant in Mark. Most manuscripts read splagchnistheis — moved with visceral compassion from the intestines. But Codex Bezae and some Old Latin copies read orgistheis — he was angry — and on the principle of the harder reading some think it original. The translation follows NA28; the note preserves the question."
     },
     {
      "v": "1:43",
@@ -24238,7 +24244,7 @@
     },
     {
      "v": "2:5",
-     "original": "aphiontai…hamartiai",
+     "original": "aphientai…hamartiai",
      "rendering": "your sins are released",
      "why": "The present passive — they are being released, right now, by an action not the man’s own. This is not declaration of a past forgiveness but a release happening in the moment of speech."
     },
@@ -24279,6 +24285,12 @@
      "why": "Literally: to make a road. The disciples are not just walking but forging a path through the grain. The idiom suggests purposeful progress, perhaps even a slightly aggressive passage."
     },
     {
+     "v": "2:26",
+     "original": "epi Abiathar archiereōs",
+     "rendering": "in the time of Abiathar the high priest",
+     "why": "In 1 Samuel 21 the priest is Ahimelech, Abiathar’s father. Matthew and Luke drop the name. Epi can also mean “at the passage about” (as in 12:26): Abiathar was the famous priest of David’s story."
+    },
+    {
      "v": "2:27",
      "original": "dia ton anthrōpon",
      "rendering": "for the sake of the human",
@@ -24317,7 +24329,7 @@
      "v": "3:5",
      "original": "met’ orgēs, syllypomenos epi tē pōrōsei",
      "rendering": "with anger — grieved at the hardness",
-     "why": "Two emotions held simultaneously. Pōrōsis: the medical term for the callous that forms on a bone after repeated fracture. Their hearts are not merely stubborn — they have undergone a hardening process."
+     "why": "Two emotions held simultaneously. Pōrōsis: the medical term for the callus that forms on a bone after repeated fracture. Their hearts are not merely stubborn — they have undergone a hardening process."
     },
     {
      "v": "3:6",
@@ -24348,6 +24360,12 @@
      "original": "hina ōsin met’ autou",
      "rendering": "so that they might be with him",
      "why": "The first and governing purpose of the appointment is not proclamation or exorcism but being with him. Presence comes before function throughout the gospel."
+    },
+    {
+     "v": "3:17",
+     "original": "Boanērges",
+     "rendering": "Sons of Thunder",
+     "why": "The Greek matches no Aramaic word exactly; perhaps bnei regesh, “sons of uproar.” James and John earn it in Luke 9:54, wanting to call fire down on a Samaritan village."
     },
     {
      "v": "3:19",
@@ -24439,7 +24457,7 @@
      "why": "Paradechomai means to receive alongside, to welcome in, to embrace. The good-soil hearers do not merely register the word — they welcome it as a guest and let it stay."
     },
     {
-     "v": "4:26–2⁹",
+     "v": "4:26–29",
      "original": "Unique to Mark",
      "rendering": "The only parable found only in Mark",
      "why": "Of the approximately thirty parables in the Synoptic Gospels, this is the one Mark alone preserves. Its central emphasis is the hiddenness and inevitability of growth — the kingdom comes whether human beings understand it or not."
@@ -24476,9 +24494,9 @@
     },
     {
      "v": "4:39",
-     "original": "siōpa, pephiōso",
+     "original": "siōpa, pephimōso",
      "rendering": "Silence. Be muzzled.",
-     "why": "Two commands. Siōpā — be silent. And pephiōso — be muzzled, stay muzzled. The same word used for the demon in 1:25. Jesus addresses the storm the way he addresses unclean spirits. The implication is not lost on the disciples."
+     "why": "Two commands. Siōpā — be silent. And pephimōso — be muzzled, stay muzzled. The same word used for the demon in 1:25. Jesus addresses the storm the way he addresses unclean spirits. The implication is not lost on the disciples."
     },
     {
      "v": "4:39",
@@ -24555,7 +24573,7 @@
      "v": "5:34",
      "original": "thygatēr",
      "rendering": "Daughter",
-     "why": "The only time in any of the four gospels that Jesus directly addresses a woman as daughter. The word confers belonging. She came as a stranger in the crowd; she leaves as family."
+     "why": "The only woman Jesus addresses as daughter (Matthew and Luke tell the same scene). The word confers belonging. She came as a stranger in the crowd; she leaves as family."
     },
     {
      "v": "5:41",
@@ -24620,7 +24638,7 @@
      "v": "6:34",
      "original": "esplagchnisthē",
      "rendering": "his heart breaks for them",
-     "why": "Splagchnizomai — the gut-word — appears for the third time in Mark. The compassion is never merely felt; in Mark it always produces action. Here it produces teaching; later it will produce feeding."
+     "why": "Splagchnizomai — the gut-word — appears for the second time in Mark. The compassion is never merely felt; in Mark it always produces action. Here it produces teaching; later it will produce feeding."
     },
     {
      "v": "6:34",
@@ -24650,7 +24668,7 @@
      "v": "6:52",
      "original": "pepōrōmenē ēn hē kardia autōn",
      "rendering": "their hearts were hardened",
-     "why": "Pōrōō — the medical callous-word. Mark used this in 3:5 for the Pharisees. Now he uses it for the disciples. The disciples are not immune to the hardening that afflicts the opponents of Jesus."
+     "why": "Pōrōō — the medical callus-word. Mark used this in 3:5 for the Pharisees. Now he uses it for the disciples. The disciples are not immune to the hardening that afflicts the opponents of Jesus."
     }
    ]
   },
@@ -24713,9 +24731,9 @@
     },
     {
      "v": "7:34",
-     "original": "anastenaxas",
+     "original": "estenaxen",
      "rendering": "sighs deeply",
-     "why": "Anastenazō — to groan upward, to sigh from the depths. The word occurs only here in the New Testament. The groan precedes the healing. It is not explained."
+     "why": "Stenazō — to groan, to sigh from the depths, the verb Paul uses for believers waiting to be set free (Rom 8:23). The groan precedes the healing. It is not explained."
     },
     {
      "v": "7:34",
@@ -24762,7 +24780,7 @@
      "v": "8:17",
      "original": "pepōrōmenēn echete tēn kardian",
      "rendering": "do you have hardened hearts?",
-     "why": "Pepōrōmenēn — the medical callous-word, appearing for the third time in Mark (3:5; 6:52; here). The disciples’ hardness is now named directly. The blindness about to be healed in vv. 22–26 is their blindness."
+     "why": "Pepōrōmenēn — the medical callus-word, appearing for the third time in Mark (3:5; 6:52; here). The disciples’ hardness is now named directly. The blindness about to be healed in vv. 22–26 is their blindness."
     },
     {
      "v": "8:19–20",
@@ -24825,9 +24843,9 @@
    "notes": [
     {
      "v": "9:1",
-     "original": "elēlythyëan en dynamei",
+     "original": "elēlythuian en dynamei",
      "rendering": "having come in power",
-     "why": "The perfect participle elēlythyëan — having come, standing arrived. En dynamei — in power — distinguishes this from other manifestations of the kingdom. What some present will see is the kingdom not merely announced but demonstrated with power."
+     "why": "The perfect participle elēlythuian — having come, standing arrived. En dynamei — in power — distinguishes this from other manifestations of the kingdom. What some present will see is the kingdom not merely announced but demonstrated with power."
     },
     {
      "v": "9:2",
@@ -24855,7 +24873,7 @@
     },
     {
      "v": "9:29",
-     "original": "en proseuche",
+     "original": "en proseuchē",
      "rendering": "except prayer",
      "why": "Prayer is not a method or technique. It is the orientation of total dependence on the source of power. The disciples’ failure is a failure of orientation, not of effort."
     },
@@ -24904,7 +24922,7 @@
      "v": "10:45",
      "original": "lytron anti pollōn",
      "rendering": "a ransom for many",
-     "why": "Lytron means a ransom — the price paid to release a prisoner. Anti pollōn — in place of many, as the substitution price. This is the only explicit statement of atonement theology in Mark, and it comes as the climax of the servant-greatness teaching."
+     "why": "Lytron means a ransom — the price paid to release a prisoner. Anti pollōn — in place of many, as the substitution price. This is Mark’s plainest word on why Jesus dies (compare 14:24), and it comes as the climax of the servant-greatness teaching."
     },
     {
      "v": "10:50",
@@ -24983,6 +25001,12 @@
      "why": "All — pantes — are alive to God. The phrase to him (autō) is the key: from God’s perspective, in God’s present, Abraham and Isaac and Jacob are living. Death is not the final category in the grammar of God."
     },
     {
+     "v": "12:29",
+     "original": "Akoue, Israēl",
+     "rendering": "Hear, O Israel",
+     "why": "Only Mark has Jesus begin with the Shema (Deut 6:4), the prayer Jews say morning and evening. Love for God rests on who God is: one."
+    },
+    {
      "v": "12:37",
      "original": "ho polys ochlos ēkouen autou hēdeōs",
      "rendering": "the large crowd hears him gladly",
@@ -24992,7 +25016,7 @@
      "v": "12:42",
      "original": "lepta dyo, ho estin kodrantēs",
      "rendering": "two lepta — which is a quadrans",
-     "why": "Mark translates for his Roman audience: two lepta (the smallest Jewish coin) equals one quadrans (the smallest Roman coin). The translation is Mark’s own explanation, confirming the Roman provenance of his gospel."
+     "why": "Mark translates for his Roman audience: two lepta (the smallest Jewish coin) equals one quadrans (the smallest Roman coin). The translation is Mark’s own explanation, one hint that he wrote for Rome."
     },
     {
      "v": "12:44",
@@ -25048,7 +25072,7 @@
    "notes": [
     {
      "v": "14:3",
-     "original": "syntripsa sa tēn alabastron",
+     "original": "syntripsasa tēn alabastron",
      "rendering": "breaking the jar",
      "why": "Syntribō — to break thoroughly, to shatter. She does not open the jar carefully and pour a measured amount. She breaks it entirely. The act is irreversible. Nothing is held back."
     },
@@ -25089,6 +25113,12 @@
      "why": "The name is significant. Jesus does not say Peter — the rock-name. He says Simon — the name he had before the call. In the moment of failure, the old name returns. The gap between who Peter is called to be and who he is in this moment is contained in the single word."
     },
     {
+     "v": "14:51",
+     "original": "neaniskos … sindona",
+     "rendering": "a young man … a linen cloth",
+     "why": "Only Mark tells it. Both words return: Jesus is buried in a sindōn (15:46), and a neaniskos in white waits in the tomb (16:5). An old guess says the runaway was Mark himself."
+    },
+    {
      "v": "14:62",
      "original": "egō eimi",
      "rendering": "I am",
@@ -25097,7 +25127,7 @@
     {
      "v": "14:72",
      "original": "epibalōn eklaien",
-     "rendering": "he breaks down and wept",
+     "rendering": "he breaks down and weeps",
      "why": "The word suggests a body responding before the mind has finished processing: he breaks. Then he weeps. The moment is physical before it is emotional. Mark does not explain what Peter felt. He describes what his body did."
     }
    ]
