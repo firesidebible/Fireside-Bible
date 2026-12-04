@@ -4,7 +4,7 @@
 
 ## Summary
 - **Share:** 29–37 notes (Mark has about 14,693 words).
-- **Picked: 37.** 32 come from the repo's 169 notes on Mark, and **5 are new** (marked 🆕), added to the repo in **PR #TBD**. **Cut-first set: 7** (1:13, 1:14, 3:17, 4:28, 6:48, 8:19, 12:42), which leaves 30 if Pop wants fewer.
+- **Picked: 37.** 32 come from the repo's 169 notes on Mark, and **5 are new** (marked 🆕), added to the repo in **PR #301**. **Cut-first set: 7** (1:13, 1:14, 3:17, 4:28, 6:48, 8:19, 12:42), which leaves 30 if Pop wants fewer.
 - **What kind of book it is:** the shortest Gospel and the fastest, in Pop's own Gospel voice ("Messiah", "release" for *aphiēmi*, present tense). It runs from the torn sky (1:10) to the torn curtain (15:38) and stops at the empty tomb, on *gar* (16:8). So the notes take the famous text questions (1:1, 1:41, 7:19, the bracketed verses, the endings), the words Mark keeps returning to, the Aramaic he preserves, and the scenes only Mark tells.
 - **Text decisions used:** the Fireside follows NA28 at 1:1 ("the Son of God", against SBLGNT) and 1:41 ("Moved in his very gut", not *orgistheis*); "release" for *aphiēmi* (2:5, 11:25–26); the bracketed verses 7:16, 9:44, 9:46, 11:26, 15:28; the short ending after 16:8 and the longer ending 16:9–20. There is no Mark voice doc; no note contradicts the text.
 - **Doubles of approved notes, left out or reshaped:** left out because Matthew's list or an OT list already has the point: 6:34 and 6:50 (Matt 9:36, 14:27), 7:27 (Matt 15:26), 8:33 (Matt 16:23), 9:7 (Matt 17:5), 10:45 (Matt 20:28), 12:16–17 (Matt 22:21), 12:27 (Matt 22:32), 13:32 (Matt 24:36), 14:24 (Matt 26:28), 15:34 (Matt 27:46), 15:38 (the torn curtain, taken up in the 1:10 note). Reshaped: 1:2 points away from the Malachi 3:1 note; 1:10 is distinct from the Isaiah 64:1 note; 9:44 is distinct from the Isaiah 66:24 note; 4:39 cites Psalm 89:9, not Psalm 107, which has its own note.
@@ -17,13 +17,13 @@
 
 ### 1. Text kept against the Majority Text/KJV, or against a famous reading (14)
 
-**1. 1:1** 🆕 *new note, added in PR #TBD* · *huiou theou.* “The Son of God” is missing from the first hand of Codex Sinaiticus and a few early copies, but most manuscripts have it, and NA28 prints it in brackets. It frames the book. God’s voice says it (1:11), spirits cry it out (3:11), but no human says it until the centurion at the cross (15:39). (55 words)
+**1. 1:1** 🆕 *new note, added in PR #301* · *huiou theou.* “The Son of God” is missing from the first hand of Codex Sinaiticus and a few early copies, but most manuscripts have it, and NA28 prints it in brackets. It frames the book. God’s voice says it (1:11), spirits cry it out (3:11), but no human says it until the centurion at the cross (15:39). (55 words)
 
 **2. 1:2** · *en tō Ēsaia tō prophētē.* “Just as the prophet Isaiah wrote.” The KJV, with most later manuscripts, has “in the prophets,” because the quotation opens with Malachi 3:1 (and Exodus 23:20) before it reaches Isaiah 40:3. The earliest copies name Isaiah alone, and NA28 keeps them. Mark names the greater prophet, whose road through the wilderness frames the whole story. (55 words)
 
 **3. 1:41** · *splanchnistheis.* “Moved in his very gut” is the reading of most manuscripts and NA28. Codex Bezae and some Old Latin copies read orgistheis, “angry,” and some think it original: a scribe would sooner soften anger than invent it. Mark does not hide Jesus’ anger (3:5), and here he sends the man off “warning him sternly” (v.43). (55 words)
 
-**4. 2:26** 🆕 *new note, added in PR #TBD* · *epi Abiathar archiereōs.* “In the time of Abiathar the high priest.” In 1 Samuel 21 the priest at Nob is Ahimelech, Abiathar’s father. Matthew, Luke and a few copies of Mark leave the name out. Abiathar was David’s famous priest, and epi can mean “at the passage about,” as at 12:26: “in the passage about the burning bush.” (55 words)
+**4. 2:26** 🆕 *new note, added in PR #301* · *epi Abiathar archiereōs.* “In the time of Abiathar the high priest.” In 1 Samuel 21 the priest at Nob is Ahimelech, Abiathar’s father. Matthew, Luke and a few copies of Mark leave the name out. Abiathar was David’s famous priest, and epi can mean “at the passage about,” as at 12:26: “in the passage about the burning bush.” (55 words)
 
 **5. 6:3** · *ho tektōn.* “Is this not the craftsman — the son of Mary.” A tektōn builds in wood or stone. Only here is Jesus called one; Matthew has “the carpenter’s son” (13:55), and some copies of Mark follow. Origen claimed no Gospel calls Jesus a carpenter. Naming a man by his mother, not his father, may be a sneer. (56 words)
 
@@ -77,7 +77,7 @@
 
 **28. 10:21** · *ēgapēsen auton.* “And looking at him, Jesus loves him.” Only here does Mark say Jesus loved someone he met, and Matthew and Luke leave the line out. The love comes first, then the hard command: sell everything, give to the poor, and follow. The man’s face falls, and he goes away grieving, “for he has great possessions” (v.22). (56 words)
 
-**29. 12:29** 🆕 *new note, added in PR #TBD* · *Akoue, Israēl.* “Hear, O Israel: the Lord our God, the Lord is one.” Only Mark has Jesus begin with Deuteronomy 6:4, the Shema, which Jews pray morning and evening. Love for God rests on who God is. The scribe agrees, “He is one” (v.32), and Jesus tells him, “You are not far from the kingdom of God” (v.34). (56 words)
+**29. 12:29** 🆕 *new note, added in PR #301* · *Akoue, Israēl.* “Hear, O Israel: the Lord our God, the Lord is one.” Only Mark has Jesus begin with Deuteronomy 6:4, the Shema, which Jews pray morning and evening. Love for God rests on who God is. The scribe agrees, “He is one” (v.32), and Jesus tells him, “You are not far from the kingdom of God” (v.34). (56 words)
 
 **30. 12:42** · ✂ *cut first* · *lepta dyo, ho estin kodrantēs.* “Two lepta — which is a quadrans.” The lepton was the smallest coin in Judea, and Mark gives its worth in Roman money: a quadrans, a quarter of an as. He uses Latin words where Matthew and Luke use Greek (centurion, 15:39), one reason many think he wrote for Rome. She gives “her whole livelihood” (v.44). (56 words)
 
@@ -89,13 +89,13 @@
 
 ### 4. Wordplay, names and the book's shape (4)
 
-**34. 3:17** 🆕 *new note, added in PR #TBD* · ✂ *cut first* · *Boanērges.* “Boanerges, which means Sons of Thunder.” The Greek spelling matches no Aramaic word exactly; perhaps bnei regesh, “sons of uproar.” James and John live up to it when they want to “call fire down from heaven” on a Samaritan village (Luke 9:54). Only Simon and these two brothers are given new names. (52 words)
+**34. 3:17** 🆕 *new note, added in PR #301* · ✂ *cut first* · *Boanērges.* “Boanerges, which means Sons of Thunder.” The Greek spelling matches no Aramaic word exactly; perhaps bnei regesh, “sons of uproar.” James and John live up to it when they want to “call fire down from heaven” on a Samaritan village (Luke 9:54). Only Simon and these two brothers are given new names. (52 words)
 
 **35. 4:28** · ✂ *cut first* · *automatē.* “The earth produces by itself.” Automatos, the root of “automatic”: of its own accord. The farmer scatters seed, sleeps and rises, and the seed grows, “he does not know how” (v.27). This small parable (vv.26–29) is the only one Mark alone tells. God’s kingdom grows by a power that is not ours. (52 words)
 
 **36. 13:35** · *opse … mesonyktion … alektorophōnias … prōi.* Evening, midnight, the rooster’s crow, morning: the four watches of a Roman night. The passion follows them. He comes with the Twelve “when evening comes” (14:17); in the dark at Gethsemane they sleep; the rooster crows at Peter’s denial (14:72); “in the early morning” he is handed to Pilate (15:1). They were told to watch. (55 words)
 
-**37. 14:51** 🆕 *new note, added in PR #TBD* · *neaniskos.* Only Mark tells of him. A young man wearing only a linen cloth (sindōn) is seized and runs off naked: the last follower flees. Both words return. Jesus is buried in a linen cloth (15:46), and a young man in white sits in the empty tomb (16:5). An old guess says the runaway was Mark himself. (56 words)
+**37. 14:51** 🆕 *new note, added in PR #301* · *neaniskos.* Only Mark tells of him. A young man wearing only a linen cloth (sindōn) is seized and runs off naked: the last follower flees. Both words return. Jesus is buried in a linen cloth (15:46), and a young man in white sits in the empty tomb (16:5). An old guess says the runaway was Mark himself. (56 words)
 
 
 ## Left out (137 of the repo's 169), and why
@@ -109,7 +109,7 @@
 
 **New notes (5):** a second 1:1 note (*huiou theou*), 2:26 (Abiathar), 3:17 (Boanerges), 12:29 (the Shema), 14:51 (the young man).
 
-**Slips fixed in the repo notes (19 edits in 17 notes):**
+**Slips fixed in the repo notes (20 edits in 17 notes):**
 - 1:41 said the Fireside follows "the majority text" against Bezae; NA28 reads *splagchnistheis* too. It now says so.
 - 7:34 called the verb *anastenazō*, "only here in the New Testament". At 7:34 it is *stenazō* (*estenaxen*); *anastenazō* is at 8:12. Rewritten.
 - 5:34 said it is the only time in the four Gospels Jesus calls a woman daughter; Matthew and Luke tell the same scene. Now: the only woman he calls daughter.
