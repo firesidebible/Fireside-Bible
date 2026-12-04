@@ -103,7 +103,7 @@
 - **Commentary rather than a note on the text, or weaker than the picks:** most of the rest, especially the many notes on Mark's "immediately" and present tense, which say the same thing more than once. Good swaps if Pop wants one: 1:17 ("fishers of people"), 2:17 (the doctor and the sick), 4:39 *galēnē megalē* ("a great calm"), 10:52 ("on the road"), 14:3 (the broken jar).
 
 ## Flags for Pop
-**One question: a stray word in the text at 15:6.** Verse 5 ends "so that Pilate is amazed." and the paragraph then reads "BARABBAS Now at the feast…". The all-caps "BARABBAS" looks like a leftover section heading that slipped into the verse text. It is not in the Greek. Remove it? (Not changed, because it is the wording of the Bible text.)
+**15:6, settled (Pop, 2026-12-04):** "BARABBAS" had been run into the verse text ("…so that Pilate is amazed. BARABBAS Now at the feast…"). Pop: it is a section title. It is now a heading, **"Barabbas · 15:6–15"**, set just before 15:6, and the first heading of the chapter now reads "Before Pilate · 15:1–5". No words of the text changed.
 
 **Markers moved (28):** verse numbers that sat a phrase or a sentence off, now at 1:15, 1:44, 2:11, 2:12, 2:20, 2:27, 3:19, 3:20, 3:22, 3:25, 4:9, 6:4, 6:28, 6:31, 7:9, 7:18, 7:22, 7:29, 7:36, 9:19, 11:2, 11:28, 12:15, 12:24, 14:36, 14:52, 15:7, 15:15. Two section headings in chapter 3 now match: "The Twelve Appointed · 3:13–19" and "A House Divided · 3:20–30". No words of the text changed.
 

@@ -229402,9 +229402,11 @@
       {
        "number": 15,
        "paragraphs": [
-        "Before Pilate · 15:1–15",
+        "Before Pilate · 15:1–5",
         "And immediately — in the early morning — the chief priests hold a consultation with the elders and scribes and the whole council. And binding Jesus they lead him away and hand him over to Pilate. And Pilate asks him: “Are you the King of the Jews?” And he answers him: “You say so.” And the chief priests accuse him of many things. And Pilate asks him again: “Do you have no answer? See how many things they accuse you of.”",
-        "But Jesus makes no further answer — so that Pilate is amazed. BARABBAS Now at the feast he used to release for them one prisoner — whichever one they requested. And there is a man called Barabbas — imprisoned with the rebels who had committed murder in the uprising. And the crowd comes up and begins to ask him to do as he usually did for them. And Pilate answers them: “Do you want me to release for you the King of the Jews?”",
+        "But Jesus makes no further answer — so that Pilate is amazed.",
+        "Barabbas · 15:6–15",
+        "Now at the feast he used to release for them one prisoner — whichever one they requested. And there is a man called Barabbas — imprisoned with the rebels who had committed murder in the uprising. And the crowd comes up and begins to ask him to do as he usually did for them. And Pilate answers them: “Do you want me to release for you the King of the Jews?”",
         "For he knows that the chief priests have handed him over out of envy. But the chief priests stir up the crowd to have him release Barabbas for them instead. And Pilate again answers and says to them: “Then what shall I do with the man you call the King of the Jews?” And they cry out again: “Crucify him!” And Pilate says to them: “Why — what evil has he done?” But they cry out all the more: “Crucify him!” And Pilate — wishing to satisfy the crowd — releases Barabbas for them. And having flogged Jesus he hands him over to be crucified.",
         "The Soldiers Mock Jesus · 15:16–20",
         "And the soldiers lead him away inside the palace — that is, the praetorium — and they call together the whole cohort. And they dress him in purple and weave a crown of thorns and put it on him. And they begin to salute him: “Hail, King of the Jews!” And they strike his head with a reed and spit on him and kneel down in homage to him. And when they have mocked him, they strip him of the purple and put his own clothes on him. And they lead him out to crucify him.",
@@ -229423,6 +229425,8 @@
        "kinds": [
         "heading",
         "prose",
+        "prose",
+        "heading",
         "prose",
         "prose",
         "heading",
@@ -229466,212 +229470,212 @@
          5
         ],
         [
-         2,
-         62,
+         4,
+         0,
          6
         ],
         [
-         2,
-         161,
+         4,
+         90,
          7
         ],
         [
-         2,
-         267,
+         4,
+         196,
          8
         ],
         [
-         2,
-         346,
+         4,
+         275,
          9
         ],
         [
-         3,
+         5,
          0,
          10
         ],
         [
-         3,
+         5,
          70,
          11
         ],
         [
-         3,
+         5,
          157,
          12
         ],
         [
-         3,
+         5,
          267,
          13
         ],
         [
-         3,
+         5,
          306,
          14
         ],
         [
-         3,
+         5,
          408,
          15
         ],
         [
-         5,
+         7,
          0,
          16
         ],
         [
-         5,
+         7,
          118,
          17
         ],
         [
-         5,
+         7,
          194,
          18
         ],
         [
-         5,
+         7,
          250,
          19
         ],
         [
-         5,
+         7,
          336,
          20
         ],
         [
-         7,
+         9,
          0,
          21
         ],
         [
-         7,
+         9,
          130,
          22
         ],
         [
-         7,
+         9,
          216,
          23
         ],
         [
-         7,
+         9,
          284,
          24
         ],
         [
-         7,
+         9,
          396,
          25
         ],
         [
-         8,
+         10,
          0,
          26
         ],
         [
-         8,
+         10,
          75,
          27
         ],
         [
-         8,
+         10,
          153,
          28
         ],
         [
-         8,
+         10,
          233,
          29
         ],
         [
-         8,
+         10,
          377,
          30
         ],
         [
-         8,
+         10,
          422,
          31
         ],
         [
-         9,
+         11,
          0,
          32
         ],
         [
-         11,
+         13,
          0,
          33
         ],
         [
-         11,
+         13,
          88,
          34
         ],
         [
-         11,
+         13,
          236,
          35
         ],
         [
-         12,
+         14,
          0,
          36
         ],
         [
-         12,
+         14,
          171,
          37
         ],
         [
-         12,
+         14,
          222,
          38
         ],
         [
-         12,
+         14,
          289,
          39
         ],
         [
-         12,
+         14,
          419,
          40
         ],
         [
-         13,
+         15,
          0,
          41
         ],
         [
-         15,
+         17,
          0,
          42
         ],
         [
-         15,
+         17,
          102,
          43
         ],
         [
-         15,
+         17,
          270,
          44
         ],
         [
-         16,
+         18,
          0,
          45
         ],
         [
-         16,
+         18,
          74,
          46
         ],
         [
-         16,
+         18,
          261,
          47
         ]
