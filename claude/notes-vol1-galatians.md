@@ -46,7 +46,7 @@
 - **Good swaps if Pop wants one:** 4:3 (the *stoicheia*, "elemental powers"), 4:24 (*allēgoreō*, the Bible's only "allegory"), 6:16 ("the Israel of God"), 1:18 (fifteen days with Cephas).
 
 ## Flags for Pop
-**One question: Galatians 1:2 has no "to the churches of Galatia."** The Fireside reads "and all the brothers and sisters with me:" and goes straight to "Grace to you." Every Greek copy and the KJV have the address. Restoring it would change the Bible text, so it waits for Pop. No other text wording changed.
+**Galatians 1:2 restored (Pop said yes, Dec 4).** The Fireside had lost "to the churches of Galatia," which every Greek copy and the KJV have. The line now reads "and all the brothers and sisters with me, to the churches of Galatia:". No other text wording changed.
 
 **Markers moved (3):** 1:7 (now at "which is not really a gospel at all"), 2:21 ("I do not set aside the grace of God") and 5:23 ("gentleness, self-control"). No words of the text changed.
 
