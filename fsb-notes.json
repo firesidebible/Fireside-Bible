@@ -1756,10 +1756,16 @@
    ],
    "notes": [
     {
+     "v": "1:1",
+     "original": "kai Sōsthenēs ho adelphos",
+     "rendering": "and from Sosthenes our brother",
+     "why": "Acts names a Sosthenes as leader of the synagogue at Corinth, beaten in front of Gallio’s court (Acts 18:17). If this is the same man, he had come over to the Messiah, like Crispus before him (Acts 18:8). The name was common; nobody can be sure."
+    },
+    {
      "v": "1:18",
      "original": "logos tou staurou / mōria / dynamis — the word of the cross / folly / power",
      "rendering": "The word of the cross sounds like foolishness to people who are on their way to ruin. But to us, the ones being rescued",
-     "why": "Logos tou staurou — the word of/about the cross — is a phrase Paul coins here; it appears nowhere before this letter. The cross was not a symbol but an execution method for the lowest social classes: slaves and criminals. That the gospel consists in the announcement of a crucified person was, in Corinthian terms, absurd. Mōria (folly, stupidity — from mōros, the root of English ‘moron’) is the word Paul applies to what the perishing hear. Dynamis theou (power of God) is what the being-saved hear in the same word. The contrast is absolute, and it is unresolvable from within the framework of conventional wisdom."
+     "why": "Logos tou staurou — the word of/about the cross — is a phrase Paul coins here; it appears in no surviving text before this letter. The cross was not a symbol but an execution method for the lowest social classes: slaves and criminals. That the gospel consists in the announcement of a crucified person was, in Corinthian terms, absurd. Mōria (folly, stupidity — from mōros, the root of English ‘moron’) is the word Paul applies to what the perishing hear. Dynamis theou (power of God) is what the being-saved hear in the same word. The contrast is absolute, and it is unresolvable from within the framework of conventional wisdom."
     },
     {
      "v": "1:22–24",
@@ -1780,6 +1786,12 @@
     "Chapter 2 is Paul’s most sustained reflection on epistemology: how do you know something that is beyond the reach of ordinary knowing? The answer is pneumatic — through the Spirit, which alone searches the depths of God. The chapter moves from Paul’s own deliberately weak manner of preaching (the deliberate irony: the preacher of the word of the cross arrives looking like a very poor demonstration of wisdom) to the hidden wisdom prepared before the ages, and closes with the most startling claim: we have the mind of Christ."
    ],
    "notes": [
+    {
+     "v": "2:1",
+     "original": "to mystērion tou theou",
+     "rendering": "to announce God’s mystery to you",
+     "why": "P46 and the first hand of Sinaiticus read mystērion, “mystery”; Vaticanus and most later copies read martyrion, “testimony,” as in the KJV: “declaring unto you the testimony of God.” NA28 prints “mystery,” which Paul takes up a few lines on: “God’s wisdom, wisdom wrapped in mystery” (v.7)."
+    },
     {
      "v": "2:2",
      "original": "Iēsoun Christon kai touton estaurōmenon — Jesus Christ and him crucified (perfect passive participle)",
@@ -1809,7 +1821,7 @@
      "v": "3:9",
      "original": "theou geōrgion, theou oikodomē este — God’s field, God’s building you are",
      "rendering": "We work side by side for God. And you? You are God’s field, being planted. God’s building, going up.",
-     "why": "Two metaphors in rapid succession, both preceded by the genitive theou (of God / God’s). Geōrgion (field, cultivated land — from geōrgos, farmer, from gē, earth + ergon, work) picks up the planting/watering imagery of vv.6–8. Oikodomē (building, construction — from oikos, house + domeō, to build) launches the construction metaphor that will dominate vv.10–17. The juxtaposition is deliberate: two entirely different images for the same community, both insisting on divine ownership. The Corinthians are not Paul’s or Apollos’s field or building; they are God’s."
+     "why": "Two metaphors in rapid succession, both preceded by the genitive theou (of God / God’s). Geōrgion (field, cultivated land — from geōrgos, farmer, from gē, earth + ergon, work) picks up the planting/watering imagery of vv.6–8. Oikodomē (building, construction — from oikos, house + demō, to build) launches the construction metaphor that will dominate vv.10–17. The juxtaposition is deliberate: two entirely different images for the same community, both insisting on divine ownership. The Corinthians are not Paul’s or Apollos’s field or building; they are God’s."
     },
     {
      "v": "3:11",
@@ -1846,7 +1858,7 @@
      "v": "4:13",
      "original": "peripsēma / perikatharmata — refuse / offscouring",
      "rendering": "When they slander us, we answer gently. We’ve become the world’s sweepings, the filth scraped off everything and thrown away. That’s what we are",
-     "why": "Two nearly synonymous words piled together for rhetorical force. Perikatharmata (offscouring, refuse — from kathaírō, to cleanse) referred to the ritual filth that was scraped off during a purification, or — in some ancient cities — to the outcast person sacrificed to cleanse the city in time of disaster. Peripsēma (rubbish, scrapings — from psaō, to rub) similarly means the waste scraped off something clean. Paul applies both words to the apostles without qualification. This is the rhetorical climax of the irony launched in v.8: the Corinthians reign; the apostles are the city’s ritual garbage."
+     "why": "Two nearly synonymous words piled together for rhetorical force. Perikatharmata (offscouring, refuse — from kathairō, to cleanse) referred to the ritual filth that was scraped off during a purification, or — in some ancient cities — to the outcast person sacrificed to cleanse the city in time of disaster. Peripsēma (rubbish, scrapings — from psaō, to rub) similarly means the waste scraped off something clean. Paul applies both words to the apostles without qualification. This is the rhetorical climax of the irony launched in v.8: the Corinthians reign; the apostles are the city’s ritual garbage."
     }
    ]
   },
@@ -1866,6 +1878,12 @@
      "original": "to pascha hēmōn etythē Christos — our Passover has been sacrificed — Christ",
      "rendering": "Our Passover has been slaughtered, and he is the Messiah",
      "why": "The word order in Greek is significant: to pascha hēmōn etythē — our Passover has been sacrificed — and then Christos as the identifier. Pascha (Passover — from the Hebrew pesach) refers to both the festival and the Passover lamb; the verb etythē (was sacrificed, was slaughtered — from thyō, to sacrifice) is used of sacrificial animals. Paul does not develop this comparison at length; he states it as established fact. The implication for the metaphor: the old leaven must be purged because Passover has already happened. The community is not working toward purity; they are living in the aftermath of the sacrifice."
+    },
+    {
+     "v": "5:9",
+     "original": "egrapsa hymin en tē epistolē",
+     "rendering": "Back in my earlier letter, I told you",
+     "why": "Paul had written to Corinth before, and that letter is lost. They wrote back, and from 7:1 he answers point by point, opening each topic with peri de, “now, about” (7:1, 25; 8:1; 12:1; 16:1, 12). The tearful letter of 2 Corinthians 2:4 may be lost too."
     },
     {
      "v": "5:12–13",
@@ -1897,6 +1915,12 @@
      "original": "naos tou hagiou pneumatos / ēgorasthēte timēs — temple of the Holy Spirit / bought with a price",
      "rendering": "your body is a temple, an inner sanctuary, of the Holy Spirit who lives in you...You were bought, and the price was paid in full",
      "why": "The temple imagery reappears from 3:16, but now it is individual: each body (sōma — the concrete physical person, not the spiritual soul) is a naos (inner sanctuary) of the Holy Spirit. The ēgorasthēte timēs — you were bought with a price — is commercial/redemption language: agorazō (to purchase, to buy in the marketplace — from agora, marketplace) plus timē (price, honor, value). The body belongs to God not by creation only but by purchase — the cross is the price. The command that follows is therefore not ethical advice but a statement of ownership: glorify God in the body that is his."
+    },
+    {
+     "v": "6:20",
+     "original": "doxasate dē ton theon en tō sōmati hymōn",
+     "rendering": "So use your body to give God glory.",
+     "why": "The KJV goes on: “and in your spirit, which are God’s.” The words are missing from P46, Sinaiticus, Vaticanus and Alexandrinus and came in with later copies, perhaps to round the command out. Paul’s point is the body itself, bought and owned. The Fireside ends with the body."
     }
    ]
   },
@@ -1921,7 +1945,7 @@
      "v": "7:31",
      "original": "paragon to schēma tou kosmou toutou — the present form of this world is passing away",
      "rendering": "The shape this world wears right now is already slipping away",
-     "why": "Schēma (form, outward shape, the visible configuration of something — from schēmatizō, to form, to fashion) is the word Paul uses for the external arrangement of the world as it currently presents itself. It is not the world’s substance (ousia) that is passing but its shape, its present configuration. Parago (to pass by, to be in the act of passing — present tense) describes an ongoing movement: the world is right now in the process of its form dissolving. This eschatological pressure shapes everything Paul says about social arrangements: they are provisional, not because they are unimportant, but because everything is being reconfigured."
+     "why": "Schēma (form, outward shape, the visible configuration of something — from schēmatizō, to form, to fashion) is the word Paul uses for the external arrangement of the world as it currently presents itself. It is not the world’s substance (ousia) that is passing but its shape, its present configuration. Paragō (to pass by, to be in the act of passing — present tense) describes an ongoing movement: the world is right now in the process of its form dissolving. This eschatological pressure shapes everything Paul says about social arrangements: they are provisional, not because they are unimportant, but because everything is being reconfigured."
     }
    ]
   },
@@ -1932,15 +1956,15 @@
    "notes": [
     {
      "v": "8:1",
-     "original": "gnōsis physioī, agapē oikodomei — knowledge puffs up, love builds up",
+     "original": "gnōsis physioi, agapē oikodomei — knowledge puffs up, love builds up",
      "rendering": "knowledge puffs a person up like a bellows. Love builds a person up like a house",
-     "why": "Physioo (to puff up, to inflate — from physa, bellows, air) is Paul’s word for Corinthian arrogance; it appears six times in this letter and nowhere else in Paul’s letters. Oikodomeō (to build up — from oikos, house + demeō, to build) is Paul’s standard word for what the community needs: edification, construction. The contrast is architectural: knowledge inflates (makes something look bigger without substance); love builds (adds real structure). The same contrast drives the entire gifts discussion in chapters 12–14: tongues (impressive, spectacular) vs. prophecy (comprehensible, building up the church)."
+     "why": "Physioo (to puff up, to inflate — from physa, bellows, air) is Paul’s word for Corinthian arrogance; it appears six times in this letter and only once more in Paul’s letters (Colossians 2:18). Oikodomeō (to build up — from oikos, house + demō, to build) is Paul’s standard word for what the community needs: edification, construction. The contrast is architectural: knowledge inflates (makes something look bigger without substance); love builds (adds real structure). The same contrast drives the entire gifts discussion in chapters 12–14: tongues (impressive, spectacular) vs. prophecy (comprehensible, building up the church)."
     },
     {
      "v": "8:6",
      "original": "heis theos ho patēr… kai heis kyrios Iēsous Christos — one God the Father… and one Lord Jesus Christ",
      "rendering": "But we have one God, the Father: everything is from him, and we are for him. And we have one Lord, Jesus the Messiah: everything is through him",
-     "why": "This is often identified as an early christological formula, possibly pre-Pauline, that Paul cites and applies to the idol-food question. It takes the Shema of Deuteronomy 6:4 (‘Hear O Israel, the Lord our God, the Lord is one’) and distributes it between God and Christ: God (the Father) is the source (ex hou — from whom); Christ (the Lord) is the agent (di’ hou — through whom). Both prepositions appear twice — for creation and for the community’s existence: all things came through Christ; we exist through Christ. The Shema is not replaced but reread through a binitarian lens."
+     "why": "This is often identified as an early christological formula, possibly pre-Pauline, that Paul cites and applies to the idol-food question. It takes the Shema of Deuteronomy 6:4 (‘Hear O Israel, the Lord our God, the Lord is one’) and distributes it between God and Christ: God (the Father) is the source (ex hou — from whom); Christ (the Lord) is the agent (di’ hou — through whom). Each clause names all things first and then the community: all things are from the Father and we are for him; all things came through Christ and we exist through him. The Shema is not replaced but reread through a binitarian lens."
     },
     {
      "v": "8:11",
@@ -1959,13 +1983,13 @@
      "v": "9:16",
      "original": "anankē gar moi epikeitai — compulsion lies upon me / is laid upon me",
      "rendering": "The weight of it is pressed down on me. Woe is me if I don’t tell the good news",
-     "why": "Anankē (compulsion, necessity — from the verb anankaiō, to constrain) is used throughout Greek literature for the irresistible force that overrides individual will: fate, cosmic necessity, divine constraint. Paul borrows the term but reframes it: the compulsion is not cosmic fate but the divine commission, the woe (ouai — the prophetic cry of lament) that would attend his failure to preach. Epikeitai (lies upon, is laid upon — from epikeimi, to lie upon / press upon) makes the compulsion physical, felt as a weight. The paradox of freedom (v.1) and compulsion (v.16) is the paradox of Paul’s vocation: freely enslaved to a commission he did not choose."
+     "why": "Anankē (compulsion, necessity — related to the verb anankazō, to compel) is used throughout Greek literature for the irresistible force that overrides individual will: fate, cosmic necessity, divine constraint. Paul borrows the term but reframes it: the compulsion is not cosmic fate but the divine commission, the woe (ouai — the prophetic cry of lament) that would attend his failure to preach. Epikeitai (lies upon, is laid upon — from epikeimi, to lie upon / press upon) makes the compulsion physical, felt as a weight. The paradox of freedom (v.1) and compulsion (v.16) is the paradox of Paul’s vocation: freely enslaved to a commission he did not choose."
     },
     {
      "v": "9:19•",
      "original": "eleutheros… edoulōsa emauton — free… I enslaved myself",
      "rendering": "No one owns me. And still I have put on the slave’s collar for everyone, so I can win more of them.",
-     "why": "Eleutheros (free — the key Corinthian value word) is claimed and then immediately surrendered: Paul is free from all (pasīn) and has enslaved himself (edoulōsa — aorist of douloō, to enslave, to make a slave) to all. The self-enslavement is voluntary and strategic: hina tous pleionas kerdēsō (so that I might win more). Kerdainō (to gain, to win — commercial and athletic language for acquisition) frames the missionary enterprise as an economy of gain in which Paul consistently spends himself. The five groups that follow (Jews, Law-observers, outside-Law, weak, all people) are not compromises but contextual embodiments of the same self-giving logic."
+     "why": "Eleutheros (free — the key Corinthian value word) is claimed and then immediately surrendered: Paul is free from all (ek pantōn) and has enslaved himself to all (pasin; edoulōsa — aorist of douloō, to enslave, to make a slave). The self-enslavement is voluntary and strategic: hina tous pleionas kerdēsō (so that I might win more). Kerdainō (to gain, to win — commercial and athletic language for acquisition) frames the missionary enterprise as an economy of gain in which Paul consistently spends himself. The five groups that follow (Jews, Law-observers, outside-Law, weak, all people) are not compromises but contextual embodiments of the same self-giving logic."
     },
     {
      "v": "9:27",
@@ -1985,6 +2009,12 @@
      "original": "hē petra de ēn ho Christos — and the Rock was Christ",
      "rendering": "They drank from a spiritual rock that followed them on the road, and the rock was the Messiah",
      "why": "The identification of the wilderness rock with Christ is one of Paul’s most striking typological moves. The Targum traditions identified the rock of Exodus 17 and Numbers 20 as following Israel through the wilderness — Paul knows this tradition and makes an identification the Targums do not: the following rock was Christ. The verb is ēn (was, past tense of eimi) — not ‘represented’ or ‘symbolized’ but simply was. This does not necessarily mean Paul is making a pre-existence claim in isolation, but the verse has always been read in that direction, and fits with his other uses of kyrios (Lord) as a title that encompasses Christ’s cosmic role."
+    },
+    {
+     "v": "10:9",
+     "original": "mēde ekpeirazōmen ton Christon",
+     "rendering": "Let’s not put the Messiah to the test",
+     "why": "P46 and most copies read Christon, “the Messiah”; Sinaiticus and Vaticanus read kyrion, “the Lord,” and Alexandrinus “God.” NA28 and the KJV print “Christ.” Paul has just said the rock in the wilderness was the Messiah (v.4); now Israel tested him too, and the snakes came (Num 21:5–6)."
     },
     {
      "v": "10:16",
@@ -2013,7 +2043,7 @@
     },
     {
      "v": "11:23",
-     "original": "paredidon — was betraying / handed over",
+     "original": "paredideto — was betraying / handed over",
      "rendering": "Here is what I received from the Lord and handed over to you: on the night the Lord Jesus was handed over",
      "why": "Paradidomi (to hand over, to betray, to transmit — the same verb throughout the passion narratives and in Paul’s transmission language of v.23a: ‘I received… I handed on’) is deliberately doubled here. Paul uses it both for the betrayal of Jesus (by Judas, or by human sinfulness generally — the passive ‘was handed over’ may carry divine passive overtones, as in Romans 8:32 ‘God did not spare his own Son but handed him over for us all’) and for the liturgical handing-on of tradition. The night of betrayal is the night the tradition was instituted: the surrender and the gift are simultaneous."
     },
@@ -2022,6 +2052,12 @@
      "original": "anamnēsin / diathēkē — remembrance / covenant",
      "rendering": "Do this in remembrance of me...This cup is the new covenant in my blood",
      "why": "Anamnēsis (remembrance, memorial — from anamimnēskō, to call again to mind) is not merely cognitive recall but the liturgical making-present of a past event. In the LXX, anamnēsis is used for the Passover memorial, in which the Exodus is not merely remembered but re-enacted and re-inhabited. The Lord’s Supper is the Passover of the new covenant. Diathēkē (covenant — the word translating Hebrew berith in the LXX) with the adjective kainē (new) echoes Jeremiah 31:31–34 (the new covenant written on hearts). The cup is the new covenant ‘in my blood’ — en tō emō haimati — identifying the blood of the cross as the covenant-sealing sacrifice."
+    },
+    {
+     "v": "11:24",
+     "original": "to sōma to hyper hymōn",
+     "rendering": "This is my body. It is for you.",
+     "why": "The KJV reads “Take, eat: this is my body, which is broken for you.” P46, Sinaiticus, Alexandrinus and Vaticanus have neither “Take, eat” nor “broken”; later copies supplied them, and Codex Bezae “crushed.” John says not one of his bones was broken (John 19:36)."
     }
    ]
   },
@@ -2043,6 +2079,12 @@
      "why": "Phanerōsis (manifestation, making-visible — from phaneroō, to make manifest) is the umbrella term for all the gifts: each is a making-visible of the Spirit’s presence and action. Pros to sympheron (for the common good, toward what is advantageous for all — from symphero, to bring together, to be profitable) establishes the purpose-criterion for every gift. A gift that does not contribute to the common good is not functioning as a spiritual gift, regardless of how spectacular it appears. This criterion drives Paul’s evaluation of tongues vs. prophecy in chapter 14."
     },
     {
+     "v": "12:10",
+     "original": "genē glōssōn",
+     "rendering": "all sorts of languages",
+     "why": "Glōssa means both the tongue in the mouth and a language; the KJV has “divers kinds of tongues.” For the gift, the Fireside reads “languages” through chapters 12–14, as at Pentecost (Acts 2:4–11), and Paul speaks of “the languages of heaven’s messengers” (13:1). Isaiah’s line keeps “tongues” (14:21)."
+    },
+    {
      "v": "12:26",
      "original": "eite paschei hen melos / eite doxazetai hen melos — if one member suffers / if one member is honored",
      "rendering": "When one part suffers, the whole body suffers along with it. When one part is honored, the whole body is glad along with it.",
@@ -2059,7 +2101,13 @@
      "v": "13:1–3",
      "original": "agapē — love (not erōs / philia / storgē)",
      "rendering": "I could speak every language there is, human languages and the languages of heaven’s messengers. But if I don’t have love",
-     "why": "Agapē (the word Paul uses throughout, and the word that appears in the LXX for the covenant-love of God) is not one Greek word for love among equals. The four Greek words for love — erōs (passionate/romantic), philia (friendship/affection), storgē (family love), agapē (committed, self-giving love often associated with covenant) — overlap but are not synonymous. Paul’s choice of agapē is not arbitrary: it is the word the LXX uses for YHWH’s covenant love (hesed) for Israel, and the word Jesus uses in the commandments (‘love your neighbor as yourself’). The chapter is not defining a sentiment but a covenantal disposition."
+     "why": "Agapē (the word Paul uses throughout, and the LXX’s usual word for love, God’s love included) is not one Greek word for love among equals. The four Greek words for love — erōs (passionate/romantic), philia (friendship/affection), storgē (family love), agapē (committed, self-giving love often associated with covenant) — overlap but are not synonymous. Paul’s choice of agapē is not arbitrary: the LXX uses agapaō for YHWH’s love for Israel (Deuteronomy 7:8), though it usually renders hesed with eleos, mercy; and it is the word Jesus uses in the commandments (‘love your neighbor as yourself’). The chapter is not defining a sentiment but a covenantal disposition."
+    },
+    {
+     "v": "13:3",
+     "original": "hina kauchēsōmai",
+     "rendering": "so I’d have something to boast about",
+     "why": "The KJV reads “though I give my body to be burned.” The Greek words differ by one letter: kauchēsōmai, “boast,” in P46, Sinaiticus, Alexandrinus and Vaticanus; kauthēsomai, “be burned,” in most later copies and the Latin. NA28 and the Fireside read “boast.”"
     },
     {
      "v": "13:4–7",
@@ -2071,7 +2119,7 @@
      "v": "13:12",
      "original": "blepomen arti di’ esoptrou en ainigmati / tote de prosōpon pros prosōpon — we see now through a mirror in a riddle / then face to face",
      "rendering": "Right now we’re looking into a bronze mirror, and what we see is a riddle. Then we’ll see face to face",
-     "why": "Di’ esoptrou (through a mirror — esoptron from eidon, to see) is a reference to bronze mirrors, which gave an indirect, often distorted reflection rather than direct sight. En ainigmati (in a riddle, in an enigma — ainigma from ainissomai, to speak obscurely) adds the note of indirection: not just unclear sight but indirect communication. The contrast with prosōpon pros prosōpon (face to face — the direct, unveiled encounter) echoes Moses’ face-to-face relation with YHWH in Exodus 33:11 and Numbers 12:8. The fullness of knowing is eschatological: then I shall know fully (tote de epignōsomai — the compound epi- adding the note of thorough, direct knowledge), even as I have already been fully known by God."
+     "why": "Di’ esoptrou (through a mirror — esoptron from the root op-, to see) is a reference to bronze mirrors, which gave an indirect, often distorted reflection rather than direct sight. En ainigmati (in a riddle, in an enigma — ainigma from ainissomai, to speak obscurely) adds the note of indirection: not just unclear sight but indirect communication. The contrast with prosōpon pros prosōpon (face to face — the direct, unveiled encounter) echoes Moses’ face-to-face relation with YHWH in Exodus 33:11 and Numbers 12:8. The fullness of knowing is eschatological: then I shall know fully (tote de epignōsomai — the compound epi- adding the note of thorough, direct knowledge), even as I have already been fully known by God."
     }
    ]
   },
@@ -2109,7 +2157,7 @@
      "v": "15:3–5",
      "original": "paredōka… ho kai parelabon — I delivered… what I also received",
      "rendering": "Here is what I handed on to you first and foremost, the same thing I was handed: the Messiah died for our sins, according to the Scriptures",
-     "why": "The formula paradidōmi… paralambanō (to hand on… to receive) is the technical language of tradition transmission in both Jewish (qibbel… masar in the Mishnah) and Hellenistic contexts. Paul places himself in a chain: he received the tradition from others (the Jerusalem apostles, presumably; cf. Galatians 1:18–2:10) and delivers it to the Corinthians unchanged. The content — died / was buried / was raised / appeared — is organized as four verbs in the aorist tense, each followed by an amplifying clause. The formula is widely thought to predate Paul, possibly traceable to the Jerusalem community within a few years of the crucifixion."
+     "why": "The formula paradidōmi… paralambanō (to hand on… to receive) is the technical language of tradition transmission in both Jewish (qibbel… masar in the Mishnah) and Hellenistic contexts. Paul places himself in a chain: he received the tradition from others (the Jerusalem apostles, presumably; cf. Galatians 1:18–2:10) and delivers it to the Corinthians unchanged. The content — died / was buried / was raised / appeared — is organized as four verbs, each followed by an amplifying clause. Three are aorists; the third, egēgertai, is a perfect: he was raised and remains raised. The formula is widely thought to predate Paul, possibly traceable to the Jerusalem community within a few years of the crucifixion."
     },
     {
      "v": "15:20",
@@ -2118,10 +2166,34 @@
      "why": "Aparchē (firstfruits — the first portion of the harvest offered to God, which consecrates and guarantees the rest of the harvest: Leviticus 23, Numbers 28) is Paul’s key word for Christ’s resurrection in relation to the general resurrection. The firstfruits are not separate from the harvest but the first installment of it — the pledge that the rest will follow. Christ’s resurrection is therefore not a unique anomaly but the beginning of an eschatological sequence. Kekoimēmenōn (those who have fallen asleep — perfect passive participle of koimaō, to sleep) is the euphemism for the dead that Paul consistently uses, and that became the standard Christian term (cemetery — koimētērion — sleeping-place)."
     },
     {
+     "v": "15:33",
+     "original": "phtheirousin ēthē chrēsta homiliai kakai",
+     "rendering": "“Bad friends spoil good habits.”",
+     "why": "The line is a verse from Menander’s comedy Thais, a stage proverb by Paul’s day, and the Greek scans as poetry. Paul quotes Greek poets elsewhere too, Aratus at Athens (Acts 17:28) and Epimenides in Titus 1:12. Here the bad company is the people saying the dead don’t rise (v.12)."
+    },
+    {
      "v": "15:44",
      "original": "sōma psychikon / sōma pneumatikon — soulish body / spiritual body",
      "rendering": "It goes down a body alive with natural, soul-level life; it comes up a body alive with the Spirit",
      "why": "The psychikon / pneumatikon contrast (natural/soulish body vs. spiritual body) returns the anthropological distinction of 2:14 to the question of resurrection. Psychikon sōma is not a body made of soul, nor is pneumatikon sōma a body made of spirit: both are bodies (sōma), but animated by different principles. The resurrection body is animated by the divine Spirit rather than by the natural human life-principle (psychē). This is continuity-with-transformation, not replacement: the same body, radically changed in its animating power. The Adam/Christ typology of vv.45–49 elaborates: two Adams, two modes of bodily existence, two orders of humanity."
+    },
+    {
+     "v": "15:45",
+     "original": "egeneto ho prōtos anthrōpos Adam eis psychēn zōsan",
+     "rendering": "“The first man, Adam, became a living creature.”",
+     "why": "Paul quotes Genesis 2:7 in Greek, adding “first” and “Adam.” Psychē, the life of a breathing creature, gives psychikos, which the Fireside renders “soul-level” (2:14; 15:44, 46), so the reader can hear the root. The first Adam received breath; “the last Adam became a life-giving spirit.”"
+    },
+    {
+     "v": "15:49",
+     "original": "phoresomen kai tēn eikona tou epouraniou",
+     "rendering": "we will also wear the likeness of the man of heaven",
+     "why": "Most copies, P46 and Sinaiticus among them, read phoresōmen, “let us wear”; Vaticanus reads phoresomen, “we will wear.” The long and short o sounded alike by then. NA28 and the KJV print the promise, since the chapter teaches rather than urges (compare Rom 5:1)."
+    },
+    {
+     "v": "15:51",
+     "original": "pantes ou koimēthēsometha",
+     "rendering": "Not all of us will sleep. But every one of us will be changed",
+     "why": "Sinaiticus moves the “not”: “We will all sleep, but not all be changed.” The Latin reads, “We will all rise again, but not all be changed.” Most copies gave the KJV’s “We shall not all sleep,” which Handel set in Messiah."
     }
    ]
   },
@@ -2134,7 +2206,7 @@
      "v": "16:9",
      "original": "thyra… megalē kai energēs — a door… great and effective",
      "rendering": "because a wide door has swung open for me, and work is moving through it, and there are plenty of people standing against me.",
-     "why": "The door metaphor for missionary opportunity appears in Paul (2 Corinthians 2:12; Colossians 4:3) and Acts (14:27). Megalē (great, large) and energēs (effective, active, at work — from energeō, the same root as energēmata in 12:6; the word that gives English ‘energy’) describe both the scale and the vitality of the opportunity. The immediate addition — ‘and there are many adversaries’ (antikeimenos polloi) — is not a qualification but an intensification: the door is open precisely in the place of greatest resistance. Paul’s view of mission does not expect open doors to be obstacle-free."
+     "why": "The door metaphor for missionary opportunity appears in Paul (2 Corinthians 2:12; Colossians 4:3) and Acts (14:27). Megalē (great, large) and energēs (effective, active, at work — from energeō, the same root as energēmata in 12:6; the word that gives English ‘energy’) describe both the scale and the vitality of the opportunity. The immediate addition — ‘and there are many adversaries’ (antikeimenoi polloi) — is not a qualification but an intensification: the door is open precisely in the place of greatest resistance. Paul’s view of mission does not expect open doors to be obstacle-free."
     },
     {
      "v": "16:13",
