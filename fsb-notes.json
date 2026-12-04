@@ -7794,10 +7794,16 @@
    ],
    "notes": [
     {
+     "v": "1:14",
+     "original": "en hō echomen tēn apolytrōsin",
+     "rendering": "In the Son we are bought back. Our sins are forgiven.",
+     "why": "The KJV adds “through his blood,” words that stand in the twin verse, Ephesians 1:7. Here almost no Greek copy has them, old or late; the printed Greek behind the KJV likely borrowed them from Ephesians. The Fireside follows the copies."
+    },
+    {
      "v": "1:15",
      "original": "prōtotokos pasēs ktiseōs — firstborn of all creation",
      "rendering": "He is the image of the God no one can see, the firstborn, first in rank over all that is made.",
-     "why": "Prōtotokos — firstborn (prōtos — first; tikto — to bear, to give birth). The word does not mean “first created” but carries the legal and relational weight of the firstborn son in Jewish and Roman culture: the heir, the one with preeminence and authority over the household. In the LXX it is used for Israel as God’s “firstborn” (Exodus 4:22) and for the Davidic king (Psalm 89:27: I will make him the firstborn, the highest of the kings of the earth). Verse 16 makes the logic explicit: since all things were created by and for him, he cannot himself be a creature. He is the one by whom creation exists, not the first in the series."
+     "why": "Prōtotokos — firstborn (prōtos — first; tiktō — to bear, to give birth). The word does not mean “first created” but carries the legal and relational weight of the firstborn son in Jewish and Roman culture: the heir, the one with preeminence and authority over the household. In the LXX it is used for Israel as God’s “firstborn” (Exodus 4:22) and for the Davidic king (Psalm 89:27: I will make him the firstborn, the highest of the kings of the earth). Verse 16 makes the logic explicit: since all things were created by and for him, he cannot himself be a creature. He is the one by whom creation exists, not the first in the series."
     },
     {
      "v": "1:17",
@@ -7807,9 +7813,9 @@
     },
     {
      "v": "1:27",
-     "original": "Christos en hymin hē elpis tēs doxes — Christ in you, the hope of glory",
+     "original": "Christos en hymin hē elpis tēs doxēs — Christ in you, the hope of glory",
      "rendering": "God chose to let them know how rich and glorious this mystery is among the nations: the Messiah in you, the hope of glory.",
-     "why": "The phrase is compact and explosive. The mystery hidden for ages (v.26) resolves into five words. En hymin — in you (plural: in you Gentiles, in the community of believers, not merely in the individual). The indwelling of Christ among and within the Gentile community is itself the mystery: not a doctrine about Christ but the presence of Christ. Elpis tēs doxes — hope of glory: the certain expectation of the full revelation of what is already begun. The glory hidden in the present indwelling will be unveiled when Christ appears (3:4)."
+     "why": "The phrase is compact and explosive. The mystery hidden for ages (v.26) resolves into six words. En hymin — in you (plural: in you Gentiles, in the community of believers, not merely in the individual). The indwelling of Christ among and within the Gentile community is itself the mystery: not a doctrine about Christ but the presence of Christ. Elpis tēs doxēs — hope of glory: the certain expectation of the full revelation of what is already begun. The glory hidden in the present indwelling will be unveiled when Christ appears (3:4)."
     }
    ]
   },
@@ -7834,7 +7840,7 @@
      "v": "2:15",
      "original": "apekdysamenos tas archas kai tas exousias — having stripped the rulers and authorities",
      "rendering": "He stripped the rulers and the authorities of their weapons and made a public show of them",
-     "why": "Apekdysamenos — having stripped off, having disarmed completely (from apekduō — the double prefix apo + ek intensifies the stripping: off and out). The image is of a defeated general stripped of his armor and insignia. The same verb root appears in 3:9 (having stripped off the old self): as Christ stripped the powers, so believers strip the old self. Deigmatisas en parrhēsia — having made a public spectacle with boldness: the triumphal procession (thriambeusas) in which the defeated enemy is paraded through the streets. The cross, which the powers intended as their instrument of triumph, became the stage of their defeat."
+     "why": "Apekdysamenos — having stripped off, having disarmed completely (from apekdyō — the double prefix apo + ek intensifies the stripping: off and out). The image is of a defeated general stripped of his armor and insignia. The same verb root appears in 3:9 (having stripped off the old self): as Christ stripped the powers, so believers strip the old self. Deigmatisas en parrhēsia — having made a public spectacle with boldness: the triumphal procession (thriambeusas) in which the defeated enemy is paraded through the streets. The cross, which the powers intended as their instrument of triumph, became the stage of their defeat."
     }
    ]
   },
@@ -7845,9 +7851,9 @@
    "notes": [
     {
      "v": "3:3",
-     "original": "hē zoē hymōn kekryptāi syn tō Christō en tō theō — your life is hidden with Christ in God",
+     "original": "hē zōē hymōn kekryptai syn tō Christō en tō theō — your life is hidden with Christ in God",
      "rendering": "You died, you see. And your life is hidden away with the Messiah in God, and it stays hidden there, safe.",
-     "why": "Kekryptāi — has been hidden and remains hidden (perfect passive of kryptō — to hide, to conceal). The hiddenness is not secrecy but protection: the believer’s true life is stored where it cannot be touched by the elemental powers or the corruptions of the present age. The phrase syn tō Christō en tō theō layers the union: with Christ, who is himself in God. The believer’s life is nested inside Christ’s life, which is nested inside God. The revelation of this hidden life awaits the appearing of Christ (v.4)."
+     "why": "Kekryptai — has been hidden and remains hidden (perfect passive of kryptō — to hide, to conceal). The hiddenness is not secrecy but protection: the believer’s true life is stored where it cannot be touched by the elemental powers or the corruptions of the present age. The phrase syn tō Christō en tō theō layers the union: with Christ, who is himself in God. The believer’s life is nested inside Christ’s life, which is nested inside God. The revelation of this hidden life awaits the appearing of Christ (v.4)."
     },
     {
      "v": "3:11",
@@ -7859,7 +7865,7 @@
      "v": "3:14",
      "original": "hē agapē ho estin syndesmos tēs teleiotētos — love which is the bond of completeness",
      "rendering": "And over all of these, put on love. Love is the belt that ties the whole outfit together and makes it complete.",
-     "why": "Syndesmos — bond, ligament, that which binds together (syndeō — to bind together; the same root as the joints and ligaments of 2:19 that hold the body together under the Head). Teleiotētos — of completeness, of perfection, of maturity (teleoō — to complete, to bring to its end or goal; not moral perfectionism but the wholeness of what is fully developed). Love is not one virtue among the others on the list but the binding agent that makes the whole wardrobe cohere as a single outfit. Without it the individual virtues remain separate articles."
+     "why": "Syndesmos — bond, ligament, that which binds together (syndeō — to bind together; the same root as the joints and ligaments of 2:19 that hold the body together under the Head). Teleiotētos — of completeness, of perfection, of maturity (teleioō — to complete, to bring to its end or goal; not moral perfectionism but the wholeness of what is fully developed). Love is not one virtue among the others on the list but the binding agent that makes the whole wardrobe cohere as a single outfit. Without it the individual virtues remain separate articles."
     }
    ]
   },
@@ -7872,7 +7878,13 @@
      "v": "4:6",
      "original": "ho logos hymōn pantote en chariti, halati ērtymenos — your speech always in grace, seasoned with salt",
      "rendering": "When you talk, let grace be in it every time, with a pinch of salt for flavor",
-     "why": "Halati ērtymenos — seasoned with salt (halas — salt; artuō — to season, to make savory). Salt in the ancient world flavored, preserved, and purified. Speech seasoned with salt is not merely polite but substantive, preserving, worth keeping. The phrase eidenai pōs dei hymas heni hekastō apokrinesthai — to know how to answer each person — implies that gracious, salted speech is not formulaic but responsive: it reads the person and the situation. The Colossian Christians face “outsiders” (v.5) whose questions about the faith deserve answers that are both winsome and true."
+     "why": "Halati ērtymenos — seasoned with salt (halas — salt; artyō — to season, to make savory). Salt in the ancient world flavored, preserved, and purified. Speech seasoned with salt is not merely polite but substantive, preserving, worth keeping. The phrase eidenai pōs dei hymas heni hekastō apokrinesthai — to know how to answer each person — implies that gracious, salted speech is not formulaic but responsive: it reads the person and the situation. The Colossian Christians face “outsiders” (v.5) whose questions about the faith deserve answers that are both winsome and true."
+    },
+    {
+     "v": "4:15",
+     "original": "Nymphan kai tēn kat’ oikon autēs ekklēsian",
+     "rendering": "Nympha, and the church that meets in her house.",
+     "why": "The Greek name could be a woman’s, Nympha, or a man’s, Nymphas; the pronoun decides it. Vaticanus reads “her house”; most later copies read “his” or “their,” and the KJV has “Nymphas, and the church which is in his house.” NA28 prints “her,” as the Fireside does."
     },
     {
      "v": "4:16",
@@ -7884,7 +7896,7 @@
      "v": "4:17",
      "original": "tēn diakonian hēn parelabes en kyriō — the ministry you received in the Lord",
      "rendering": "Look after the service you received in the Lord, and see it through",
-     "why": "Diakonian — ministry, service (from diakoneō — to serve, to wait at table; the root of our word deacon). Parelabes — you received (the aorist of paralambanō — to receive, to take alongside; the same verb used in 2:6 for receiving Christ Jesus the Lord, and consistently in Paul for receiving apostolic tradition). Archippus is otherwise unknown to us. Whether his ministry was one he had neglected, one he was tempted to abandon under pressure, or one he had not yet fully entered into cannot be determined. The terseness of the command — one sentence, no explanation — suggests the Colossians knew exactly what it meant."
+     "why": "Diakonian — ministry, service (from diakoneō — to serve, to wait at table; the root of our word deacon). Parelabes — you received (the aorist of paralambanō — to receive, to take alongside; the same verb used in 2:6 for receiving Christ Jesus the Lord, and consistently in Paul for receiving apostolic tradition). Archippus is named only once more, in Philemon 2, “who soldiers beside us.” Whether his ministry was one he had neglected, one he was tempted to abandon under pressure, or one he had not yet fully entered into cannot be determined. The terseness of the command — one sentence, no explanation — suggests the Colossians knew exactly what it meant."
     }
    ]
   }
