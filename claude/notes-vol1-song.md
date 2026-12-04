@@ -56,7 +56,7 @@
 
 **Verse markers:** none moved. The line check at threshold 1 gave one flag (7:7, "clusters", which is the Hebrew), and `bcheck.py` and `bcheck23.py` found nothing; pass 3 was read in full. Speaker labels sit before the marker of the verse they introduce, as the voice doc set.
 
-**No text wording changed. One question for Pop, about speaker labels:** the voice doc flagged two labels that disagree with the Hebrew and left them for Pop. At 6:4–10 there is no new label, so the man's praise of her ("You are beautiful, my love") reads as the woman's; it suggests "The Man →" at 6:4. At 8:5b–7 the label is "The Friends", but "Under the apple tree I woke you" and "Set me as a seal on your heart" speak to him in the woman's voice; it suggests "The Woman →" before "Under the apple tree". The 8:6 note is written so that it doesn't depend on who speaks.
+**No text wording changed. Two speaker labels added, on Pop's word (Dec 4):** the voice doc flagged two places where the labels disagreed with the Hebrew. "The Man →" now stands at 6:4, so his praise of her ("My love, your beauty is the beauty of Tirzah") no longer reads as the woman's. "The Woman →" now stands before "Under the apple tree I woke you" (8:5b), so 8:5b–7 ("Set me as a seal on your heart") is hers, not the friends'. The 8:6 note doesn't depend on who speaks.
 
 ## Next
 Pop marks any swaps or cuts. Then Isaiah. With Matthew through the Song done (1,053 notes), about 450–850 remain.

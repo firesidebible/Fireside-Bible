@@ -65,7 +65,7 @@
 - 8:14: "There is a vapor that is done on the earth" (was "an empty breath").
 - 9:9: "all the days of your life of vapor… all your days of vapor" (was "empty-breath life… empty-breath days").
 
-The heading at 4:13–16 already said "The Vapor of Royal Ambition". *Hevel* elsewhere still reads "empty breath" (Prov 13:11; 21:6, and in Deuteronomy, Kings, Job, Psalms and Jeremiah), since Pop asked for Ecclesiastes. The repo notes on Ecclesiastes now quote "vapor".
+The heading at 4:13–16 already said "The Vapor of Royal Ambition". *Hevel* elsewhere still reads "empty breath" (in Deuteronomy, Kings, Job, Psalms and Jeremiah), since Pop asked for Ecclesiastes; on Dec 4 he asked for "vapor" in Prov 13:11 and 21:6 too. The repo notes on Ecclesiastes now quote "vapor".
 
 **New notes in the repo (PR #299):** 1:3, 3:1–8, 8:10, 12:1. The 12:1–7 note on the house of old age now sits at 12:3–7, where the picture begins, so that 12:1 can carry "your Creator". Ecclesiastes now has 31 notes.
 

@@ -123,7 +123,7 @@
 
 **Verse markers:** none moved. The line check at threshold 1 gave two flags, both fine on reading; `bcheck.py` and `bcheck23.py` pass 2 and the lead-in check found nothing; a verse-end punctuation check against the WEB found only punctuation differences. `bcheck23.py` pass 3 was sampled, not read in full.
 
-**No text wording changed in Proverbs.** One small difference, no change made: the voice doc lists 19:24 = 26:15 as kept word for word, but the Fireside has "can't be bothered to lift it back to his mouth" at 19:24 and "too tired to lift it back to his mouth" at 26:15. Pop has said such small variations are fine.
+**One text change, on Pop's word (Dec 4): *hevel* is now "vapor" in Proverbs too,** as in Ecclesiastes: "Wealth made from vapor dwindles away" (13:11) and "Treasures piled up by a lying tongue / are vapor blown away" (21:6). Neither verse has a note. One small difference, no change made: the voice doc lists 19:24 = 26:15 as kept word for word, but the Fireside has "can't be bothered to lift it back to his mouth" at 19:24 and "too tired to lift it back to his mouth" at 26:15. Pop has said such small variations are fine.
 
 **Repo note style:** the notes for chapters 25–31 use academic transliteration (*ʿaṯəqû*, *ḥayil*) and short "why" lines, unlike chapters 1–24. Left as they are.
 
