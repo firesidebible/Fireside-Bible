@@ -121,7 +121,7 @@ Read this together with `claude/print-edition-plan.md` (decisions, specs) and `c
 
    Each book's share is in proportion to its words: about 2.0–2.5 notes per 1,000 words of the book (Vol. 1 is 784,491 words). E.g. 1 Samuel (22,499 words) 45–56, 2 Samuel (18,678) 37–47, 1 Kings (22,410) 45–56, 2 Kings (21,642) 43–54, 1 Chronicles (18,680) 37–47, 2 Chronicles (24,382) 49–61, Ezra (7,185) 14–18, Nehemiah (10,120) 20–25, Esther (5,325, not counting the Greek additions, which carry no notes) 11–13, Job (17,936) 36–45, Psalms (42,607) 85–107, Mark 29–37, Luke 48–61, John 37–47, Acts (23,767) 48–59, Romans (10,092) 20–25, 1 Corinthians (about 9,870) 20–25, 2 Corinthians (about 6,400) 13–16, Galatians (about 3,200) 6–8, Ephesians (about 3,300) 7–8, Philippians (about 2,400) 5–6, Colossians (about 2,100) 4–5, 1 Thessalonians (about 1,950) 4–5, 2 Thessalonians (about 1,150) 2–3, 1 Timothy (about 2,500) 5–6, 2 Timothy (about 1,800) 4, Titus (about 1,000) 2, Philemon (about 480) 1, Hebrews (about 7,500) 14–18, James (about 2,500) 5–6, 1 Peter (about 2,650) 5–6, 2 Peter (about 1,650) 3–4, 1 John (about 2,550) 5–6, 2 John (about 300) 1, 3 John (about 320) 1, Jude (about 690) 1–2, Revelation (about 12,200) 24–29.
 3. **Full Vol. 1 PDF** (**Dec 4: first full test 891 pages; on Pop's choice, rebuilt run-on without the cut-first notes: 798 pages, see "Vol. 1 test PDF" below**) (OT + NT) as a KDP-ready PDF, under 800 pages. **In it, set *Selah* and the psalm and Habakkuk 3 music notes in italics:** the test builds print the asterisks literally. Before it, install static Gelasio Bold/Italic, because bold currently comes out as a Type 3 font. **Before it, also run `bcheck.py` and the head/tail check on every book** (see below), and use the fixed `stamp.py`.
-4. **Vol. 2 (Apocrypha)** with no notes, at 10–10.5 pt. (**Dec 4: test PDF built at 10 on 12 pt, 143 pages; see "Vol. 2 test PDF" below.**)
+4. **Vol. 2 (Apocrypha)** with no notes, at 10–10.5 pt. (**Dec 4: Pop changed Vol. 2 to all 66 books plus the Apocrypha, no notes. At 10 pt that is 1,208 pages, so it can't fit under 828; test PDFs at 8.5 on 9.2 pt (806) and 8 on 9.5 pt (791) wait on his pick. See "Vol. 2 test PDF" below.**)
 5. KDP prep: front matter, title pages, cover specs.
 
 ## Vol. 1 test PDF (Dec 4)
@@ -148,6 +148,15 @@ Output: `FiresideBible-Vol2-test.pdf` in the project files, **143 pages** (685 u
 - `movemk.py` takes an optional fourth item, the paragraph index, for an anchor that repeats in a chapter (2 Macc 11:33 "Farewell.").
 - Section-head refs print without the range, as in Vol. 1 (Sirach's "The Grandson’s Foreword · Prologue" prints as "The Grandson’s Foreword").
 - Open for Pop: 10 or 10.5 pt; with 685 pages spare, whether each book should start on a new page.
+- **Dec 4, later: Pop's change.** "Vol 2 should include the 66 canonical books plus Apocrypha," at 10 pt, under the page limit. Built from `vol2/books_all.json` (the order of `fsb-content.json`: OT, Apocrypha between the Testaments as in the 1611 KJV, NT), no notes, books run on, Tobit and Matthew on new pages. Page counts (MT 800 / MB 720 unless noted):
+  - 10 on 12 pt: **1,208** (OT 824, Apocrypha 143, NT 241). Even the OT alone fills the limit at 10 pt.
+  - 9.5 on 11.5: 1,103. 9 on 10.5: 961.
+  - 8.5 on 9.5 (Vol. 1's setting): 827, no room for front matter; margins MT 760 / MB 660 only save 3.
+  - **8.5 on 9.2 (`SZ=17 LEAD=184`): 806**, 22 spare. `FiresideBible-Vol2-full-8.5pt-806pp.pdf`: OT pp. 1–551, Apocrypha 552–645, NT 646–806.
+  - **8 on 9.5 (`SZ=16 LEAD=190`): 791**, 37 spare. `FiresideBible-Vol2-full-8pt-791pp.pdf`.
+  - 8 on 9.2: 766.
+  Both final builds: all text present (word count against `fsb-content.json`), fonts embedded (Gelasio, FreeSerif for the Hebrew acrostic letters), Vol. 1's verse-number, head and title sizes, `CHA=60`. Build: `vol2/prepall.sh vol2/books_all.json`, then `VOLBOOKS=vol2/books_all.json NEWPAGE=Tobit,Matthew CHA=60 vol2/build.sh TAG 17 184`. `prep.py` now skips notes cleanly when asked for none.
+- **Layout quirk (Vol. 1 too):** where two headings stand together, only the second prints, so Proverbs 26 ("The Fool, the Sluggard, the Troublemaker") and Proverbs 30 ("The Words of Agur") lose their group headings; both have a range ending in 0 (e.g. "26:1–0") in `fsb-content.json`.
 
 ## stamp.py fix (Dec 3): column split on even pages
 `stamp.py` split the two columns at the page's middle (`mid=W/2`). On even pages the mirrored margins shift the text block left, so the right column starts at about 246 pt, left of 252, and a chapter marker at the top of the right column was counted as left-column. Ruth p. 3 read "RUTH 3" on a page of chapter 4. Tested on test builds of Judges and Genesis: the old code got Judges p. 2 and Genesis pp. 6, 7, 12, 13, 22, 23 wrong; the fix gets them right and changes nothing on odd pages. **Earlier sample PDFs have a few wrong even-page heads.** In `stamp.py` (`claude/print-build-v2.md`), replace
