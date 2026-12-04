@@ -4418,16 +4418,22 @@
      "why": "The root para-kaleo (to call alongside, to summon to one’s side — from para, beside + kaleo, to call) appears ten times in vv.3–7. The same root generates parakletos (Advocate, Helper) in John’s Gospel. Paraklesis is not merely emotional soothing: it is the active, purposeful coming-alongside of a person in distress. The theology of the passage is hydraulic: God’s comfort does not merely fill Paul but overflows through him to others. The capacity to comfort others is proportional to the depth of one’s own experience of affliction and comfort — a principle that undergirds the entire letter’s theology of weakness."
     },
     {
-     "v": "1:22",
-     "original": "arrabon tou pneumatos — the pledge / deposit / down-payment of the Spirit",
-     "rendering": "He stamped us with his seal, and he paid the first installment into our hearts: the Spirit, the down payment that guarantees the rest.",
-     "why": "Arrabon (pledge, earnest-money, down-payment — a loanword from Hebrew eravon through Phoenician trade language) was a commercial term for the first installment of a purchase price that secured the deal and guaranteed delivery of the rest. Paul uses it three times (here; 5:5; Ephesians 1:14) for the Spirit’s presence in believers as the first installment of eschatological inheritance — a deposit guaranteeing the full payment still to come. The Spirit is not all that God will give; the Spirit is the legally binding guarantee that the rest is coming."
+     "v": "1:12",
+     "original": "en hagiotēti kai eilikrineia tou theou",
+     "rendering": "in God’s holiness and in a sincerity that comes from him",
+     "why": "P46, Alexandrinus and Vaticanus read hagiotēti, “holiness”; most later copies read haplotēti, “simplicity,” and the KJV follows them: “in simplicity and godly sincerity.” In Greek the two words differ by a few letters. NA28 prints “holiness,” and so does the Fireside."
     },
     {
      "v": "1:20",
      "original": "hosai epangeliai theou, en auto to nai — as many promises of God, in him the Yes",
      "rendering": "Count up every promise God ever made. In him every one of them is Yes. So through him, too, we say our Amen",
      "why": "The construction is absolute: hosai (as many as, all) + epangeliai (promises) + to nai (the Yes). Every OT promise — to Abraham, to David, through the prophets — finds its affirmation in Christ. The Amen that follows (di’ autou to Amen — through him the Amen) picks up the liturgical formula: the congregation’s Amen to the prayers said in Christ’s name is the human echo of the divine Yes. Paul’s defense of his own consistency is grounded in the consistency of God: the God whose Yes in Christ is absolute does not work through an ambassador who speaks out of both sides."
+    },
+    {
+     "v": "1:22",
+     "original": "arrabon tou pneumatos — the pledge / deposit / down-payment of the Spirit",
+     "rendering": "He stamped us with his seal, and he paid the first installment into our hearts: the Spirit, the down payment that guarantees the rest.",
+     "why": "Arrabon (pledge, earnest-money, down-payment — a loanword from Hebrew eravon through Phoenician trade language) was a commercial term for the first installment of a purchase price that secured the deal and guaranteed delivery of the rest. Paul uses it three times (here; 5:5; Ephesians 1:14) for the Spirit’s presence in believers as the first installment of eschatological inheritance — a deposit guaranteeing the full payment still to come. The Spirit is not all that God will give; the Spirit is the legally binding guarantee that the rest is coming."
     }
    ]
   },
@@ -4469,9 +4475,9 @@
     },
     {
      "v": "3:13–14",
-     "original": "kalymma / anakryptomenon / en Christo katargeitai — veil / unlifted / is taken away in Christ",
+     "original": "kalymma / mē anakalyptomenon / en Christo katargeitai — veil / unlifted / is taken away in Christ",
      "rendering": "the same veil hangs there. No one pulls it back, because it’s in the Messiah that it is done away with",
-     "why": "In Exodus 34:29–35, Moses veils his face after descending from Sinai so that Israel can approach him. Paul re-reads the purpose of the veil: not to protect Israel from unbearable glory but to prevent them from seeing the telos (end, goal, fading) of the Mosaic ministry — that it was always temporary. The kalymma (veil — covering, concealment) extends in Paul’s reading to the present: when Scripture is read without the Christ-key, the same veil lies over the heart. Anakryptomenon (not lifted, not unveiled — from ana-kalyptō, to unveil, to uncover) makes the veil’s removal entirely dependent on one thing: en Christo — in Christ."
+     "why": "In Exodus 34:29–35, Moses veils his face after descending from Sinai so that Israel can approach him. Paul re-reads the purpose of the veil: not to protect Israel from unbearable glory but to prevent them from seeing the telos (end, goal, fading) of the Mosaic ministry — that it was always temporary. The kalymma (veil — covering, concealment) extends in Paul’s reading to the present: when Scripture is read without the Christ-key, the same veil lies over the heart. Mē anakalyptomenon (not lifted, not unveiled — from ana-kalyptō, to unveil, to uncover) makes the veil’s removal entirely dependent on one thing: en Christo — in Christ."
     },
     {
      "v": "3:18",
@@ -4502,7 +4508,7 @@
      "v": "4:17",
      "original": "to… parautika elaphron tēs thlipseos / aiōnion baros doxēs — the momentary lightness of affliction / eternal weight of glory",
      "rendering": "Our trouble weighs almost nothing, and it’s over in a moment. But it’s piling up for us a glory that lasts forever",
-     "why": "The paradox is grammatical as well as theological: Paul pairs ‘light’ (elaphron — weightless) with affliction, and ‘weight’ (baros — heavy load) with glory — the opposite of what human perception would arrange. The word for weight, baros, is also the root of the Hebrew kavod (glory — literally heaviness, weight, the substance of a thing). Paul’s Greek readers hear the paradox; his LXX-saturated imagination may intend the Hebrew resonance. Kath’ hyperbolēn eis hyperbolēn (beyond all comparison, literally according to excess unto excess) is Paul’s way of saying there is no ratio between the two sides — the comparison cannot be made in the same units."
+     "why": "The paradox is grammatical as well as theological: Paul pairs ‘light’ (elaphron — weightless) with affliction, and ‘weight’ (baros — heavy load) with glory — the opposite of what human perception would arrange. The word for weight, baros, echoes the Hebrew kavod (glory — from kaved, to be heavy: weight, the substance of a thing). Paul’s Greek readers hear the paradox; his LXX-saturated imagination may intend the Hebrew resonance. Kath’ hyperbolēn eis hyperbolēn (beyond all comparison, literally according to excess unto excess) is Paul’s way of saying there is no ratio between the two sides — the comparison cannot be made in the same units."
     }
    ]
   },
@@ -4519,9 +4525,9 @@
     },
     {
      "v": "5:18–20",
-     "original": "katallagē / katallassō / diakonia tēs katallagēs / presbytero hyper Christou — reconciliation / to reconcile / ministry of reconciliation / ambassador for Christ",
+     "original": "katallagē / katallassō / diakonia tēs katallagēs / hyper Christou presbeuomen — reconciliation / to reconcile / ministry of reconciliation / ambassador for Christ",
      "rendering": "Through the Messiah he made us his friends again, and then he gave us the work of reconciling others...So we’re the Messiah’s envoys, speaking for the King",
-     "why": "Katallagē (reconciliation — from kata-allasso, to exchange, to change thoroughly; the same root as the Latin reconciliatio) is the change of relationship between estranged parties. Paul uses it exclusively for the God-humanity relationship: God is never said to be reconciled to humanity but humanity to God, because it is human hostility (not divine) that needs to change. The ambassador (presbyteros, literally the older one, an envoy — used in Hellenistic diplomatic contexts for an official representative speaking in the name and with the authority of a sovereign) speaks not their own words but the king’s: God making his appeal through us."
+     "why": "Katallagē (reconciliation — from kata-allasso, to exchange, to change thoroughly; the same root as the Latin reconciliatio) is the change of relationship between estranged parties. Paul uses it exclusively for the God-humanity relationship: God is never said to be reconciled to humanity but humanity to God, because it is human hostility (not divine) that needs to change. The ambassador (presbeuomen, we serve as envoys — from presbeus, an ambassador, akin to presbys, an elder; used in Hellenistic diplomatic contexts for an official representative speaking in the name and with the authority of a sovereign) speaks not their own words but the king’s: God making his appeal through us."
     },
     {
      "v": "5:21",
@@ -4552,7 +4558,7 @@
      "v": "6:14",
      "original": "heterozygountes / metoche / koinonia / symphonesis / synkatathesis — mismatched-yoked / partnership / fellowship / accord / agreement",
      "rendering": "Don’t get yoked up with unbelievers like an ox and a donkey in the same harness. How can rightness and lawlessness be partners",
-     "why": "Heterozygeo (to be unequally yoked — from heteros, different + zygos, yoke; Leviticus 19:19 LXX forbids yoking different animals together) opens a sequence of five nouns for different kinds of relationship: metoche (partnership, sharing in), koinonia (fellowship, communal participation), symphonesis (accord, harmony, agreement of sound), synkatathesis (agreement, common approval). The cascade of relationship-words emphasizes the incompatibility of temple and idols at every level — practical, communal, verbal, and dispositional. The OT catena that follows (vv.16–18) grounds the call not in moral preference but in covenant identity: you are the temple of the living God."
+     "why": "Heterozygeo (to be unequally yoked — from heteros, different + zygos, yoke; Leviticus 19:19 LXX uses heterozygos for mismatched animals) opens a sequence of five nouns for different kinds of relationship: metoche (partnership, sharing in), koinonia (fellowship, communal participation), symphonesis (accord, harmony, agreement of sound), meris (share, portion), synkatathesis (agreement, common approval). The cascade of relationship-words emphasizes the incompatibility of temple and idols at every level — practical, communal, verbal, and dispositional. The OT catena that follows (vv.16–18) grounds the call not in moral preference but in covenant identity: you are the temple of the living God."
     }
    ]
   },
@@ -4571,7 +4577,7 @@
      "v": "7:9–10",
      "original": "kata theon lype / tou kosmou lype / ametameletos / metanoia — godly grief / worldly grief / without regret / repentance",
      "rendering": "Grief that takes its measure from God turns your life around and carries you toward rescue...Grief that takes its measure from the world just ends in death",
-     "why": "Two kinds of grief, distinguished by their object and their outcome. Kata theon lypē (grief according to God — grief that takes its measure from God, that registers offenses in relation to God) produces metanoia (repentance, literally a change of mind, the full turning of the inner person — from meta, change + nous, mind). Tou kosmou lypē (grief of the world — grief that takes its measure from worldly loss: reputation, status, advantage) produces only death. The key distinction word is ametameletos (without regret — from a-metamelomenos, not-regreted; the cognate metameleia, regret, is a remorse that changes nothing). Godly grief leads to metanoia that one does not then regret; worldly grief cycles into itself."
+     "why": "Two kinds of grief, distinguished by their object and their outcome. Kata theon lypē (grief according to God — grief that takes its measure from God, that registers offenses in relation to God) produces metanoia (repentance, literally a change of mind, the full turning of the inner person — from meta, change + nous, mind). Tou kosmou lypē (grief of the world — grief that takes its measure from worldly loss: reputation, status, advantage) produces only death. The key distinction word is ametameletos (without regret — from a-metamelomenos, not regretted; the cognate metameleia, regret, is a remorse that changes nothing). Godly grief leads to metanoia that one does not then regret; worldly grief cycles into itself."
     },
     {
      "v": "7:11",
@@ -4588,9 +4594,15 @@
    "notes": [
     {
      "v": "8:2",
-     "original": "perisseia tes charas / kata bathous ptocheia / plousios hapotes — overflow of joy / deep poverty / wealth of generosity",
+     "original": "perisseia tes charas / kata bathous ptocheia / ploutos tēs haplotētos — overflow of joy / deep poverty / wealth of generosity",
      "rendering": "they are as poor as poor can be. But their joy overflowed, and out of rock-bottom poverty it spilled over into rich, open-handed generosity",
-     "why": "The economic paradox is deliberate: kata bathous ptocheia (poverty according to depth, rock-bottom destitution) combined with perisseuo (overflowed, abounded — present tense: a continuing overflow) produces plousios haplotēs (wealthy simplicity, generous liberality — haplotēs meaning single-mindedness, undivided giving, the same word Paul uses in Romans 12:8 for the one who gives ‘with singleness’). The Macedonian churches (Philippi, Thessalonica, Beroea) are in Paul’s account the anti-type of the Corinthians: prosperous Corinth holds back; impoverished Macedonia overflows. Paul does not moralize; he simply presents the paradox as evidence of grace at work."
+     "why": "The economic paradox is deliberate: kata bathous ptocheia (poverty according to depth, rock-bottom destitution) combined with perisseuo (overflowed, abounded — present tense: a continuing overflow) produces to ploutos tēs haplotētos (a wealth of generosity, open-handedness — haplotēs meaning single-mindedness, undivided giving, the same word Paul uses in Romans 12:8 for the one who gives ‘with singleness’). The Macedonian churches (Philippi, Thessalonica, Beroea) are in Paul’s account the anti-type of the Corinthians: prosperous Corinth holds back; impoverished Macedonia overflows. Paul does not moralize; he simply presents the paradox as evidence of grace at work."
+    },
+    {
+     "v": "8:7",
+     "original": "tē ex hēmōn en hymin agapē",
+     "rendering": "the love that came from us and now lives in you",
+     "why": "P46 and Vaticanus read “from us in you”; Sinaiticus and most later copies read “from you in us,” and the KJV has “your love to us.” Copyists likely smoothed the stranger phrase. NA28 prints “from us in you”: Paul’s own love, planted in Corinth."
     },
     {
      "v": "8:9",
@@ -4644,7 +4656,7 @@
     },
     {
      "v": "10:10",
-     "original": "ta de epistolai men… hē parousia tou somatos asthenēs — the letters are weighty… the bodily presence is weak",
+     "original": "hai men epistolai… hē de parousia tou sōmatos asthenēs — the letters are weighty… the bodily presence is weak",
      "rendering": "they hit hard and carry weight. But when his body walks in the door, he’s a weakling, and when he talks, nobody cares",
      "why": "The charge against Paul is quoted verbatim (it is what they say — phēsin, he/someone says, introducing a known position). The contrast is between Paul’s impressive letters and his disappointing in-person manner: asthenes (weak, lacking strength — the word Paul will make his theological banner in 12:9–10) applied to his soma (body, physical presence) and logos (speech, word — the technical term for rhetorical delivery). The opponents are applying the criteria of the professional rhetor: impressive physical presence, powerful delivery. Paul is failing these criteria. His response is not to deny the weakness but to relocate where power actually lives."
     },
@@ -4652,7 +4664,7 @@
      "v": "10:17",
      "original": "ho de kauchomenos en kyriō kauchasthō — let the one who boasts boast in the Lord",
      "rendering": "If you have to boast, boast about the Lord.",
-     "why": "The quotation from Jeremiah 9:24 (LXX: en touto kauchasthō ho kauchoōmenos, synienai kai ginōskein eme) — also cited in 1 Corinthians 1:31 — is Paul’s recurring answer to the competition of honor and status. In its Jeremiah context, the boast-worthy thing is knowing YHWH: his steadfast love, justice, and righteousness. Paul’s citation turns the credentials competition on its head: the one who commends himself is not approved; the one the Lord commends is. The standard of evaluation has shifted from audience to source."
+     "why": "The quotation from Jeremiah 9:24 (LXX: en touto kauchasthō ho kauchōmenos, synienai kai ginōskein eme) — also cited in 1 Corinthians 1:31 — is Paul’s recurring answer to the competition of honor and status. In its Jeremiah context, the boast-worthy thing is knowing YHWH: his steadfast love, justice, and righteousness. Paul’s citation turns the credentials competition on its head: the one who commends himself is not approved; the one the Lord commends is. The standard of evaluation has shifted from audience to source."
     }
    ]
   },
@@ -4661,6 +4673,12 @@
     "Chapter 11 contains Paul’s most elaborate and self-conscious rhetorical performance: the ‘fool’s speech’ (aphrosynē — foolishness, the speech a fool would make) in which Paul mimics the competitors’ boasting and then systematically empties it. The move is ironic at every level: he boasts as a fool to demonstrate that the genre of boasting itself is foolish; and when the catalogue of his credentials arrives (vv.23–29), it turns out to be a catalogue of suffering, not achievement. The Damascus basket at the end is the punchline: this is what Paul’s apostolic career looks like from the outside."
    ],
    "notes": [
+    {
+     "v": "11:3",
+     "original": "apo tēs haplotētos kai tēs hagnotētos",
+     "rendering": "your simple, clean, single-hearted love for the Messiah",
+     "why": "P46, Sinaiticus and Vaticanus have two nouns, haplotēs, singleness, and hagnotēs, purity; most later copies and the KJV have only the first: “the simplicity that is in Christ.” NA28 brackets the second; the Fireside keeps both. Paul has just called Corinth a pure bride, hagnē (v.2)."
+    },
     {
      "v": "11:5",
      "original": "tōn hyperlian apostolōn — the super-apostles",
@@ -4671,13 +4689,13 @@
      "v": "11:23–27",
      "original": "peristasis catalogue — the apostolic hardship list",
      "rendering": "More hard labor. More jail cells. Beatings past counting...Five times I took the synagogue whipping from the Jewish authorities, forty lashes less one",
-     "why": "The third great peristasis catalogue of the letter (following 4:8–9 and 6:4–10) is also the most detailed and the most personal. Unlike the others, which are general (afflictions, hardships), this one has specifics: the number of beatings (five), the form (the Jewish synagogue punishment of forty lashes minus one, from Deuteronomy 25:3 — Roman law permitted forty but Jewish practice stopped at thirty-nine to avoid accidentally exceeding the limit), the number of shipwrecks (three, before the shipwreck of Acts 27), the night and day in the deep. None of these events appears in Acts, reminding us how much of Paul’s biography is unknown. The catalogue ends not with triumph but with the basket: ignominious escape through a hole in a wall."
+     "why": "The third great peristasis catalogue of the letter (following 4:8–9 and 6:4–10) is also the most detailed and the most personal. Unlike the others, which are general (afflictions, hardships), this one has specifics: the number of beatings (five), the form (the Jewish synagogue punishment of forty lashes minus one, from Deuteronomy 25:3 — the Torah allowed forty, but Jewish practice stopped at thirty-nine to avoid accidentally exceeding the limit), the number of shipwrecks (three, before the shipwreck of Acts 27), the night and day in the deep. None of these events appears in Acts, reminding us how much of Paul’s biography is unknown. The catalogue ends not with triumph but with the basket: ignominious escape through a hole in a wall."
     },
     {
      "v": "11:28",
      "original": "hē merimna pasōn tōn ekklēsiōn — the anxiety for all the churches",
      "rendering": "And besides all the rest, there’s the weight that piles on me every day: my worry for all the churches.",
-     "why": "After cataloguing physical danger, Paul adds what may be the heaviest weight: episystasis (the pressure that bears down, the daily gathering-together of concern — from epi-systasis, a pressing-together, a mass converging on one point) combined with merimna (anxiety, care, the worried attention that divides the mind — the same word Jesus uses in Matthew 6 for the anxious worry that cannot add a cubit to one’s height). The apostle who told the Philippians ‘be anxious for nothing’ (Philippians 4:6) is himself daily anxious for all the churches. The combination of katalogos and merimna is the complete picture of apostolic cost: the body’s suffering and the mind’s unrest."
+     "why": "After cataloguing physical danger, Paul adds what may be the heaviest weight: epistasis (the pressure that bears down day after day — from ephistēmi, to stand over, to press upon; later copies read episystasis, a crowding together) combined with merimna (anxiety, care, the worried attention that divides the mind — the same word Jesus uses in Matthew 6 for the anxious worry that cannot add a cubit to one’s height). The apostle who told the Philippians ‘be anxious for nothing’ (Philippians 4:6) is himself daily anxious for all the churches. The combination of the catalogue and merimna is the complete picture of apostolic cost: the body’s suffering and the mind’s unrest."
     }
    ]
   },
@@ -4702,7 +4720,7 @@
      "v": "12:15",
      "original": "hēdista dapanēsō kai ekdapanēthēsomai — I will most gladly spend and be spent",
      "rendering": "And I’ll be glad to spend everything I have, and be spent down to nothing, for your souls. If I love you more, am I going to be loved less",
-     "why": "The two verbs make a wordplay: dapanaō (to spend, to expend, to use up — commercial language for disbursing funds) and ek-dapanaō (to spend completely, to exhaust, to be wholly used up — the same root intensified by ek, completely out). Paul will spend his resources and then be spent himself — the apostle as the jar that empties itself entirely. The paradox of v.15b is equally stark: ei perissoteros hymas agapō, hēsson agapōmai — if I love you more, am I loved less? The question is genuinely pained. The parents-for-children image of v.14 and the spending image of v.15 together portrait apostolic love as structurally self-consuming."
+     "why": "The two verbs make a wordplay: dapanaō (to spend, to expend, to use up — commercial language for disbursing funds) and ek-dapanaō (to spend completely, to exhaust, to be wholly used up — the same root intensified by ek, completely out). Paul will spend his resources and then be spent himself — the apostle as the jar that empties itself entirely. The paradox of v.15b is equally stark: ei perissoteros hymas agapō, hēsson agapōmai — if I love you more, am I loved less? The question is genuinely pained. The parents-for-children image of v.14 and the spending image of v.15 together portray apostolic love as structurally self-consuming."
     }
    ]
   },
@@ -4724,7 +4742,7 @@
      "why": "Katartisis (restoration, mending, fitting-together — from katartizō, to mend, to fit out, to restore to proper condition; used in Mark 1:19 for mending nets; in Hebrews 13:21 for God equipping the believer) is Paul’s prayer-word for what he wants to see in Corinth: not simply behavioral improvement but the community’s structural restoration to wholeness. The same root appears in v.11 (katartizesthe — aim for restoration, be mended) as the first of the five final imperatives. The letter that began with the God of all comfort ends with the prayer for the community’s mending: comfort and katartisis are its two governing desires."
     },
     {
-     "v": "13:13",
+     "v": "13:14",
      "original": "charis / agapē / koinōnia — grace / love / fellowship",
      "rendering": "The grace of the Lord Jesus the Messiah, the love of God, and the shared life of the Holy Spirit be with all of you",
      "why": "The three-part benediction assigns a different quality to each person of the Trinity: grace (charis — unearned gift, the characteristic mode of Christ’s action toward humanity) to the Lord Jesus Christ; love (agapē — covenant love, the essential character of God in 1 John 4:8) to God the Father; fellowship or participation (koinōnia — shared life, mutual participation, the community-creating bond) to the Holy Spirit. The formula is not yet the developed Trinitarian theology of Nicaea, but it is the earliest triadic benediction in the NT and shapes all subsequent Trinitarian liturgical language. The order — Christ, Father, Spirit — follows the experiential sequence of Paul’s own theology: the believer encounters Christ, and through Christ comes to know the Father and participate in the Spirit."
