@@ -28240,10 +28240,16 @@
      "why": "Enarxamenos — having begun (the aorist participle of enarchomai — to begin, to initiate; the same verb used in Galatians 3:3 for the Galatians’ beginning in the Spirit). Epitelesei — will bring to completion, will finish, will carry through to the end (epitelein — to execute fully, to accomplish). The confidence is not in the Philippians’ perseverance but in the fidelity of the one who started the work. God completes what God initiates."
     },
     {
+     "v": "1:16",
+     "original": "hoi men ex agapēs… hoi de ex eritheias",
+     "rendering": "These ones do it out of love.",
+     "why": "Later copies swap verses 16 and 17 to match v.15, the jealous first, and the KJV follows them. P46, Sinaiticus, Alexandrinus and Vaticanus put love first, turning the pair round: rivals, good hearts; good hearts, rivals. The Fireside follows the older order, as NA28 does."
+    },
+    {
      "v": "1:21",
      "original": "emoi to zēn Christos kai to apothanein kerdos — for me to live is Christ and to die is gain",
      "rendering": "For me, living is the Messiah, and dying is gain.",
-     "why": "Six words in Greek, no main verb. The sentence works by equation: to live = Christ; to die = gain. Kerdos — gain, profit (a commercial term for net advantage). The logic is compressed but clear: if Christ is the whole content and value of life, then death (which brings fuller presence with Christ) is not loss but gain. Paul is not being reckless with his life; he is being precise about its accounting. The elevation in this rendering tries to honor the sentence’s epigrammatic force."
+     "why": "Nine words in Greek, and no main verb. The sentence works by equation: to live = Christ; to die = gain. Kerdos — gain, profit (a commercial term for net advantage). The logic is compressed but clear: if Christ is the whole content and value of life, then death (which brings fuller presence with Christ) is not loss but gain. Paul is not being reckless with his life; he is being precise about its accounting. The elevation in this rendering tries to honor the sentence’s epigrammatic force."
     },
     {
      "v": "1:27",
@@ -28266,15 +28272,15 @@
     },
     {
      "v": "2:9",
-     "original": "dio kai ho theos auton hyperupsōsen — therefore God also hyper-exalted him",
+     "original": "dio kai ho theos auton hyperypsōsen — therefore God also hyper-exalted him",
      "rendering": "That is why God lifted him high, higher than high, and gave him the one name higher than every other name",
-     "why": "Hyperupsōsen — a compound that stacks hyper (over, above) onto hupsoō (to exalt, to lift up): to super-exalt, to exalt beyond measure. The prefix hyper is intensifying, as in 1:9 (hyperechōn — surpassing). The name bestowed is not given in the text, but v.10–11 makes it clear: Kyrios — Lord — the Greek equivalent of the divine name YHWH, applied to Jesus in the very formula of Isaiah 45:23 (“every knee shall bow, every tongue confess”). The exaltation is cosmic and irreversible."
+     "why": "Hyperypsōsen — a compound that stacks hyper (over, above) onto hypsoō (to exalt, to lift up): to super-exalt, to exalt beyond measure. The prefix hyper is intensifying, as in 3:8 (to hyperechon — what surpasses) and 4:7. The name bestowed is not given in the text, but v.10–11 makes it clear: Kyrios — Lord — the Greek equivalent of the divine name YHWH, applied to Jesus in the very formula of Isaiah 45:23 (“every knee shall bow, every tongue confess”). The exaltation is cosmic and irreversible."
     },
     {
      "v": "2:12–13",
      "original": "katergazesthe — work out; ho theos estin ho energōn en hymin — it is God who works in you",
      "rendering": "Keep working your own rescue out, all the way to the end, with fear and trembling...God is the one at work in you, the energy behind both your wanting and your doing",
-     "why": "The paradox is deliberate. Katergazesthe — work out, accomplish, bring to completion (from katergazomai — to achieve by working; a strong, effortful verb). Energōn — working, energizing (from energeō — to be at work, to be effective; the root of English energy). Paul does not resolve the tension: human effort and divine working are simultaneously true. The meta theou — fear and trembling — is not terror but the gravity appropriate to working in God’s presence at something that matters utterly."
+     "why": "The paradox is deliberate. Katergazesthe — work out, accomplish, bring to completion (from katergazomai — to achieve by working; a strong, effortful verb). Energōn — working, energizing (from energeō — to be at work, to be effective; the root of English energy). Paul does not resolve the tension: human effort and divine working are simultaneously true. Meta phobou kai tromou — with fear and trembling — is not terror but the gravity appropriate to working in God’s presence at something that matters utterly."
     }
    ]
   },
@@ -28287,7 +28293,7 @@
      "v": "3:8",
      "original": "skybala hēgēmai — I count them as rubbish / refuse / dung",
      "rendering": "I count it all as dung, the scraps you throw to the dogs",
-     "why": "Skybala — refuse, dung, scraps thrown to dogs (from skōr — excrement; the word is coarse and intentional). Most translations soften it to “rubbish” or “garbage,” which is accurate but loses the visceral force. Paul has just described an extraordinary césume: circumcision, tribe, lineage, Pharisaic law-observance, blameless righteousness. He calls it all skybala. The contrast is not modest. The dog imagery of v.2 may be deliberate: what his opponents count as treasure is what you throw to the dogs."
+     "why": "Skybala — refuse, dung, scraps thrown to dogs (from skōr — excrement; the word is coarse and intentional). Most translations soften it to “rubbish” or “garbage,” which is accurate but loses the visceral force. Paul has just described an extraordinary résumé: circumcision, tribe, lineage, Pharisaic law-observance, blameless righteousness. He calls it all skybala. The contrast is not modest. The dog imagery of v.2 may be deliberate: what his opponents count as treasure is what you throw to the dogs."
     },
     {
      "v": "3:10",
@@ -28309,22 +28315,28 @@
    ],
    "notes": [
     {
+     "v": "4:3",
+     "original": "gnēsie syzyge",
+     "rendering": "my true yokefellow",
+     "why": "Syzygos is a yoke-mate, one of a team pulling together; no one knows who is meant. Some early readers took it as a name, “Syzygus, true to your name”; Clement of Alexandria thought Paul meant his wife. Euodia and Syntyche (v.2) had “fought beside me,” synathleō, striving like a team of athletes."
+    },
+    {
      "v": "4:7",
      "original": "hē eirēnē tou theou hē hyperechousa panta noun — the peace of God surpassing all understanding",
      "rendering": "And God’s peace, a peace higher than anything the mind can reach, will stand sentry over your hearts",
-     "why": "Hyperechousa — surpassing, exceeding, going beyond (the present participle of hyperechō — to be above, to have superiority over; used in 2:3 for counting others as superior). Nous — mind, understanding, rational faculty. The peace Paul describes is not the Stoic peace of rational self-sufficiency (autarkeia — see v.11 below) but the peace that exceeds reason’s capacity to comprehend it. Phroureōsei — will guard, will stand sentinel (from phroureō — military garrison duty: to keep watch, to keep safe by standing guard). The peace of God posts itself as a sentry."
+     "why": "Hyperechousa — surpassing, exceeding, going beyond (the present participle of hyperechō — to be above, to have superiority over; used in 2:3 for counting others as superior). Nous — mind, understanding, rational faculty. The peace Paul describes is not the Stoic peace of rational self-sufficiency (autarkeia — see v.11 below) but the peace that exceeds reason’s capacity to comprehend it. Phrourēsei — will guard, will stand sentinel (from phroureō — military garrison duty: to keep watch, to keep safe by standing guard). The peace of God posts itself as a sentry."
     },
     {
      "v": "4:11",
      "original": "autarkēs einai — to be content / self-sufficient",
      "rendering": "It isn’t that I’ve been going without. Whatever comes, I’ve learned how to have enough.",
-     "why": "Autarkēs — self-sufficient, self-contained, having enough within oneself (autos — self; arkeō — to be sufficient, to suffice). This is a Stoic technical term: the philosophical ideal of the sage who is unaffected by external circumstances because he has found everything necessary within himself. Paul takes the vocabulary and recontextualizes it entirely: the contentment he has learned (emāthon — learned, past tense — it did not come naturally; it was acquired through experience) is not self-sufficiency but Christ-sufficiency, as v.13 makes explicit."
+     "why": "Autarkēs — self-sufficient, self-contained, having enough within oneself (autos — self; arkeō — to be sufficient, to suffice). This is a Stoic technical term: the philosophical ideal of the sage who is unaffected by external circumstances because he has found everything necessary within himself. Paul takes the vocabulary and recontextualizes it entirely: the contentment he has learned (emathon — learned, past tense — it did not come naturally; it was acquired through experience) is not self-sufficiency but Christ-sufficiency, as v.13 makes explicit."
     },
     {
      "v": "4:13",
-     "original": "panta ischyō en tō endunamounti me — I am strong for all things through the one who strengthens me",
+     "original": "panta ischyō en tō endynamounti me — I am strong for all things through the one who strengthens me",
      "rendering": "I’m strong enough for all of it, in the One who pours strength into me.",
-     "why": "Ischyō — I am strong, I have strength (from ischus — strength, power; a physical word). Endunamounti — the one who empowers, who gives strength (from endunamoō — to make strong, to enable; the prefix en suggests strength infused from within). The verse is routinely quoted as a general promise of capability; its context is specific: Paul can face abundance and deprivation with equal equanimity because the source of his inner sufficiency is Christ, not circumstance. The panta — all things — refers to all the conditions listed in v.12, not all things imaginable."
+     "why": "Ischyō — I am strong, I have strength (from ischys — strength, power; a physical word). Endynamounti — the one who empowers, who gives strength (from endynamoō — to make strong, to enable; the prefix en suggests strength infused from within). The verse is routinely quoted as a general promise of capability; its context is specific: Paul can face abundance and deprivation with equal equanimity because the source of his inner sufficiency is Christ, not circumstance. The panta — all things — refers to all the conditions listed in v.12, not all things imaginable."
     }
    ]
   }
