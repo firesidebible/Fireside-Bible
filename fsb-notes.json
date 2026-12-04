@@ -7910,13 +7910,19 @@
      "v": "1:1",
      "original": "Qohelet — one who gathers",
      "rendering": "The words of the Gatherer (Qohelet, as the Hebrew calls him, the one who gathers), the son of David, king in Jerusalem.",
-     "why": "Qohelet is a participial form of qahal — to gather, to assemble. It denotes one who gathers: wisdom, people, observations. The name is a role-title rather than a personal name. Most English versions render it 'the Preacher' (from Latin Ecclesiastes — one who speaks in assembly). The Fireside Bible uses 'the Gatherer' to preserve the collecting, accumulating quality of the figure."
+     "why": "Qohelet is a participial form of qahal — to gather, to assemble. It denotes one who gathers: wisdom, people, observations. The name is a role-title rather than a personal name. Most English versions render it 'the Preacher' (from the Greek Ekklesiastes, through the Latin — one who speaks in the assembly). The Fireside Bible uses 'the Gatherer' to preserve the collecting, accumulating quality of the figure."
     },
     {
      "v": "1:2",
      "original": "hevel havalim — breath of breaths",
-     "rendering": "Empty breath, nothing but empty breath...It is all empty breath",
-     "why": "Hevel means breath, vapour, mist — something real but impossible to hold. The superlative form (construct of a noun with its own plural) signals the extreme: the most complete possible hevelness. English 'vanity' carries connotations of pride foreign to the Hebrew. The word appears 38 times in Ecclesiastes, more than in the rest of the Hebrew Bible combined. It is not nihilism but phenomenological honesty: things are real, and they pass."
+     "rendering": "Vapor, nothing but vapor... It is all vapor",
+     "why": "Hevel means vapor, breath, mist — something real but impossible to hold. The superlative form (construct of a noun with its own plural) signals the extreme: the most complete possible hevelness. English 'vanity' carries connotations of pride foreign to the Hebrew. The word appears 38 times in Ecclesiastes, more than in the rest of the Hebrew Bible combined. It is not nihilism but phenomenological honesty: things are real, and they pass."
+    },
+    {
+     "v": "1:3",
+     "original": "mah-yitron… tachat hashshamesh — what is left over… under the sun",
+     "rendering": "What does a person have left over from all his toil, all the toil he toils under the sun?",
+     "why": "“What does a person have left over from all his toil… under the sun?” Yitron, what is “left over,” is a trader’s word for profit, found ten times here and nowhere else in the Bible. “Under the sun” comes 29 times, also only here, though Phoenician kings used it on their tombs."
     },
     {
      "v": "1:9",
@@ -7951,6 +7957,12 @@
    ],
    "notes": [
     {
+     "v": "3:1–8",
+     "original": "lakkol zeman ve’et lekhol-chefets — for everything a season, and a time for every matter",
+     "rendering": "Everything has its season, and every matter under heaven has its time:",
+     "why": "“Everything has its season, and every matter under heaven has its time.” Fourteen pairs follow (vv.2–8), from being born to dying, from war to peace: et, “time,” comes 29 times in eight verses. The Fireside keeps the King James shape of the poem. Pete Seeger set it to music as “Turn! Turn! Turn!”"
+    },
+    {
      "v": "3:11",
      "original": "et ha'olam natan b'libam — he has put eternity into man's heart",
      "rendering": "He has made everything beautiful in its time. He has also set forever in their hearts",
@@ -7971,9 +7983,9 @@
    "notes": [
     {
      "v": "4:6",
-     "original": "tov mehloh chaph nachath — better is a handful of quietness",
+     "original": "tov melo khaf nachat — better is a handful of quietness",
      "rendering": "Better one handful with rest than two fistfuls with toil and herding the wind.",
-     "why": "Nachath — quietness, rest, calmness (from nuach — to rest; the root of Noah's name and the Sabbath rest). One handful of quietness against two handfuls of toil: the image is of cupped palms, the modest amount weighed against the over-full. Qohelet does not romanticise idleness (v.5 — the fool folds his hands) but recommends a measured withdrawal from competitive accumulation."
+     "why": "Nachat — quietness, rest, calmness (from nuach — to rest; the root of Noah's name and the Sabbath rest). One handful of quietness against two handfuls of toil: the image is of cupped palms, the modest amount weighed against the over-full. Qohelet does not romanticise idleness (v.5 — the fool folds his hands) but recommends a measured withdrawal from competitive accumulation."
     },
     {
      "v": "4:9–12",
@@ -7998,7 +8010,7 @@
      "v": "5:18–19",
      "original": "zeh mattat ha'Elohim — this is the gift of God",
      "rendering": "and be glad in his toil: that is God’s gift",
-     "why": "The third commendation of joy (following 2:24 and 3:12–13). The gift is not wealth itself but the power to enjoy it — the capacity to receive what one has with gratitude rather than anxiety. Qohelet distinguishes between possessing and enjoying: the rich man of v.12 cannot sleep; the labourer sleeps sweetly. The gift of God is not the amount but the ability to receive what is given as enough."
+     "why": "The fourth commendation of joy (following 2:24; 3:12–13; 3:22). The gift is not wealth itself but the power to enjoy it — the capacity to receive what one has with gratitude rather than anxiety. Qohelet distinguishes between possessing and enjoying: the rich man of v.12 cannot sleep; the labourer sleeps sweetly. The gift of God is not the amount but the ability to receive what is given as enough."
     }
    ]
   },
@@ -8011,7 +8023,7 @@
      "v": "6:2",
      "original": "v'lo yashlit'nu ha'Elohim le'echal mimenu — God does not give him power to enjoy",
      "rendering": "and yet God doesn’t give him the power to eat from it",
-     "why": "The contrast with 5:19 is precise: there Qohelet commended the man who has wealth and the power to enjoy it; here he describes the man who has wealth without that power. Shiltan — power, authority, dominion — is itself a gift distinct from possession of the goods. The inability to receive what one has is presented as a divine withholding that Qohelet does not explain."
+     "why": "The contrast with 5:19 is precise: there Qohelet commended the man who has wealth and the power to enjoy it; here he describes the man who has wealth without that power. Hishlit — to give power, authority (the noun shilton is in 8:4) — the power to enjoy is itself a gift distinct from possession of the goods. The inability to receive what one has is presented as a divine withholding that Qohelet does not explain."
     },
     {
      "v": "6:12",
@@ -8052,16 +8064,22 @@
    ],
    "notes": [
     {
+     "v": "8:10",
+     "original": "veyishtakkechu va’ir — and they are forgotten in the town (the Greek: they are praised)",
+     "rendering": "they are forgotten in the town where they did such things",
+     "why": "“They are forgotten in the town where they did such things.” The Greek read yishtabbechu, “they are praised,” one letter different, and many modern Bibles follow it: the wicked are buried with honor and praised in their town. The Fireside keeps the Hebrew. Either way the verdict is the same: “This too is vapor.”"
+    },
+    {
      "v": "8:11",
      "original": "asher ein na'aseh pithgam ma'aseh hara'ah meheirah — because the sentence is not executed speedily",
      "rendering": "Because the sentence against an evil deed isn’t carried out quickly",
-     "why": "Pithgam — sentence, verdict, decision (an Aramaic loanword). Delayed execution of judgment enables further evil. This is an honest psychological observation: humans calibrate behaviour partly by observed consequence. The delay that creates space for evil also creates space for repentance — but Qohelet does not say this here. He is reporting the phenomenon."
+     "why": "Pithgam — sentence, verdict, decision (a Persian loanword, also in Esther 1:20). Delayed execution of judgment enables further evil. This is an honest psychological observation: humans calibrate behaviour partly by observed consequence. The delay that creates space for evil also creates space for repentance — but Qohelet does not say this here. He is reporting the phenomenon."
     },
     {
      "v": "8:15",
      "original": "v'shibbachti ani et hasimchah — and I commend joy",
      "rendering": "So I sing the praises of joy, for under the sun a person has nothing better than eating and drinking and being glad",
-     "why": "The fifth commendation of joy (following 2:24; 3:12–13; 5:18–20). It appears here immediately after the observation that the righteous suffer and the wicked prosper — the most direct placement yet. Given that the moral order is opaque and God's work is unfindable, what remains is present enjoyment. This is not escapism but a theological recommendation."
+     "why": "The fifth commendation of joy (following 2:24; 3:12–13; 3:22; 5:18–20). It appears here immediately after the observation that the righteous suffer and the wicked prosper — the most direct placement yet. Given that the moral order is opaque and God's work is unfindable, what remains is present enjoyment. This is not escapism but a theological recommendation."
     }
    ]
   },
@@ -8074,13 +8092,13 @@
      "v": "9:7–10",
      "original": "lech echol b'simchah lachmecha — go, eat your bread with joy",
      "rendering": "Go on, then: eat your bread with joy and drink your wine with a good heart, for God already delights in what you do.",
-     "why": "The sixth and fullest commendation of joy (cf. 2:24; 3:12; 5:18; 8:15). The imperative lech (go!) makes it an urgent command. God has already approved (kibber — accepted, was pleased with) what you do: the enjoyment of the present is not a compromise with the ideal but the ideal itself. The scope broadens with each iteration: here it includes white garments, fresh oil, a beloved wife, and wholehearted work. The passage ends with the reason: what you do not do now you cannot do in Sheol."
+     "why": "The sixth and fullest commendation of joy (cf. 2:24; 3:12; 3:22; 5:18; 8:15). The imperative lech (go!) makes it an urgent command. God has already approved (kevar ratsah — already accepted, was pleased with) what you do: the enjoyment of the present is not a compromise with the ideal but the ideal itself. The scope broadens with each iteration: here it includes white garments, fresh oil, a beloved wife, and wholehearted work. The passage ends with the reason: what you do not do now you cannot do in Sheol."
     },
     {
      "v": "9:11",
-     "original": "lo lakalim hameiratz — the race is not to the swift",
+     "original": "lo lakkallim hammerots — the race is not to the swift",
      "rendering": "for time and chance happen to them all",
-     "why": "Et vakeres — time and chance (et — time; pega — a happening, an encounter, an accident). Merit and capacity are not the only variables; timing and circumstance override them. The list — swift, strong, wise, intelligent, knowledgeable — covers all human excellences. None guarantees outcome. This is not fatalism but realism: human planning must reckon with factors beyond control. The wise person acts with full effort (v.10) while holding outcomes loosely."
+     "why": "Et vafega’ — time and chance (et — time; pega’ — a happening, an encounter, an accident). Merit and capacity are not the only variables; timing and circumstance override them. The list — swift, strong, wise, intelligent, knowledgeable — covers all human excellences. None guarantees outcome. This is not fatalism but realism: human planning must reckon with factors beyond control. The wise person acts with full effort (v.10) while holding outcomes loosely."
     }
    ]
   },
@@ -8099,7 +8117,7 @@
      "v": "10:20",
      "original": "kol hashamayim yolich et haqol — a bird of the air will carry your voice",
      "rendering": "for a bird of the sky will carry the sound, and some winged thing will tell the tale",
-     "why": "The proverb that gave English 'a little bird told me.' Baal haknafayim — the master of wings, the winged one. The warning is practical: private speech is not as private as one thinks. The political context (do not curse the king even in your bedroom) is consistent with the book's advice about rulers: work within the system, keep your counsel. The winged creature who carries secrets is wisdom's way of saying: behave consistently whether or not you think you are observed."
+     "why": "Often named as the source of the English saying 'a little bird told me.' Baal haknafayim — the master of wings, the winged one. The warning is practical: private speech is not as private as one thinks. The political context (do not curse the king even in your bedroom) is consistent with the book's advice about rulers: work within the system, keep your counsel. The winged creature who carries secrets is wisdom's way of saying: behave consistently whether or not you think you are observed."
     }
    ]
   },
@@ -8128,9 +8146,15 @@
    ],
    "notes": [
     {
-     "v": "12:1–7",
+     "v": "12:1",
+     "original": "uzekhor et-bor’ekha — remember your Creator (the spelling looks plural)",
+     "rendering": "Remember your Creator in the days of your youth,",
+     "why": "“Remember your Creator in the days of your youth.” The Hebrew spelling looks plural, “your Creators,” perhaps a plural of majesty. Some scholars read be’erkha, “your well,” a wife as in Proverbs 5:15, or borkha, “your pit,” the grave. An old rabbinic reading hears all three. The Fireside keeps “your Creator.”"
+    },
+    {
+     "v": "12:3–7",
      "original": "the allegory of ageing",
-     "rendering": "Remember your Creator in the days of your youth, before the evil days come, and the years arrive when you’ll say",
+     "rendering": "on the day when the keepers of the house tremble, and the strong men stoop",
      "why": "A sustained allegory for the ageing body: the keepers of the house (arms and legs, which tremble), the strong men (legs, which bow), the grinders (teeth, which fall out), those who look through the windows (eyes, which dim), the doors shut (voice fails), daughters of song brought low (hearing fails), the almond tree blossoms (white hair), the grasshopper drags itself (heavy movement), desire fails (appetite and vitality gone). The silver cord, golden bowl, pitcher, and wheel are variously read as the spinal cord, skull, lungs, and heart. A poem about dying that is simultaneously beautiful and exact."
     },
     {
