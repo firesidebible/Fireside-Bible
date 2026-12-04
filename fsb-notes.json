@@ -27464,6 +27464,12 @@
      "original": "chokhmot baChutz taronah — wisdom cries aloud outside",
      "rendering": "Wisdom shouts out in the street; across the open squares she lifts her voice.",
      "why": "Chokhmot is a grammatical intensification (plural of majesty or abstraction) — Wisdom as a magnificent presence, not merely an abstract quality. She stands in the street (chutz), the squares (rechovot), the city gates — the busiest, most public spaces in the ancient world, where commerce and legal proceedings happen. Wisdom is not hidden in a library; she is shouting where people actually live. The irony of chapter 1 is that she is publicly available and still ignored."
+    },
+    {
+     "v": "1:22",
+     "original": "petayim… letsim… khesilim — the simple, the scorners, the fools",
+     "rendering": "Simple ones, how long will you be in love with being simple?",
+     "why": "“Simple ones… scorners… fools.” Proverbs names three kinds of hearer who will not learn. The peti, from patah, to be open, believes anything but can still be taught (1:4). The lets mocks whoever corrects him (9:7). The kesil has made folly his habit (26:11). Wisdom calls all three by name before she warns them."
     }
    ]
   },
@@ -27507,13 +27513,19 @@
      "v": "3:12",
      "original": "ki et asher ye'ahav YHWH yochiyach — whom YHWH loves he rebukes",
      "rendering": "For whom YHWH loves, he reproves, like a father the son he delights in.",
-     "why": "Yochiyach — he rebukes, he reproves, he argues the case against (yakach — to decide, to adjudicate, to rebuke with reason). The rebuke is not random discipline but argued correction — the kind a lawyer or a father uses when he has thought about what went wrong. The second line: kav — as; the son be'ratzeh — the son in whom he takes pleasure. The love is expressed through the willingness to reprove. Quoted in Hebrews 12:6."
+     "why": "Yochiyach — he rebukes, he reproves, he argues the case against (yakach — to decide, to adjudicate, to rebuke with reason). The rebuke is not random discipline but argued correction — the kind a lawyer or a father uses when he has thought about what went wrong. The second line: ukhe'av — and like a father; et-ben yirtseh — the son he delights in. The love is expressed through the willingness to reprove. Hebrews 12:6 quotes the Greek, which reads “he whips every son he receives.”"
     },
     {
      "v": "3:18",
      "original": "etz chayyim hi lamachazikim bah — she is a tree of life to those who hold her",
      "rendering": "She is a tree of life to those who grip her tight, and everyone who keeps hold of her is called happy.",
      "why": "Etz chayyim — tree of life (the same phrase as Genesis 2:9; 3:22–24). Wisdom stands where the tree in Eden stood. The reader who has lost Eden can still reach out and take hold. Machazikim — those who seize, who grip tightly (chazaq — to be strong, to grip; the same root as God's command to Joshua: be strong and courageous). Holding wisdom is an act of strength."
+    },
+    {
+     "v": "3:34",
+     "original": "im-lalletsim hu yalits — he scorns the scorners (the Greek: the Lord opposes the proud)",
+     "rendering": "He mocks the mockers, but he gives grace to the humble.",
+     "why": "“He mocks the mockers, but he gives grace to the humble.” The Greek has “The Lord opposes the proud,” the form James and Peter quote, in the Fireside “God lines up against the proud” (Jas 4:6; 1 Pet 5:5). The written Hebrew has “poor,” the reading tradition “humble.”"
     }
    ]
   },
@@ -27576,7 +27588,7 @@
      "v": "6:6",
      "original": "lech el nemalah atzeil — go to the ant, you sluggard",
      "rendering": "Go to the ant, you sluggard. Watch how she lives, and get wise.",
-     "why": "Atzeil — the sluggard (from atzel — to be slack, to be reluctant; used six times in Proverbs, always in this mocking register). The ant is chosen because it acts without external compulsion — ein qatzin, shoteir ve'moshel — no chief, no officer, no ruler. The lesson is not merely industriousness but self-governance. Wisdom is not just knowing what to do; it is doing it without being told."
+     "why": "Atzeil — the sluggard (from atzel — to be slack, to be reluctant; used fourteen times in Proverbs, always in this mocking register). The ant is chosen because it acts without external compulsion — ein qatzin, shoteir ve'moshel — no chief, no officer, no ruler. The lesson is not merely industriousness but self-governance. Wisdom is not just knowing what to do; it is doing it without being told."
     },
     {
      "v": "6:16–19",
@@ -27657,7 +27669,7 @@
      "v": "9:10",
      "original": "techillat chokhmah yir'at YHWH — the beginning of wisdom is the fear of YHWH",
      "rendering": "The fear of YHWH is the beginning of wisdom, and knowing the Holy One is understanding.",
-     "why": "The thesis statement of 1:7 returns here as the closing axiom of the entire prologue section. Techillat — beginning (the same word as reshit in 1:7; they are nearly synonymous). Da'at qedoshim binah — knowledge of the Holy Ones is understanding (qedoshim — holy ones; some read this as a plural of majesty for YHWH, others as a reference to the divine council). The pairing of fear and knowledge forms an envelope: chapters 1–9 begin and end with the same claim."
+     "why": "The thesis statement of 1:7 returns here as the closing axiom of the entire prologue section. Techillat — beginning (a different word from reshit in 1:7, but nearly synonymous). Da'at qedoshim binah — knowledge of the Holy Ones is understanding (qedoshim — holy ones; some read this as a plural of majesty for YHWH, others as a reference to the divine council). The pairing of fear and knowledge forms an envelope: chapters 1–9 begin and end with the same claim."
     },
     {
      "v": "9:17",
@@ -27673,10 +27685,16 @@
    ],
    "notes": [
     {
+     "v": "10:1",
+     "original": "mishlei Shelomoh — proverbs of Solomon (the second heading; 375 verses to 22:16)",
+     "rendering": "The proverbs of Solomon.",
+     "why": "“The proverbs of Solomon.” The second heading opens the longest collection, 10:1–22:16. Its verses number 375, the value of the letters of Shelomoh, Solomon, in Hebrew counting: shin 300, lamed 30, mem 40, he 5. Most are two-line sayings, often with a “but” between the lines. The Fireside prints the heading in italics."
+    },
+    {
      "v": "10:12",
      "original": "sin'ah te'orer madonim — hatred stirs up strife",
      "rendering": "Hatred wakes up quarrels, but love covers every wrong.",
-     "why": "Piggashot — coverings, concealments. Love covers (kasah — to cover, to hide from sight, to protect). The proverb is not about excusing sin but about the disposition that seeks reconciliation rather than exposure. The Hebrew word for love here is ahavah — the covenantal, chosen love of commitment, not mere sentiment. Quoted in 1 Peter 4:8 and alluded to in James 5:20."
+     "why": "Love covers (kasah — to cover, to hide from sight, to protect). The proverb is not about excusing sin but about the disposition that seeks reconciliation rather than exposure. The Hebrew word for love here is ahavah — the covenantal, chosen love of commitment, not mere sentiment. Quoted in 1 Peter 4:8 and alluded to in James 5:20."
     },
     {
      "v": "10:19",
@@ -27699,7 +27717,7 @@
    "notes": [
     {
      "v": "11:2",
-     "original": "ba zhadon vayavo qalon — when pride comes, disgrace follows",
+     "original": "ba zadon vayavo qalon — when pride comes, disgrace follows",
      "rendering": "When pride walks in, disgrace walks in behind it, but wisdom keeps company with the modest.",
      "why": "Zadon — pride, insolence, presumption (from zid — to act presumptuously, to boil over, to seethe; the same root as the 'insolent' who would not hear YHWH in Deuteronomy 17:12). The pairing is chiastic: pride brings disgrace; humility brings wisdom. The movement is inexorable — zadon / qalon (pride / disgrace) share a similar vowel sound in Hebrew, as though the words themselves are yoked."
     },
@@ -27707,13 +27725,19 @@
      "v": "11:14",
      "original": "be'ein tachbulot yipol am — where there is no guidance, a people falls",
      "rendering": "With no hand on the ropes, a people goes down, but with plenty of counselors there is rescue.",
-     "why": "Tachbulot — guidance, steering, the art of the helmsman (from chevel — a rope; tachbulah is the skill of working the ship's ropes, navigation). The word appears in Proverbs 1:5 (good counsel) and 20:18 (plans are made with advice). The image is nautical: a ship without a helmsman runs aground. The community's safety depends on the quality of its deliberation. This verse became the principle behind the Jewish rabbinic tradition of argument and counter-argument as the method of wisdom."
+     "why": "Tachbulot — guidance, steering, the art of the helmsman (from chevel — a rope; tachbulah is the skill of working the ship's ropes, navigation). The word appears in Proverbs 1:5 (good counsel) and 20:18 (plans are made with advice). The image is nautical: a ship without a helmsman runs aground. The community's safety depends on the quality of its deliberation."
     },
     {
      "v": "11:24",
      "original": "yesh mefazer veyosaf od — one gives freely and grows still richer",
      "rendering": "One man scatters freely and still gets more, and another holds back what he should give, and only ends up in need.",
      "why": "The proverb is one of the most counterintuitive in the collection — a paradox the father offers without resolving. Mefazer — one who scatters, who throws seed broadly (pazar — to scatter, used of sowing and of dispersing wealth). Choser — lacking, in want (chasar — to lack, to be short of). The paradox resists systematisation: generosity does not always produce material return. The proverb operates at the level of moral pattern, not financial guarantee."
+    },
+    {
+     "v": "11:31",
+     "original": "hen tsaddiq ba’arets yeshullam — the righteous is repaid on the earth (the Greek: is barely saved)",
+     "rendering": "if the righteous get what they have coming on the earth, how much more the wicked and the sinner!",
+     "why": "“If the righteous get what they have coming on the earth, how much more the wicked and the sinner!” The Greek reads: “If the righteous is barely saved, where will the ungodly and the sinner appear?” Peter quotes the Greek (1 Pet 4:18). The Fireside keeps the Hebrew here and the Greek in Peter."
     }
    ]
   },
@@ -27763,7 +27787,7 @@
      "v": "13:24",
      "original": "choseh shivto sone beno — whoever spares his rod hates his son",
      "rendering": "Hold back the rod and you hate your son; love him, and you’ll be early about disciplining him.",
-     "why": "The proverb uses the logic of inversion: withholding discipline = hatred; applying discipline = love. Shevet — the rod, the staff (used for both shepherding and punishment). Ahavo — his love for him (the active love of commitment). Mishar — diligent to discipline, seeks out reproof for him. The claim is not that punishment is love's method but that love requires the willingness to correct, even painfully. The verse does not endorse abuse; it insists that indulgence is not kindness."
+     "why": "The proverb uses the logic of inversion: withholding discipline = hatred; applying discipline = love. Shevet — the rod, the staff (used for both shepherding and punishment). Ahavo — his love for him (the active love of commitment). Shicharo musar — he is early (eager) to discipline him. The claim is not that punishment is love's method but that love requires the willingness to correct, even painfully. The verse does not endorse abuse; it insists that indulgence is not kindness."
     }
    ]
   },
@@ -27789,6 +27813,12 @@
      "original": "lev marpe chayyei vasar — a tranquil heart is life to the body",
      "rendering": "A calm heart is life for the body, but jealousy is rot in the bones.",
      "why": "Marpe — healing, tranquility, gentleness (from rapha — to heal; the same root as Raphael, the healing of God). The contrast: qin'at atzamot — rotting of bones (qin'ah — jealousy, envy, passionate zeal used destructively; atzamot — bones, the frame of the body). The proverb is physiological: the inner emotional state has a direct effect on physical health. Envy, unlike most sins, consumes the one who carries it first."
+    },
+    {
+     "v": "14:32",
+     "original": "vechoseh vemoto tsaddiq — the righteous takes refuge in his death (the Greek: in his integrity)",
+     "rendering": "but the righteous has a place of shelter even in his death.",
+     "why": "“The righteous has a place of shelter even in his death.” The Greek reads betummo, “in his integrity,” for bemoto, “in his death”: nearly the same letters. Many scholars follow the Greek, since Proverbs says little of life beyond death. The Fireside keeps the Hebrew, with the hope of Psalms 49:15 and 73:24."
     }
    ]
   },
@@ -27988,7 +28018,7 @@
      "v": "22:20",
      "original": "halo katavti lecha shlishom — have I not written for you thirty sayings",
      "rendering": "Haven’t I written you thirty sayings of counsel and knowledge",
-     "why": "Shlishom — thirty (the word has been debated; some manuscripts read sheloshim — thirty; this is now widely accepted and corresponds to the thirty sections identifiable in 22:17–24:22). The number connects this section to Egyptian wisdom literature — specifically the Instruction of Amenemope, which also has thirty chapters. The parallels are close enough to suggest literary dependence, though the biblical text reframes the material theologically around the fear of YHWH. Israel did not refuse wisdom from Egypt; it baptized it."
+     "why": "Shlishom — thirty (the written Hebrew has shilshom, “formerly,” and the reading tradition shalishim, “noble things”; most scholars read sheloshim — thirty, which the Fireside follows and corresponds to the thirty sections identifiable in 22:17–24:22). The number connects this section to Egyptian wisdom literature — specifically the Instruction of Amenemope, which also has thirty chapters. The parallels are close enough to suggest literary dependence, though the biblical text reframes the material theologically around the fear of YHWH. Israel did not refuse wisdom from Egypt; it baptized it."
     }
    ]
   },
@@ -28073,7 +28103,7 @@
      "v": "20",
      "original": "maʿădeh-beged bəyôm qārāh",
      "rendering": "Taking off a coat on a cold day, pouring vinegar on soda, that is singing songs to a heavy heart.",
-     "why": "MT: 'removing a garment on a cold day'; LXX and context suggest wound/natron reading; most scholars prefer wound"
+     "why": "MT: 'vinegar on natron (soda)', which fizzes and is spoiled; the LXX reads 'vinegar on a wound', and some versions follow it. The Fireside keeps the MT"
     },
     {
      "v": "22",
@@ -28190,7 +28220,7 @@
      "v": "13",
      "original": "məkasseh pəšāʿāyw",
      "rendering": "Whoever covers up his wrongs won’t prosper, but whoever owns them and leaves them will find mercy.",
-     "why": "One of Proverbs’ clearest grace-notes: confession + abandonment = mercy. Luther loved this verse"
+     "why": "One of Proverbs’ clearest grace-notes: confession + abandonment = mercy."
     },
     {
      "v": "17",
@@ -28325,7 +28355,7 @@
      "v": "30",
      "original": "ʾiššāh yirʾaṯ-YHWH",
      "rendering": "Charm is a lie, and beauty is a breath; but a woman who fears YHWH, she is the one to praise.",
-     "why": "The entire book begins (1:7) with ‘the fear of the Lord is the beginning of wisdom’ and ends here with a woman who embodies it. The frame is intentional and glorious"
+     "why": "The entire book begins (1:7) with ‘the fear of YHWH is the beginning of knowledge’ and ends here with a woman who embodies it. The frame is intentional and glorious"
     }
    ]
   }
