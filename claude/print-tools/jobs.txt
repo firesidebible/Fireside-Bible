@@ -1,0 +1,66 @@
+Genesis	0
+Exodus	1
+Leviticus	2
+Numbers	3
+Deuteronomy	0
+Joshua	1
+Judges	2
+Ruth	3
+1 Samuel	0
+2 Samuel	1
+1 Kings	2
+2 Kings	3
+1 Chronicles	0
+2 Chronicles	1
+Ezra	2
+Nehemiah	3
+Esther	0
+Job	1
+Psalms	2
+Proverbs	3
+Ecclesiastes	0
+Song of Songs	1
+Isaiah	2
+Jeremiah	3
+Lamentations	0
+Ezekiel	1
+Daniel	2
+Hosea	3
+Joel	0
+Amos	1
+Obadiah	2
+Jonah	3
+Micah	0
+Nahum	1
+Habakkuk	2
+Zephaniah	3
+Haggai	0
+Zechariah	1
+Malachi	2
+Matthew	3
+Mark	0
+Luke	1
+John	2
+Acts	3
+Romans	0
+1 Corinthians	1
+2 Corinthians	2
+Galatians	3
+Ephesians	0
+Philippians	1
+Colossians	2
+1 Thessalonians	3
+2 Thessalonians	0
+1 Timothy	1
+2 Timothy	2
+Titus	3
+Philemon	0
+Hebrews	1
+James	2
+1 Peter	3
+2 Peter	0
+1 John	1
+2 John	2
+3 John	3
+Jude	0
+Revelation	1
