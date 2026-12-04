@@ -20517,9 +20517,9 @@
     },
     {
      "v": "1:28",
-     "original": "kecharitomentē",
+     "original": "kecharitōmenē",
      "rendering": "you who have been graced",
-     "why": "A perfect passive participle of charitoou — to grace, to pour grace upon. The perfect tense means: this has already happened. Mary arrives already graced. The angel does not confer the grace — he names what God has already done."
+     "why": "A perfect passive participle of charitoō — to grace, to pour grace upon. The perfect tense means: this has already happened. Mary arrives already graced. The angel does not confer the grace — he names what God has already done."
     },
     {
      "v": "1:34",
@@ -20541,7 +20541,7 @@
     },
     {
      "v": "1:37",
-     "original": "pân rhēma",
+     "original": "pan rhēma",
      "rendering": "No word from God",
      "why": "Rhēma is a spoken word, a specific utterance — not logos (the abstract Word). The angel says: no spoken thing from God is without power. This echoes Genesis 18:14 LXX — God’s word about Sarah’s impossible pregnancy. Mary’s faith in v.38 is a direct answer to this promise."
     },
@@ -20562,9 +20562,9 @@
     },
     {
      "v": "1:51",
-     "original": "hyperephánous",
+     "original": "hyperēphanous",
      "rendering": "the arrogant",
-     "why": "Hyperephános: one who displays himself above others. Not simply proud in the heart, but performing superiority for an audience. God scatters them in the very schemes they’ve been hatching."
+     "why": "Hyperēphanos: one who displays himself above others. Not simply proud in the heart, but performing superiority for an audience. God scatters them in the very schemes they’ve been hatching."
     },
     {
      "v": "1:51–53",
@@ -20619,10 +20619,16 @@
      "why": "Oikoumenē means the inhabited, civilised world — the Roman Empire as understood by its subjects. “All the world” (WEB) is vague. “The inhabited world” captures the imperial scope Luke intends without over-claiming."
     },
     {
+     "v": "2:2",
+     "original": "apographē prōtē … hēgemoneuontos tēs Syrias Kyrēniou",
+     "rendering": "this first registration … while Quirinius is governing Syria",
+     "why": "Josephus dates Quirinius’ census of Judea to AD 6, about ten years after Herod’s death; Luke sets the birth in Herod’s days (1:5). Some read prōtē as “before” (the registration before Quirinius’), others suppose an earlier census. The question is still open."
+    },
+    {
      "v": "2:7",
-     "original": "phatsnē",
+     "original": "phatnē",
      "rendering": "feeding trough",
-     "why": "Phatsnē is a feeding trough or manger — the concrete, unglamorous object. “Manger” has become so churchy it no longer registers. “Feeding trough” restores the shock of the image: a newborn king in an animal’s food box."
+     "why": "Phatnē is a feeding trough or manger — the concrete, unglamorous object. “Manger” has become so churchy it no longer registers. “Feeding trough” restores the shock of the image: a newborn king in an animal’s food box."
     },
     {
      "v": "2:7",
@@ -20646,7 +20652,7 @@
      "v": "2:14",
      "original": "eudokias (genitive)",
      "rendering": "among the people of his favor",
-     "why": "The genitive eudokias (“of favor/goodwill”) is the better-attested reading (P75, ס, B, A). The nominative eudokia (“goodwill toward men”, KJV/WEB) entered via later manuscripts. The genitive means “people marked by God’s favor” — not humanity in general, but those on whom God’s grace rests. This is a Lukan theme: the upside-down kingdom, the lowly favored."
+     "why": "The genitive eudokias (“of favor/goodwill”) is the better-attested reading (Codex Sinaiticus, Alexandrinus, Vaticanus and Bezae, and the Latin). The nominative eudokia (“goodwill toward men”, KJV/WEB) entered via later manuscripts. The genitive means “people marked by God’s favor” — not humanity in general, but those on whom God’s grace rests. This is a Lukan theme: the upside-down kingdom, the lowly favored."
     },
     {
      "v": "2:19",
@@ -20664,7 +20670,7 @@
      "v": "2:36",
      "original": "Phanouel",
      "rendering": "Phanuel",
-     "why": "The Greek is Phanoúēl. The WEB renders this as “Penuel,” the Hebrew form of the name (the place where Jacob wrestled). The Greek form is Phanuel. Since we are translating from the Greek text, Phanuel is correct."
+     "why": "The Greek is Phanouēl, the Greek form of Penuel, “face of God,” the place where Jacob wrestled (Gen 32:30). The Fireside keeps the Greek spelling, as the WEB does."
     },
     {
      "v": "2:48",
@@ -20727,7 +20733,7 @@
     },
     {
      "v": "3:5",
-     "original": "pharángx",
+     "original": "pharangx",
      "rendering": "ravine",
      "why": "Pharagx is a ravine, a gorge — a steep-sided cleft in the land. The standard “valley” is too gentle. The landscape of the Isaiah quotation is dramatic and rugged. Ravines will be filled in. Mountains will be levelled. The scale of transformation is geological."
     },
@@ -20793,7 +20799,7 @@
     },
     {
      "v": "3:16",
-     "original": "en pnēumati hagiō kai pyri",
+     "original": "en pneumati hagiō kai pyri",
      "rendering": "in the Holy Spirit and in fire",
      "why": "The “and fire” is not a separate baptism from the Spirit — it is one baptism in both. Fire in this context is ambiguous in the best way: purifying fire (refiner’s fire, Isaiah 48:10) and consuming fire (the judgment of v.17). The same Spirit-and-fire will fall on some to purify and on others to consume. Luke develops this at Pentecost (Acts 2), where tongues of fire rest on the disciples."
     },
@@ -20979,7 +20985,7 @@
     },
     {
      "v": "4:33",
-     "original": "pneuma daimoniou akathártou",
+     "original": "pneuma daimoniou akathartou",
      "rendering": "a spirit of an unclean demon",
      "why": "Luke’s phrase is unusual and precise: not just an unclean spirit (Mark’s language) but a spirit of an unclean demon — stacking the terms. The redundancy emphasizes contamination, otherness, something that does not belong in the holy assembly. The synagogue is supposed to be a clean place. This is a confrontation."
     },
@@ -21024,6 +21030,12 @@
      "original": "dei me euangelisasthai",
      "rendering": "I must proclaim",
      "why": "Dei means it is necessary, it must happen — a word of divine compulsion in Luke. Jesus uses it at key moments to express the necessity driving his mission: he must be in his Father’s house (2:49), he must proclaim the good news (4:43), he must go to Jerusalem (13:33), the Son of Man must suffer (9:22). The dei is not external obligation but the inner logic of his calling."
+    },
+    {
+     "v": "4:44",
+     "original": "tēs Ioudaias",
+     "rendering": "of Judea",
+     "why": "The oldest manuscripts read “Judea”; later ones and the KJV read “Galilee,” to match Mark 1:39. Luke can use Judea for the whole land of the Jews (7:17; 23:5). NA28 reads Judea."
     }
    ],
    "outro": [
@@ -21045,27 +21057,27 @@
     },
     {
      "v": "5:4",
-     "original": "epí to bathos",
+     "original": "epi to bathos",
      "rendering": "the deep water",
      "why": "Bathos means depth — the deep part, the open water away from the shallows where the fish are in daylight. Simon has just spent all night working the shallows and caught nothing. Jesus tells him to go out to the deep and try again, in full daylight, when experienced fishermen would not expect a catch. The command is counterintuitive. Simon’s obedience is therefore the more striking."
     },
     {
      "v": "5:5",
-     "original": "epití sō rhēmati",
+     "original": "epiti sō rhēmati",
      "rendering": "on your word",
      "why": "Rhēma again — a specific spoken word, a particular utterance. Simon does not say ‘because you told me to’ or ‘since you asked.’ He says: on your word. He is staking his professional judgment on a single utterance from a carpenter-teacher who has just been using his boat as a pulpit. The phrase is an act of faith rendered in the most understated possible way."
     },
     {
      "v": "5:8",
-     "original": "prosepeêten tois gonasin",
+     "original": "prosepesen tois gonasin",
      "rendering": "falls down at Jesus’ knees",
      "why": "Prospiptō means to fall toward, to throw oneself down. The specific detail — at his knees, not at his feet — is Luke’s alone. Simon is on the boat, in the middle of a haul that is sinking the vessel, and he collapses to his knees in front of Jesus. The physical posture is worship and terror at once."
     },
     {
      "v": "5:8",
-     "original": "anēr hamartolos",
+     "original": "anēr hamartōlos",
      "rendering": "I’m a sinful man",
-     "why": "Anēr hamartolos — a sinful man. Not ‘I have committed sins’ but ‘this is what I am.’ Simon’s response to holiness is not gratitude or amazement but self-knowledge. He sees himself clearly for the first time and it undoes him. The same pattern appears in Isaiah 6:5 (‘Woe to me, I am ruined, for I am a man of unclean lips’) and Job 42:5–6. The encounter with the holy produces not comfort but exposure."
+     "why": "Anēr hamartōlos — a sinful man. Not ‘I have committed sins’ but ‘this is what I am.’ Simon’s response to holiness is not gratitude or amazement but self-knowledge. He sees himself clearly for the first time and it undoes him. The same pattern appears in Isaiah 6:5 (‘Woe to me, I am ruined, for I am a man of unclean lips’) and Job 42:5–6. The encounter with the holy produces not comfort but exposure."
     },
     {
      "v": "5:10",
@@ -21174,7 +21186,7 @@
     },
     {
      "v": "5:31",
-     "original": "iatrós",
+     "original": "iatros",
      "rendering": "a doctor",
      "why": "Iatros is a physician — Luke’s own profession according to tradition (Colossians 4:14). The doctor illustration may be the one moment in the gospel where we hear Luke’s own vocation echoed in the words of Jesus. Whether coincidence or not, the image is exactly right: a doctor goes to the sick, not to demonstrate affinity with sickness but because the sick are the ones who need him."
     },
@@ -21189,7 +21201,7 @@
     },
     {
      "v": "5:35",
-     "original": "apathēē",
+     "original": "aparthē",
      "rendering": "taken away",
      "why": "Apairō means to take away by force, to remove — it is a violent word. The bridegroom is not simply absent; he is taken. This is the first hint in Luke’s gospel of a violent end. The shadow falls across the wedding feast image just for a moment, then passes. The disciples would not have understood it yet. The reader of the full story does."
     },
@@ -21222,6 +21234,12 @@
      "original": "psōchontes tais chersin",
      "rendering": "rubbing them in their hands",
      "why": "Psōchō means to rub, to crush between the fingers. Luke’s detail is specific: the disciples are rubbing the grain in their hands to separate the kernels from the husks. This is what triggers the Pharisaic objection — rubbing grain is a form of threshing, and threshing is work, and work is prohibited on the Sabbath. The physical detail makes the controversy concrete rather than abstract."
+    },
+    {
+     "v": "6:1",
+     "original": "en sabbatō",
+     "rendering": "one Sabbath",
+     "why": "Later manuscripts and the KJV read en sabbatō deuteroprōtō, “on the second sabbath after the first,” a word found nowhere else. Jerome asked his teacher Gregory of Nazianzus what it meant and got a joke for an answer. The oldest manuscripts lack it, and NA28 leaves it out."
     },
     {
      "v": "6:7",
@@ -21308,7 +21326,7 @@
      "v": "6:27",
      "original": "agapate tous echthrous",
      "rendering": "love your enemies",
-     "why": "Agapaō is not the same as liking, enjoying, or feeling warmly toward. It is a word for deliberate, chosen, active goodwill — the will to seek another’s genuine good regardless of feeling. Echthrós means an enemy, a hated one — not a mild annoyance or a rival but someone actively opposed to you, someone who wishes you harm. Jesus is not asking his listeners to feel fond of their enemies. He is asking them to choose their enemies’ good anyway."
+     "why": "Agapaō is not the same as liking, enjoying, or feeling warmly toward. It is a word for deliberate, chosen, active goodwill — the will to seek another’s genuine good regardless of feeling. Echthros means an enemy, a hated one — not a mild annoyance or a rival but someone actively opposed to you, someone who wishes you harm. Jesus is not asking his listeners to feel fond of their enemies. He is asking them to choose their enemies’ good anyway."
     },
     {
      "v": "6:28",
@@ -21480,9 +21498,9 @@
     },
     {
      "v": "7:37",
-     "original": "hamārtolos",
+     "original": "hamartōlos",
      "rendering": "who is a sinner",
-     "why": "Hamārtolos — a sinner — is used here without qualification. Luke does not tell us what her sin is. Speculation about prostitution is ancient but not textual. What Luke tells us is that the town knows her, that the Pharisee knows her, and that she knows herself. She carries a public identity as a sinner. Whatever her story, it has been decided for her by others."
+     "why": "Hamartōlos — a sinner — is used here without qualification. Luke does not tell us what her sin is. Speculation about prostitution is ancient but not textual. What Luke tells us is that the town knows her, that the Pharisee knows her, and that she knows herself. She carries a public identity as a sinner. Whatever her story, it has been decided for her by others."
     },
     {
      "v": "7:38",
@@ -21615,7 +21633,7 @@
     },
     {
      "v": "8:35",
-     "original": "parà tous podas tou Iēsou",
+     "original": "para tous podas tou Iēsou",
      "rendering": "sitting at Jesus’ feet",
      "why": "To sit at someone’s feet is the posture of a disciple — the learner at the feet of the teacher (Acts 22:3, Paul at the feet of Gamaliel). The man who was naked and living among tombs is now clothed, seated, and in the posture of a disciple. The restoration is complete and its form is deliberate. He is not merely sane; he is oriented toward Jesus."
     },
@@ -21635,6 +21653,12 @@
      "why": "Luke’s interweaving of the two stories contains a hidden symmetry: Jairus’s daughter is twelve years old (v.42); the woman has been bleeding for twelve years (v.43). The girl has lived her entire life in the shadow of the woman’s suffering. The woman has suffered for as long as the girl has been alive. Luke places these two figures — one at the threshold of death, one at the threshold of restoration — in deliberate parallel. Both are addressed as ‘daughter’ (v.48, v.54 in some manuscripts)."
     },
     {
+     "v": "8:43",
+     "original": "iatrois prosanalōsasa holon ton bion",
+     "rendering": "though she had spent all she had on doctors",
+     "why": "Missing from P75 and Codex Vaticanus; NA28 prints it in brackets. Mark is harsher: she “has grown worse” under many doctors (Mark 5:26). Luke, by tradition a physician (Col 4:14), says only that no one could heal her."
+    },
+    {
      "v": "8:44",
      "original": "tou kraspedou",
      "rendering": "the fringe of his garment",
@@ -21650,7 +21674,7 @@
      "v": "8:48",
      "original": "thygatēr",
      "rendering": "Daughter",
-     "why": "This is the only time in the gospels that Jesus directly addresses a woman as ‘daughter.’ The word is tender, relational, and elevating: she who has been ritually unclean for twelve years, who touched him in a crowd without permission, is addressed by Jesus as family. The healing of her body and the restoration of her social identity happen in the same sentence."
+     "why": "She is the one woman Jesus calls ‘daughter’ to her face (Matthew and Mark tell the same scene). The word is tender, relational, and elevating: she who has been ritually unclean for twelve years, who touched him in a crowd without permission, is addressed by Jesus as family. The healing of her body and the restoration of her social identity happen in the same sentence."
     },
     {
      "v": "8:52–53",
@@ -21792,7 +21816,7 @@
     },
     {
      "v": "9:35",
-     "original": "ho eklelgmenos",
+     "original": "ho eklelegmenos",
      "rendering": "my Chosen",
      "why": "The voice at the Transfiguration differs slightly from the voice at the baptism (3:22). At the baptism: ‘You are my Son, the Beloved.’ Here: ‘This is my Son — my Chosen.’ The word is eklelegmenos — the chosen one, the elect. This title draws on Isaiah 42:1 (‘my servant whom I uphold, my chosen, in whom my soul delights’) — the first Servant Song. The mountain voice identifies Jesus as the Isaianic Servant: the one chosen for suffering, not despite his glory but as the expression of it."
     },
@@ -21822,6 +21846,12 @@
      "original": "tēn analempseos autou",
      "rendering": "his being taken up",
      "why": "Analēmpsis — taking up, assumption. The days of his analēmpsis are being completed — a word that points forward to the ascension (Acts 1:2 uses the same root). The journey to Jerusalem is not merely toward death; it is toward a taking up. Luke frames the cross and the ascension as a single movement: going up to Jerusalem in order to be taken up to God."
+    },
+    {
+     "v": "9:55",
+     "original": "strapheis de epetimēsen autois",
+     "rendering": "But he turns and rebukes them",
+     "why": "Later manuscripts and the KJV add “even as Elias did” to v.54, and here “Ye know not what manner of spirit ye are of. For the Son of man is not come to destroy men’s lives, but to save them.” The earliest manuscripts have neither, and NA28 leaves both out."
     },
     {
      "v": "9:58",
@@ -21857,7 +21887,7 @@
      "v": "10:1",
      "original": "hebdomēkonta [dyo]",
      "rendering": "seventy-two",
-     "why": "The manuscript tradition is divided between seventy (P75, B, and some others) and seventy-two (P45, א, A, C, and others). The NA28 follows seventy-two. Both numbers carry resonance: seventy evokes the seventy elders of Israel (Numbers 11:16–25) and the seventy nations of Genesis 10; seventy-two is the number of nations in the LXX version of Genesis 10 and also the number of elders in some traditions. Either way, Luke signals a mission that extends beyond Israel. The Twelve were sent to Israel; this larger group goes ahead into every place Jesus is about to enter."
+     "why": "The manuscript tradition is divided between seventy-two (P75, B, D and others) and seventy (א, A, C and most later manuscripts, followed by the KJV). The NA28 reads seventy-two, with “two” in brackets. Both numbers carry resonance: seventy evokes the seventy elders of Israel (Numbers 11:16–25) and the seventy nations of Genesis 10; seventy-two is the number of nations in the LXX version of Genesis 10 and also the number of elders in some traditions. Either way, Luke signals a mission that extends beyond Israel. The Twelve were sent to Israel; this larger group goes ahead into every place Jesus is about to enter."
     },
     {
      "v": "10:2",
@@ -21894,13 +21924,13 @@
     },
     {
      "v": "10:20",
-     "original": "ta onomata hymōn engegraptài en tois ouranois",
+     "original": "ta onomata hymōn engegraptai en tois ouranois",
      "rendering": "your names are written in heaven",
-     "why": "Engegraptài is a perfect passive — your names have been written and remain written. The register of heaven is a standing document in which their names already appear. This is the ground of joy that exceeds even the joy of effective ministry: not what you have accomplished but that you are known. The verb is perfect: the writing is done and permanent."
+     "why": "Engegraptai is a perfect passive — your names have been written and remain written. The register of heaven is a standing document in which their names already appear. This is the ground of joy that exceeds even the joy of effective ministry: not what you have accomplished but that you are known. The verb is perfect: the writing is done and permanent."
     },
     {
      "v": "10:21",
-     "original": "ēgalliasāto en tō pneumati tō hagiō",
+     "original": "ēgalliasato en tō pneumati tō hagiō",
      "rendering": "he rejoices in the Holy Spirit",
      "why": "Agalliao — to leap for joy, to exult — the same word used of John leaping in Elizabeth’s womb (1:44) and of Mary’s spirit exulting (1:47). Luke notes that this joy is specifically in the Holy Spirit: it is not merely human happiness but Spirit-prompted exultation. This is the only place in the gospels where Jesus is explicitly described as rejoicing. The occasion is the revelation of the kingdom to the simple and its concealment from the sophisticated."
     },
@@ -21939,7 +21969,7 @@
     },
     {
      "v": "10:31",
-     "original": "antipar0113lthen",
+     "original": "antiparēlthen",
      "rendering": "passes by on the other side",
      "why": "Antiparerchomai — to go past on the opposite side, to cross to the other side of the road and continue. The verb is used twice: for the priest (v.31) and the Levite (v.32). It is not that they fail to notice the man; it is that they actively move to the other side to avoid him. Their avoidance is deliberate. The standard explanation — that a priest could not touch a corpse without becoming ritually unclean — is plausible but not stated. Jesus does not excuse them; he simply records what they did."
     },
@@ -21972,7 +22002,7 @@
     },
     {
      "v": "10:39",
-     "original": "parà tous podas tou kyriou",
+     "original": "para tous podas tou kyriou",
      "rendering": "sits at the Lord’s feet",
      "why": "As at 8:35 (the Gerasene demoniac restored to his right mind, sitting at Jesus’ feet) and Acts 22:3 (Paul educated at the feet of Gamaliel), sitting at someone’s feet is the posture of a disciple receiving instruction. Mary takes the posture of a male student in a rabbinic learning relationship. In first-century Judaism, women were not expected or typically permitted to be taught Torah as disciples. Luke notes it without comment — which is itself a comment."
     },
@@ -22122,7 +22152,7 @@
     },
     {
      "v": "11:39",
-     "original": "harpage kai ponerías",
+     "original": "harpage kai ponerias",
      "rendering": "greed and wickedness",
      "why": "Harpage means plunder, rapacity, greed that seizes what belongs to others. Poneria means wickedness, moral corruption. Jesus names the inside of the Pharisees’ cup with two concrete words: they have taken what is not theirs and they are morally corrupt. The external ritual cleansing of cups and dishes is a practiced performance of purity that conceals these realities."
     },
@@ -22140,7 +22170,7 @@
     },
     {
      "v": "11:44",
-     "original": "tà mnēmeia tà adela",
+     "original": "ta mnēmeia ta adela",
      "rendering": "unmarked graves",
      "why": "An unmarked grave was a source of ritual pollution: walking over one, even unknowingly, conveyed corpse-impurity (Numbers 19:16). In the dry season in Palestine, graves could be invisible under the dust. Jesus says the Pharisees are like unmarked graves — those who interact with them contract impurity without knowing it. The image is the inverse of the whitewashed tombs in Matthew 23:27: those are visibly impressive but inwardly full of death; Luke’s version is invisible, unseen, all the more dangerous for it."
     },
@@ -22380,7 +22410,7 @@
     },
     {
      "v": "13:15",
-     "original": "hypokritài",
+     "original": "hypokritai",
      "rendering": "Hypocrites",
      "why": "The plural is striking — Jesus addresses the synagogue ruler but uses the plural. The hypocrisy is not individual but systemic: the whole religious apparatus that objects to healing on the Sabbath while routinely untying animals on the Sabbath. The argument is a fortiori — from the lesser to the greater. If you untie an ox for water — a purely practical action for an animal — how much more should this daughter of Abraham be untied from eighteen years of bondage?"
     },
@@ -22470,7 +22500,7 @@
     },
     {
      "v": "13:34",
-     "original": "hōs ornis tà heautēs nossion",
+     "original": "hon tropon ornis tēn heautēs nossian",
      "rendering": "the way a hen gathers her chicks",
      "why": "The image of God as a bird gathering and sheltering appears in Deuteronomy 32:11 (an eagle), Psalm 17:8, 36:7, 57:1, 61:4, 91:4 (wings). Jesus applies the image to himself: he is the one who has been trying to gather Jerusalem’s children. This is a claim of divine identity embedded in a maternal image — Jesus using feminine imagery for his own longing. The tenderness of the image makes the ‘you were not willing’ (ouk ēthelēsate) all the more devastating. The failure is not the hen’s; it is the chicks’ refusal to come."
     },
@@ -22483,7 +22513,7 @@
     {
      "v": "13:35",
      "original": "ho erchomenos en onomati kyriou",
-     "rendering": "Blesséd is he who comes in the name of the Lord",
+     "rendering": "Blessed is he who comes in the name of the Lord",
      "why": "Psalm 118:26 — the great Hallel psalm sung at Passover. The crowd will shout these words at the triumphal entry (19:38). Jesus quotes it here as the condition of Jerusalem’s seeing him again: you will not see me until you say this. Whether this refers to the triumphal entry, to the second coming, or to the eschatological recognition of Israel is debated. Luke may intend all three as a single movement: the entry that precedes the passion, the passion that precedes the resurrection, the resurrection that precedes the parousia. The psalm binds them together."
     }
    ],
@@ -22527,7 +22557,7 @@
     },
     {
      "v": "14:7",
-     "original": "tous keklemenous… tàs prōtoklisias",
+     "original": "tous keklemenous… tas prōtoklisias",
      "rendering": "the guests choosing the places of honour",
      "why": "Prōtoklisia means the first reclining place — the position of greatest honour at the table, closest to the host. In a Greco-Roman triclinium, the seating arrangement was a precise social map: where you reclined announced your rank and the host’s estimation of you to everyone present. Jesus observes the guests jockeying for position and responds not with a reprimand but with a parable. The parable is simultaneously practical social wisdom and a theological statement about the kingdom’s inversions."
     },
@@ -22581,7 +22611,7 @@
     },
     {
      "v": "14:18",
-     "original": "apò miàs pantes",
+     "original": "apo mias pantes",
      "rendering": "one after another",
      "why": "Literally: from one — all of them. The phrase indicates unanimity and sequence: they all begin making excuses, one by one, starting from the first. The three excuses that follow are each implausible in different ways. No one buys a field without inspecting it first. No one buys oxen without testing them first. The newly-married man’s excuse doesn’t even have a polite formula attached — he simply says he can’t come. The escalating casualness of the refusals reflects escalating contempt for the host."
     },
@@ -22599,7 +22629,7 @@
     },
     {
      "v": "14:24",
-     "original": "oudēis tōn keKlEménōn",
+     "original": "oudeis tōn keklēmenōn",
      "rendering": "not one of those who were invited",
      "why": "The final statement is absolute and irrevocable. The originally invited guests — those who received the advance invitation, who said yes, who then declined when the moment came — will taste nothing. Their refusal at the moment of fulfillment is permanent. The parable does not leave room for a late arrival; the door is shut by the fullness of the house. Every seat has been taken by someone who came."
     },
@@ -22731,9 +22761,9 @@
     },
     {
      "v": "15:16",
-     "original": "ekeràtiōn… oudēis edidou",
+     "original": "keratiōn… oudeis edidou",
      "rendering": "he longs… no one gives",
-     "why": "Epithumeo — to desire intensely, to long for — is the word used of sinful desire in many contexts (it is the word used in the tenth commandment’s LXX translation). Here it describes desperate hunger: he longs for the pods the pigs eat. The pigs — unclean animals in Jewish law — are being fed while he starves. He has sunk below the level of animals considered impure. And oudēis edidou — no one gave him anything. The passive abandonment of the sentence lands quietly and completely."
+     "why": "Epithumeo — to desire intensely, to long for — is the word used of sinful desire in many contexts (it is the word used in the tenth commandment’s LXX translation). Here it describes desperate hunger: he longs for the pods the pigs eat. The pigs — unclean animals in Jewish law — are being fed while he starves. He has sunk below the level of animals considered impure. And oudeis edidou — no one gave him anything. The passive abandonment of the sentence lands quietly and completely."
     },
     {
      "v": "15:17",
@@ -22755,7 +22785,7 @@
     },
     {
      "v": "15:20",
-     "original": "epepesen epi ton trachylon autou kai katephilesen auton",
+     "original": "epepesen epi ton trachēlon autou kai katephilesen auton",
      "rendering": "falls on his neck and kisses him again and again",
      "why": "Epipiptō — to fall upon, to throw oneself on. The father throws himself on the son’s neck — an embrace so complete the son can barely speak his prepared speech. Kataphileo — the kata- prefix intensifying phileo — means to kiss repeatedly, tenderly, fervently. Not a formal greeting kiss but an outpouring of physical affection. The son’s speech (v.21) is nearly identical to what he rehearsed (vv.18–19) — but he is never able to finish it. The request to be made a hired servant is cut off before it can be spoken. The father’s embrace pre-empts the negotiation."
     },
@@ -22779,7 +22809,7 @@
     },
     {
      "v": "15:29",
-     "original": "oudépote entolēn sou parēlthon",
+     "original": "oudepote entolēn sou parēlthon",
      "rendering": "I never once disobeyed your orders",
      "why": "Oudepote — never, not once. Parēlthon — I transgressed, I went past. The older son’s self-description is that of perfect obedience — and the word for disobeying is parerchesthai, to pass by, to go around. It is the same verb used for the priest and Levite passing by the wounded man (10:31–32) and for the Pharisees passing over justice (11:42). The older son has never passed by his father’s commands — but in his furious refusal to go in, he is now passing by his father’s joy."
     },
@@ -22821,7 +22851,7 @@
     },
     {
      "v": "16:6–7",
-     "original": "hekatòn batous elaiou… hekatòn korous sitou",
+     "original": "hekaton batous elaiou… hekaton korous sitou",
      "rendering": "a hundred measures of oil… a hundred measures of wheat",
      "why": "A batos of olive oil was approximately 37 litres; a hundred batos was roughly 3,700 litres — the yield of many olive trees, worth a substantial sum. A koros of wheat was approximately 370 litres; a hundred koros was a large grain harvest. The debts being reduced are not trivial adjustments; they represent significant commercial obligations. Reducing them by 50% and 20% respectively is a substantial, costly act. The question of whether the manager is cutting the interest component (which would have been illegal under Jewish law) or reducing his own commission has been debated for centuries."
     },
@@ -22829,7 +22859,7 @@
      "v": "16:8",
      "original": "epainesen ho kyrios ton oikonomon tēs adikias",
      "rendering": "the master commends the dishonest manager",
-     "why": "One of the most debated verses in Luke. Who is ‘the master’ here — the rich man of the parable, or Jesus commending the example? Most likely the rich man of the parable: even he acknowledges the shrewdness. The commendation is not of the dishonesty but of the phronímōs — the shrewdness, the practical wisdom of using what you have before it runs out. The manager saw his crisis coming, assessed his resources, and acted decisively. Jesus holds this up not as a moral model but as an example of urgent, resourceful action in the face of an approaching reckoning."
+     "why": "One of the most debated verses in Luke. Who is ‘the master’ here — the rich man of the parable, or Jesus commending the example? Most likely the rich man of the parable: even he acknowledges the shrewdness. The commendation is not of the dishonesty but of the phronimōs — the shrewdness, the practical wisdom of using what you have before it runs out. The manager saw his crisis coming, assessed his resources, and acted decisively. Jesus holds this up not as a moral model but as an example of urgent, resourceful action in the face of an approaching reckoning."
     },
     {
      "v": "16:8",
@@ -22911,7 +22941,7 @@
     },
     {
      "v": "16:22",
-     "original": "apēnechthē hypò tōn angelōn",
+     "original": "apēnechthē hypo tōn angelōn",
      "rendering": "carried by the angels to Abraham’s side",
      "why": "Apophero — to carry away, to transport. The angels carry Lazarus — he who could not carry himself, who was laid at the gate and left there, is now borne aloft. The contrast with the rich man is total: the rich man ‘is buried’ (etaphe — a single verb, no angels, no ceremony described beyond the interment). Lazarus’ death receives a sentence of transport and arrival; the rich man’s receives a sentence of burial."
     },
@@ -22923,7 +22953,7 @@
     },
     {
      "v": "16:24",
-     "original": "odynōmai en tē phlogí taytē",
+     "original": "odynōmai en tē phlogi taytē",
      "rendering": "I am in agony in this flame",
      "why": "Odynaomai means to be in acute pain, to suffer intensely — the same word used of Mary and Joseph’s anguish searching for the boy Jesus (2:48) and of the rich man’s plea being mirrored in Abraham’s reply (v.25: odynasai). The word appears only four times in Luke-Acts: twice here. The physical specificity — a tongue that needs cooling, a finger dipped in water — makes the scene visceral and immediate."
     },
@@ -23013,7 +23043,7 @@
     },
     {
      "v": "17:13",
-     "original": "Epistāta",
+     "original": "Epistata",
      "rendering": "Master",
      "why": "Epistatēs means overseer, commander, the one who stands over — a title of authority used by the disciples for Jesus in Luke (5:5, 8:24, 8:45, 9:33, 9:49). It is specifically a Lukan word; the other gospels use Rabbi or Teacher in equivalent moments. All ten lepers — including the Samaritan — use this title. They address him with the same word as the disciples. Their need has made them his community before they even know what he will do."
     },
@@ -23049,7 +23079,7 @@
     },
     {
      "v": "17:18",
-     "original": "allà ouch heurethēsan… ei mē o allogenes",
+     "original": "alla ouch heurethēsan… ei mē o allogenes",
      "rendering": "except this foreigner",
      "why": "Allogenes means one of another race, a foreigner, a person from outside the covenant people — from allos (other) and genos (race, kind). It is a stronger word than ‘stranger’ or ‘outsider’; it marks ethnic and religious otherness explicitly. The nine who did not return were presumably Jewish — the ones with the most reason, by covenant expectation, to know how to respond to God’s gift. The one who returned was the one with the least claim. Luke has been making this observation since chapter 4 (Elijah and the widow of Sidon; Elisha and Naaman the Syrian). It does not get easier to hear."
     },
@@ -23064,7 +23094,7 @@
     },
     {
      "v": "17:20",
-     "original": "metà paratrēseōs",
+     "original": "meta paratrēseōs",
      "rendering": "with things to be observed",
      "why": "Paratērēsis means observation, watching for signs — from paratēreō, the same word used of the Pharisees watching Jesus for violations (6:7, 14:1). The kingdom does not come with the kind of observable, sign-readable arrival that people are watching for. It cannot be tracked and predicted by those who know how to read such things. The irony is precise: the Pharisees who are expert watchers are told that watching is exactly the wrong approach to the kingdom."
     },
@@ -23235,9 +23265,9 @@
     },
     {
      "v": "18:27",
-     "original": "ta adynata para anthrōpois dynata parà tō theō estin",
+     "original": "ta adynata para anthrōpois dynata para tō theō estin",
      "rendering": "What is impossible with people is possible with God",
-     "why": "Adynatos — impossible, without power (a- privative + dynatos, powerful). The salvation of the wealthy is impossible with human means — no religious effort, no moral achievement, no act of will can produce the transformation required. But parà tō theō, with God, beside God, in God’s presence — the impossible becomes possible. The grammar is not merely consoling; it is precise: with people, no. With God, yes. The distinction is not small."
+     "why": "Adynatos — impossible, without power (a- privative + dynatos, powerful). The salvation of the wealthy is impossible with human means — no religious effort, no moral achievement, no act of will can produce the transformation required. But para tō theō, with God, beside God, in God’s presence — the impossible becomes possible. The grammar is not merely consoling; it is precise: with people, no. With God, yes. The distinction is not small."
     },
     {
      "heading": "V. The Third Passion Prediction (18:31–34)"
@@ -23259,7 +23289,7 @@
     },
     {
      "v": "18:35",
-     "original": "typhlos tis ekatheto parà tēn hodon epaitōn",
+     "original": "typhlos tis ekatheto para tēn hodon epaitōn",
      "rendering": "a blind man is sitting by the road begging",
      "why": "Three present participles that place the scene in continuous motion: sitting, begging, existing in this condition as his ongoing state. He is not passing through; this road is his life. Jericho is eighteen kilometres from Jerusalem — Jesus is almost at the end of the journey he set his face to complete in 9:51. The blind man at the road’s edge is the last person he heals before entering the holy city."
     },
@@ -23271,7 +23301,7 @@
     },
     {
      "v": "18:39",
-     "original": "ekrazen… megà màllon",
+     "original": "ekrazen… mega mallon",
      "rendering": "he cries out all the more",
      "why": "Krazeō — to cry out, to scream, to shout. The crowd rebukes him; he cries louder. The imperfect tense (ekrazen) means he keeps crying out — continuously, repeatedly. The rebuke does not silence him; it increases his volume. This is the persistent widow’s quality applied to a single desperate moment: the refusal to be quieted when the need is real and the source of help is within range."
     },
@@ -23315,7 +23345,7 @@
      "v": "19:2",
      "original": "architelōnēs",
      "rendering": "chief tax collector",
-     "why": "Architelōnēs is a word found nowhere else in ancient Greek literature — a hapax legomenon in the entire known corpus. Luke apparently coins or records a unique term: the arch- prefix indicates Zacchaeus is not merely a tax collector but a superintendent of tax collectors, the head of the regional taxation operation. Jericho was a major customs post on the trade route between Peraea and Judea. Zacchaeus runs the whole system. His wealth is proportional to his authority over it."
+     "why": "Architelōnēs appears only here in the Bible and is very rare in Greek outside it. The arch- prefix indicates Zacchaeus is not merely a tax collector but a superintendent of tax collectors, the head of the regional taxation operation. Jericho was a major customs post on the trade route between Peraea and Judea. Zacchaeus runs the whole system. His wealth is proportional to his authority over it."
     },
     {
      "v": "19:4",
@@ -23331,9 +23361,9 @@
     },
     {
      "v": "19:8",
-     "original": "hystās de Zakchaios… idou",
+     "original": "statheis de Zakchaios… idou",
      "rendering": "Zacchaeus stands there and says",
-     "why": "The standing (stas — aorist participle, taking a deliberate posture) and the idou (look, behold — a particle of formal declaration) give Zacchaeus’ speech the quality of a public announcement. He is not whispering to Jesus privately; he is making a declaration before the grumbling crowd. The present tense didomi (I give) and apodidoō (I restore) are debated: are these habitual present tenses (this is what I already do) or instantaneous presents (this is what I am doing now)? Either way, the declaration is public and binding."
+     "why": "The standing (statheis — aorist participle, taking a deliberate posture) and the idou (look, behold — a particle of formal declaration) give Zacchaeus’ speech the quality of a public announcement. He is not whispering to Jesus privately; he is making a declaration before the grumbling crowd. The present tense didōmi (I give) and apodidōmi (I restore) are debated: are these habitual present tenses (this is what I already do) or instantaneous presents (this is what I am doing now)? Either way, the declaration is public and binding."
     },
     {
      "v": "19:8",
@@ -23351,14 +23381,14 @@
      "v": "19:10",
      "original": "zētēsai kai sōsai to apolōlos",
      "rendering": "to seek and to save the lost",
-     "why": "The three verbs of Luke 15 — seek, find, rejoice — are compressed here into the mission statement of the Son of Man. Zēteō (to seek), sōzō (to save), apollŭmi (to lose, perish — the word running through all three parables of chapter 15). Zacchaeus is the culminating example of the lost being found: a chief tax collector, publicly shamed, economically compromised, unable to see over the crowd — and found by Jesus before he could be found by anyone else."
+     "why": "The three verbs of Luke 15 — seek, find, rejoice — are compressed here into the mission statement of the Son of Man. Zēteō (to seek), sōzō (to save), apollymi (to lose, perish — the word running through all three parables of chapter 15). Zacchaeus is the culminating example of the lost being found: a chief tax collector, publicly shamed, economically compromised, unable to see over the crowd — and found by Jesus before he could be found by anyone else."
     },
     {
      "heading": "II. The Parable of the Ten Minas (19:11–27)"
     },
     {
      "v": "19:11",
-     "original": "parachrēma… anādeiknysthai",
+     "original": "parachrēma… anaphainesthai",
      "rendering": "about to appear at once",
      "why": "Parachrēma means immediately, at once, right now. The crowd supposes the kingdom is about to appear immediately because they are near Jerusalem and have just witnessed the Zacchaeus episode. The parable is a direct corrective: the king goes away to a distant country before returning to reign. There is an interval — the interval of the disciples’ faithful or faithless stewardship — between the departure and the return. The kingdom does not arrive on the schedule the crowd is expecting."
     },
@@ -23580,7 +23610,7 @@
     },
     {
      "v": "20:47",
-     "original": "katēsthiousin tàs oikias tōn chērōn",
+     "original": "katēsthiousin tas oikias tōn chērōn",
      "rendering": "devour widows’ houses",
      "why": "Katesthio means to eat down, to consume completely — to devour. The scribes who perform elaborate religious devotion are simultaneously consuming the estates of widows — possibly by acting as financial trustees or estate managers for vulnerable women and exploiting that position. The juxtaposition is deliberately savage: lengthy prayers and devoured widows in the same sentence. The heavier judgment (perissoteron krima) falls on those whose religious performance conceals economic predation. The next scene — a widow giving her last two coins at the temple — is the immediate illustration."
     }
@@ -23639,14 +23669,14 @@
      "v": "21:19",
      "original": "en tē hypomonei hymōn",
      "rendering": "By your endurance",
-     "why": "Hypomonē — patient endurance, the capacity to remain under a heavy load without collapsing, the same word from the Sower parable (8:15). The disciples gain their lives (psychàs) not by escaping suffering but by enduring it. Ktàomai means to acquire, to win, to gain — as a soldier gains ground or a merchant gains profit. Endurance is the means by which the self is acquired, secured, made truly one’s own. The paradox is consistent with everything Luke has said about losing and finding life (9:24, 17:33)."
+     "why": "Hypomonē — patient endurance, the capacity to remain under a heavy load without collapsing, the same word from the Sower parable (8:15). The disciples gain their lives (psychas) not by escaping suffering but by enduring it. Ktaomai means to acquire, to win, to gain — as a soldier gains ground or a merchant gains profit. Endurance is the means by which the self is acquired, secured, made truly one’s own. The paradox is consistent with everything Luke has said about losing and finding life (9:24, 17:33)."
     },
     {
      "heading": "III. The Destruction of Jerusalem (21:20–24)"
     },
     {
      "v": "21:20",
-     "original": "kukloumenēn hypò stratopedōn",
+     "original": "kukloumenēn hypo stratopedōn",
      "rendering": "surrounded by armies",
      "why": "Kykloō means to encircle, to surround on all sides. Stratopedon is an army camp, a military force in battle array. The sign Jesus gives for the desolation of Jerusalem is not supernatural but military and historical: when armies surround the city, flee. This is notably different from Mark’s version (13:14), which speaks of ‘the abomination of desolation.’ Luke’s version is more historically explicit, which is why many scholars believe Luke writes after AD 70 and shapes the discourse in light of what actually happened."
     },
@@ -23654,7 +23684,7 @@
      "v": "21:22",
      "original": "hēmerai ekdikēseōs",
      "rendering": "days of vengeance",
-     "why": "Ekdikēsis means justice, vengeance, the righting of wrongs — the same root as the widow’s cry in 18:3 (give me justice). The days of vengeance are days when God’s justice is executed — not arbitrary destruction but the fulfillment of everything written (pantà ta gegrammēna). The fall of Jerusalem is framed as a scripturally necessary event, the consequence of the city’s rejection of its visitation (19:44). Luke draws a direct line from the weeping over Jerusalem to its destruction."
+     "why": "Ekdikēsis means justice, vengeance, the righting of wrongs — the same root as the widow’s cry in 18:3 (give me justice). The days of vengeance are days when God’s justice is executed — not arbitrary destruction but the fulfillment of everything written (panta ta gegrammēna). The fall of Jerusalem is framed as a scripturally necessary event, the consequence of the city’s rejection of its visitation (19:44). Luke draws a direct line from the weeping over Jerusalem to its destruction."
     },
     {
      "v": "21:24",
@@ -23679,7 +23709,7 @@
     },
     {
      "v": "21:28",
-     "original": "anakyptete kai eparate tas kephalàs hymōn",
+     "original": "anakyptete kai eparate tas kephalas hymōn",
      "rendering": "stand up and lift your heads",
      "why": "Anakyptō — to raise oneself up, to lift the head, to look up — the same root as the word for the crippled woman who could not straighten up (anakuptein, 13:11). When the signs of cosmic dissolution appear, the disciples are not to cower or flee; they are to raise their heads. The redemption (apolytrosis — a liberation word, the buying-back of a captive) is drawing near. The signs that produce terror in the nations produce expectation in those who belong to the Son of Man."
     },
@@ -23700,7 +23730,7 @@
     },
     {
      "v": "21:34",
-     "original": "baretōsin… mēpote epistē eph’ hymàs aiphnidios hē hēmera",
+     "original": "baretōsin… mēpote epistē eph’ hymas aiphnidios hē hēmera",
      "rendering": "your hearts are not weighed down… catch you off guard",
      "why": "Bareō means to weigh down, to burden, to make heavy — the same word used of the disciples heavy with sleep at the Transfiguration (9:32). Aiphnidios means sudden, unexpected, coming without warning. The trap image (pagis) is precise: a trap closes on an animal precisely when the animal is not watching for it. The three threats — dissipation (kraipale, the headache and nausea of overindulgence), drunkenness (methe), and the anxieties of life (merimna biōtike, the same word from the Sower parable) — are not dramatic vices but ordinary dullings of attention."
     },
@@ -23712,7 +23742,7 @@
     },
     {
      "v": "21:37–38",
-     "original": "tàs dē nyktas… tò prōi",
+     "original": "tas dē nyktas… to prōi",
      "rendering": "every night… early in the morning",
      "why": "The closing verses establish the daily rhythm of the final days in Jerusalem: teaching in the temple by day, sleeping on the Mount of Olives by night, the crowds coming early to hear him. The mountain where he sleeps is the mountain from which he will be taken to his arrest (22:39). The people coming early in the morning are hanging on the words of a man who will be dead before the week is out. Luke places this quiet daily rhythm directly before the passion narrative as a final portrait of Jesus in his last days: present, teaching, accessible, sleeping under the open sky."
     }
@@ -23745,15 +23775,21 @@
     },
     {
      "v": "22:15",
-     "original": "epithymia epethēmesa",
+     "original": "epithymia epethymēsa",
      "rendering": "I have longed and longed",
-     "why": "A Hebrew-style emphatic construction using the noun and verb from the same root: epithymia epethŭmesa — with desire I have desired, I have intensely longed. The same construction appears in Luke 15:16 (the Prodigal Son longing for the pigs’ food) and in the LXX for strong desire. Jesus’ longing to eat this Passover with his disciples is the deepest personal desire he expresses in the gospel. He is about to suffer; he wants this meal first, with these people."
+     "why": "A Hebrew-style emphatic construction using the noun and verb from the same root: epithymia epethymēsa — with desire I have desired, I have intensely longed. The same construction appears in Luke 15:16 (the Prodigal Son longing for the pigs’ food) and in the LXX for strong desire. Jesus’ longing to eat this Passover with his disciples is the deepest personal desire he expresses in the gospel. He is about to suffer; he wants this meal first, with these people."
     },
     {
      "v": "22:19",
      "original": "eis tēn emēn anamnēsin",
      "rendering": "in remembrance of me",
      "why": "Anamnēsis means remembrance, memorial, the active recalling of a person or event into present reality. In the LXX it is used for the memorial portions of sacrifices offered before God — not merely mental recollection but a making-present of the past act. When the disciples do this in remembrance of Jesus, they are not simply thinking about him; they are performing the act that makes his sacrifice present in the room. The word carries cultic weight the English ‘remembrance’ can lose."
+    },
+    {
+     "v": "22:19",
+     "original": "to hyper hymōn didomenon",
+     "rendering": "which is given for you",
+     "why": "Codex Bezae and some Old Latin manuscripts end the verse at “This is my body” and leave out v.20. Westcott and Hort followed them; nearly every other witness has the longer text, and NA28 prints it. Only Luke and Paul (1 Cor 11:24) have the command to remember."
     },
     {
      "v": "22:20",
@@ -23784,9 +23820,9 @@
     },
     {
      "v": "22:31",
-     "original": "exetēsato hymàs tou siníiàsai",
+     "original": "exētēsato hymas tou siniasai",
      "rendering": "Satan has demanded to have you all",
-     "why": "Exaiteōmai means to ask for, to demand for oneself — with the force of a legal petition. Satan has filed a claim against the disciples, demanding to have them. The plural hymàs — you all — is significant: Satan’s demand is for all of them, not just Peter. The sifting (siniasai — to put through a sieve) is an image of violent testing that separates what is genuine from what is not. The prayer for Peter specifically is the one act standing between Peter and destruction."
+     "why": "Exaiteōmai means to ask for, to demand for oneself — with the force of a legal petition. Satan has filed a claim against the disciples, demanding to have them. The plural hymas — you all — is significant: Satan’s demand is for all of them, not just Peter. The sifting (siniasai — to put through a sieve) is an image of violent testing that separates what is genuine from what is not. The prayer for Peter specifically is the one act standing between Peter and destruction."
     },
     {
      "v": "22:32",
@@ -23807,7 +23843,7 @@
      "v": "22:43–44",
      "original": "thromboi haimatos",
      "rendering": "drops of blood",
-     "why": "Verses 43–44 — the angel strengthening Jesus and the sweat becoming like drops of blood — are absent from some early manuscripts (P75, א, A, B and others) and present in others. The NA28 includes them with brackets indicating uncertainty. Whether original or an early addition, the content is theologically consistent with Luke’s portrait of a Jesus who is genuinely, physically agonized. Thrombos means a clot, a thick drop — the sweat is not merely heavy; it falls in clots like blood. The agony (agōnia — the word of athletic contest pushed to the extreme) is physiological as well as spiritual."
+     "why": "Verses 43–44 — the angel strengthening Jesus and the sweat becoming like drops of blood — are absent from some early manuscripts (P75, A, B and others; a corrector struck them from Codex Sinaiticus, and another restored them) and present in others. The NA28 prints them in double brackets, its mark for very early additions; the Fireside prints them plainly. Whether original or an early addition, the content is theologically consistent with Luke’s portrait of a Jesus who is genuinely, physically agonized. Thrombos means a clot, a thick drop — the sweat is not merely heavy; it falls in clots like blood. The agony (agōnia — the word of athletic contest pushed to the extreme) is physiological as well as spiritual."
     },
     {
      "v": "22:45",
@@ -23877,13 +23913,13 @@
     },
     {
      "v": "23:4",
-     "original": "ouден aition heurískō",
+     "original": "ouden aition heuriskō",
      "rendering": "I find no guilt in this man",
      "why": "Aition means cause, ground, reason for a charge — the legal basis for a conviction. Pilate uses this word or its equivalent three times in the chapter (vv.4, 14, 22). Three declarations of innocence by the Roman authority constitute Luke’s clearest statement that the crucifixion is a judicial murder: Rome’s own representative finds no legal basis for the death sentence, and capitulates to political pressure anyway."
     },
     {
      "v": "23:12",
-     "original": "Philíoi dē egenonto… en autē tē hēmera",
+     "original": "Philoi de egenonto… en autē tē hēmera",
      "rendering": "become friends… that very day",
      "why": "The detail is peculiar and precise: Herod and Pilate were previously enemies; they become friends on the day they collaborate in the trial of Jesus. Luke does not explain the prior enmity or comment on the irony. Acts 4:27 will cite this as a fulfilment of Psalm 2:1–2 (‘the rulers take counsel together, against the Lord and against his Anointed’). The friendship sealed in the condemnation of the innocent is Luke’s quiet indictment of both men."
     },
@@ -23912,7 +23948,7 @@
      "v": "23:34",
      "original": "Pater, aphes autois",
      "rendering": "Father — forgive them",
-     "why": "Verse 34a is absent from some important manuscripts (P75, א, B, D and others) but present in others. The NA28 includes it with brackets. Whether original or very early, the prayer is entirely consistent with Luke’s theology: Jesus forgives from the cross using the same aphiemi (release, forgive) that has been his characteristic word throughout the gospel (5:20–24, 7:47–48, 11:4). The ‘they don’t know what they are doing’ is not an excuse but an explanation that makes the forgiveness more rather than less extraordinary."
+     "why": "Verse 34a is absent from some important manuscripts (P75, א, B, D and others) but present in others. The NA28 prints it in double brackets; the Fireside prints it plainly. Whether original or very early, the prayer is entirely consistent with Luke’s theology: Jesus forgives from the cross using the same aphiemi (release, forgive) that has been his characteristic word throughout the gospel (5:20–24, 7:47–48, 11:4). The ‘they don’t know what they are doing’ is not an excuse but an explanation that makes the forgiveness more rather than less extraordinary."
     },
     {
      "v": "23:43",
@@ -23984,6 +24020,18 @@
      "why": "Lēros means idle talk, nonsense, drivel — what someone says when they are delirious or raving. The word is used in medical texts for the confused speech of a fever patient. The apostles do not merely doubt the women’s report; they classify it as the kind of thing a sick or irrational person says. The resurrection is received first as medical nonsense. This is the honest record of how the disciples initially responded."
     },
     {
+     "v": "24:12",
+     "original": "ho de Petros anastas edramen epi to mnēmeion",
+     "rendering": "But Peter gets up and runs to the tomb",
+     "why": "Left out by Codex Bezae and the Old Latin, which also lack words in 24:3, 6, 36, 40, 51 and 52. Westcott and Hort called these “Western non-interpolations” and doubted them. P75, copied about AD 200, has them all, and NA28 prints them."
+    },
+    {
+     "v": "24:13",
+     "original": "apechousan stadious hexēkonta",
+     "rendering": "about seven miles",
+     "why": "Sixty stadia. Codex Sinaiticus and a few others read 160, which fits Emmaus-Nicopolis, the site Eusebius and Jerome named, about twenty miles from Jerusalem. Sixty suits a walk there and back in one evening (v.33)."
+    },
+    {
      "heading": "II. The Road to Emmaus (24:13–35)"
     },
     {
@@ -23994,7 +24042,7 @@
     },
     {
      "v": "24:17",
-     "original": "skēthropoloi",
+     "original": "skythrōpoi",
      "rendering": "their faces downcast",
      "why": "Skythrōpos means with a gloomy, sad, downcast face — from skythrō (sullen, dark) and ops (face). The word appears only here in the New Testament. The two disciples stop walking when Jesus asks his question. Their stopping and their faces tell the whole story before they speak: they are people for whom everything has gone wrong."
     },
@@ -24018,7 +24066,7 @@
     },
     {
      "v": "24:30–31",
-     "original": "klasas epídidou… dienoichthēsan hoi ophthalmoi",
+     "original": "klasas epedidou… dienoichthēsan hoi ophthalmoi",
      "rendering": "breaks and gives… their eyes are opened",
      "why": "The three eucharistic verbs from 9:16 (the feeding of the five thousand) — takes, blesses, breaks, gives — appear again. At the moment of the breaking and giving, the eyes are opened (dienoichthēsan — divine passive, opened from outside themselves). Recognition comes in the same gesture that the feeding and the Last Supper used. The Emmaus disciples recognise the risen Jesus in the breaking of bread — the first eucharistic recognition of the resurrection. And then he vanishes. He is known in the moment of breaking; the moment is enough."
     },
@@ -24039,9 +24087,9 @@
     },
     {
      "v": "24:41",
-     "original": "eti de apistountōn autōn apo tēs charàs",
+     "original": "eti de apistountōn autōn apo tēs charas",
      "rendering": "while they still cannot believe for joy",
-     "why": "One of the most psychologically acute observations in the resurrection narratives. They cannot believe — not from scepticism but from joy. The joy is too large; it overwhelms the capacity to process what is happening. Apisteō apo tēs charàs — disbelieving from joy, overcome by the very emotion the good news produces. Luke names this as a recognisable human state: there is a kind of joy so complete that it prevents belief precisely because the thing being believed is too good."
+     "why": "One of the most psychologically acute observations in the resurrection narratives. They cannot believe — not from scepticism but from joy. The joy is too large; it overwhelms the capacity to process what is happening. Apisteō apo tēs charas — disbelieving from joy, overcome by the very emotion the good news produces. Luke names this as a recognisable human state: there is a kind of joy so complete that it prevents belief precisely because the thing being believed is too good."
     },
     {
      "v": "24:44",
@@ -24057,16 +24105,16 @@
     },
     {
      "v": "24:49",
-     "original": "epàggelian tou patros mou",
+     "original": "epangelian tou patros mou",
      "rendering": "the promise of my Father",
-     "why": "The promise — epàngelia — is the Holy Spirit, the fulfilment of the Father’s promised gift (see Acts 1:4–5, 2:33). Power from on high (ex hypsous) — from the heights, from heaven — is the Spirit’s gift descending. The disciples are told to wait in Jerusalem until this clothing (endysesthe — dressed in, enveloped in) with power arrives. The gospel ends with the disciples waiting for the next beginning."
+     "why": "The promise — epangelia — is the Holy Spirit, the fulfilment of the Father’s promised gift (see Acts 1:4–5, 2:33). Power from on high (ex hypsous) — from the heights, from heaven — is the Spirit’s gift descending. The disciples are told to wait in Jerusalem until this clothing (endysesthe — dressed in, enveloped in) with power arrives. The gospel ends with the disciples waiting for the next beginning."
     },
     {
      "heading": "IV. The Ascension (24:50–53)"
     },
     {
      "v": "24:50",
-     "original": "epàras tas cheiras autou eulogēsen autous",
+     "original": "eparas tas cheiras autou eulogēsen autous",
      "rendering": "lifting up his hands, he blesses them",
      "why": "The priestly gesture of blessing with raised hands (Numbers 6:24–26, the Aaronic blessing) is Jesus’ final act. He leaves his disciples not with a command, not with a summary of doctrine, but with a blessing in the priestly posture. The last thing his hands do in Luke’s gospel is bless. Those hands that touched lepers and took children and broke bread and were shown to the disciples as proof of resurrection — they are raised in blessing at the end."
     },
@@ -24098,6 +24146,12 @@
      "original": "archē",
      "rendering": "where it all begins",
      "why": "Archē means beginning, origin, the first principle of a thing. Mark’s opening word echoes Genesis 1:1 in the LXX. He signals new creation from the first syllable."
+    },
+    {
+     "v": "1:1",
+     "original": "huiou theou",
+     "rendering": "the Son of God",
+     "why": "Missing from a few early copies, including the first hand of Codex Sinaiticus; most manuscripts have it, and NA28 prints it in brackets. The title frames the book: God says it (1:11), unclean spirits cry it (3:11), and no human says it until the centurion at the cross (15:39)."
     },
     {
      "v": "1:2",
@@ -24191,7 +24245,7 @@
     },
     {
      "v": "1:36",
-     "original": "katedíōxen",
+     "original": "katediōxen",
      "rendering": "hunted for him",
      "why": "Katadiōkō means to pursue intently, to hunt down. Simon does not look; he hunts. He can only be found in the place of prayer."
     },
@@ -24199,7 +24253,7 @@
      "v": "1:41",
      "original": "splagchnistheis / orgistheis",
      "rendering": "moved in his very gut",
-     "why": "The most significant textual variant in Mark. The majority of manuscripts read splagchnistheis — moved with visceral compassion from the intestines. But ancient witnesses including Codex Bezae read orgistheis — he was angry. The principle of the harder reading applies. The translation follows the majority text; the note preserves the question."
+     "why": "The most significant textual variant in Mark. Most manuscripts read splagchnistheis — moved with visceral compassion from the intestines. But Codex Bezae and some Old Latin copies read orgistheis — he was angry — and on the principle of the harder reading some think it original. The translation follows NA28; the note preserves the question."
     },
     {
      "v": "1:43",
@@ -24238,7 +24292,7 @@
     },
     {
      "v": "2:5",
-     "original": "aphiontai…hamartiai",
+     "original": "aphientai…hamartiai",
      "rendering": "your sins are released",
      "why": "The present passive — they are being released, right now, by an action not the man’s own. This is not declaration of a past forgiveness but a release happening in the moment of speech."
     },
@@ -24279,6 +24333,12 @@
      "why": "Literally: to make a road. The disciples are not just walking but forging a path through the grain. The idiom suggests purposeful progress, perhaps even a slightly aggressive passage."
     },
     {
+     "v": "2:26",
+     "original": "epi Abiathar archiereōs",
+     "rendering": "in the time of Abiathar the high priest",
+     "why": "In 1 Samuel 21 the priest is Ahimelech, Abiathar’s father. Matthew and Luke drop the name. Epi can also mean “at the passage about” (as in 12:26): Abiathar was the famous priest of David’s story."
+    },
+    {
      "v": "2:27",
      "original": "dia ton anthrōpon",
      "rendering": "for the sake of the human",
@@ -24317,7 +24377,7 @@
      "v": "3:5",
      "original": "met’ orgēs, syllypomenos epi tē pōrōsei",
      "rendering": "with anger — grieved at the hardness",
-     "why": "Two emotions held simultaneously. Pōrōsis: the medical term for the callous that forms on a bone after repeated fracture. Their hearts are not merely stubborn — they have undergone a hardening process."
+     "why": "Two emotions held simultaneously. Pōrōsis: the medical term for the callus that forms on a bone after repeated fracture. Their hearts are not merely stubborn — they have undergone a hardening process."
     },
     {
      "v": "3:6",
@@ -24348,6 +24408,12 @@
      "original": "hina ōsin met’ autou",
      "rendering": "so that they might be with him",
      "why": "The first and governing purpose of the appointment is not proclamation or exorcism but being with him. Presence comes before function throughout the gospel."
+    },
+    {
+     "v": "3:17",
+     "original": "Boanērges",
+     "rendering": "Sons of Thunder",
+     "why": "The Greek matches no Aramaic word exactly; perhaps bnei regesh, “sons of uproar.” James and John earn it in Luke 9:54, wanting to call fire down on a Samaritan village."
     },
     {
      "v": "3:19",
@@ -24439,7 +24505,7 @@
      "why": "Paradechomai means to receive alongside, to welcome in, to embrace. The good-soil hearers do not merely register the word — they welcome it as a guest and let it stay."
     },
     {
-     "v": "4:26–2⁹",
+     "v": "4:26–29",
      "original": "Unique to Mark",
      "rendering": "The only parable found only in Mark",
      "why": "Of the approximately thirty parables in the Synoptic Gospels, this is the one Mark alone preserves. Its central emphasis is the hiddenness and inevitability of growth — the kingdom comes whether human beings understand it or not."
@@ -24476,9 +24542,9 @@
     },
     {
      "v": "4:39",
-     "original": "siōpa, pephiōso",
+     "original": "siōpa, pephimōso",
      "rendering": "Silence. Be muzzled.",
-     "why": "Two commands. Siōpā — be silent. And pephiōso — be muzzled, stay muzzled. The same word used for the demon in 1:25. Jesus addresses the storm the way he addresses unclean spirits. The implication is not lost on the disciples."
+     "why": "Two commands. Siōpā — be silent. And pephimōso — be muzzled, stay muzzled. The same word used for the demon in 1:25. Jesus addresses the storm the way he addresses unclean spirits. The implication is not lost on the disciples."
     },
     {
      "v": "4:39",
@@ -24555,7 +24621,7 @@
      "v": "5:34",
      "original": "thygatēr",
      "rendering": "Daughter",
-     "why": "The only time in any of the four gospels that Jesus directly addresses a woman as daughter. The word confers belonging. She came as a stranger in the crowd; she leaves as family."
+     "why": "The only woman Jesus addresses as daughter (Matthew and Luke tell the same scene). The word confers belonging. She came as a stranger in the crowd; she leaves as family."
     },
     {
      "v": "5:41",
@@ -24620,7 +24686,7 @@
      "v": "6:34",
      "original": "esplagchnisthē",
      "rendering": "his heart breaks for them",
-     "why": "Splagchnizomai — the gut-word — appears for the third time in Mark. The compassion is never merely felt; in Mark it always produces action. Here it produces teaching; later it will produce feeding."
+     "why": "Splagchnizomai — the gut-word — appears for the second time in Mark. The compassion is never merely felt; in Mark it always produces action. Here it produces teaching; later it will produce feeding."
     },
     {
      "v": "6:34",
@@ -24650,7 +24716,7 @@
      "v": "6:52",
      "original": "pepōrōmenē ēn hē kardia autōn",
      "rendering": "their hearts were hardened",
-     "why": "Pōrōō — the medical callous-word. Mark used this in 3:5 for the Pharisees. Now he uses it for the disciples. The disciples are not immune to the hardening that afflicts the opponents of Jesus."
+     "why": "Pōrōō — the medical callus-word. Mark used this in 3:5 for the Pharisees. Now he uses it for the disciples. The disciples are not immune to the hardening that afflicts the opponents of Jesus."
     }
    ]
   },
@@ -24713,9 +24779,9 @@
     },
     {
      "v": "7:34",
-     "original": "anastenaxas",
+     "original": "estenaxen",
      "rendering": "sighs deeply",
-     "why": "Anastenazō — to groan upward, to sigh from the depths. The word occurs only here in the New Testament. The groan precedes the healing. It is not explained."
+     "why": "Stenazō — to groan, to sigh from the depths, the verb Paul uses for believers waiting to be set free (Rom 8:23). The groan precedes the healing. It is not explained."
     },
     {
      "v": "7:34",
@@ -24762,7 +24828,7 @@
      "v": "8:17",
      "original": "pepōrōmenēn echete tēn kardian",
      "rendering": "do you have hardened hearts?",
-     "why": "Pepōrōmenēn — the medical callous-word, appearing for the third time in Mark (3:5; 6:52; here). The disciples’ hardness is now named directly. The blindness about to be healed in vv. 22–26 is their blindness."
+     "why": "Pepōrōmenēn — the medical callus-word, appearing for the third time in Mark (3:5; 6:52; here). The disciples’ hardness is now named directly. The blindness about to be healed in vv. 22–26 is their blindness."
     },
     {
      "v": "8:19–20",
@@ -24825,9 +24891,9 @@
    "notes": [
     {
      "v": "9:1",
-     "original": "elēlythyëan en dynamei",
+     "original": "elēlythuian en dynamei",
      "rendering": "having come in power",
-     "why": "The perfect participle elēlythyëan — having come, standing arrived. En dynamei — in power — distinguishes this from other manifestations of the kingdom. What some present will see is the kingdom not merely announced but demonstrated with power."
+     "why": "The perfect participle elēlythuian — having come, standing arrived. En dynamei — in power — distinguishes this from other manifestations of the kingdom. What some present will see is the kingdom not merely announced but demonstrated with power."
     },
     {
      "v": "9:2",
@@ -24855,7 +24921,7 @@
     },
     {
      "v": "9:29",
-     "original": "en proseuche",
+     "original": "en proseuchē",
      "rendering": "except prayer",
      "why": "Prayer is not a method or technique. It is the orientation of total dependence on the source of power. The disciples’ failure is a failure of orientation, not of effort."
     },
@@ -24904,7 +24970,7 @@
      "v": "10:45",
      "original": "lytron anti pollōn",
      "rendering": "a ransom for many",
-     "why": "Lytron means a ransom — the price paid to release a prisoner. Anti pollōn — in place of many, as the substitution price. This is the only explicit statement of atonement theology in Mark, and it comes as the climax of the servant-greatness teaching."
+     "why": "Lytron means a ransom — the price paid to release a prisoner. Anti pollōn — in place of many, as the substitution price. This is Mark’s plainest word on why Jesus dies (compare 14:24), and it comes as the climax of the servant-greatness teaching."
     },
     {
      "v": "10:50",
@@ -24983,6 +25049,12 @@
      "why": "All — pantes — are alive to God. The phrase to him (autō) is the key: from God’s perspective, in God’s present, Abraham and Isaac and Jacob are living. Death is not the final category in the grammar of God."
     },
     {
+     "v": "12:29",
+     "original": "Akoue, Israēl",
+     "rendering": "Hear, O Israel",
+     "why": "Only Mark has Jesus begin with the Shema (Deut 6:4), the prayer Jews say morning and evening. Love for God rests on who God is: one."
+    },
+    {
      "v": "12:37",
      "original": "ho polys ochlos ēkouen autou hēdeōs",
      "rendering": "the large crowd hears him gladly",
@@ -24992,7 +25064,7 @@
      "v": "12:42",
      "original": "lepta dyo, ho estin kodrantēs",
      "rendering": "two lepta — which is a quadrans",
-     "why": "Mark translates for his Roman audience: two lepta (the smallest Jewish coin) equals one quadrans (the smallest Roman coin). The translation is Mark’s own explanation, confirming the Roman provenance of his gospel."
+     "why": "Mark translates for his Roman audience: two lepta (the smallest Jewish coin) equals one quadrans (the smallest Roman coin). The translation is Mark’s own explanation, one hint that he wrote for Rome."
     },
     {
      "v": "12:44",
@@ -25048,7 +25120,7 @@
    "notes": [
     {
      "v": "14:3",
-     "original": "syntripsa sa tēn alabastron",
+     "original": "syntripsasa tēn alabastron",
      "rendering": "breaking the jar",
      "why": "Syntribō — to break thoroughly, to shatter. She does not open the jar carefully and pour a measured amount. She breaks it entirely. The act is irreversible. Nothing is held back."
     },
@@ -25089,6 +25161,12 @@
      "why": "The name is significant. Jesus does not say Peter — the rock-name. He says Simon — the name he had before the call. In the moment of failure, the old name returns. The gap between who Peter is called to be and who he is in this moment is contained in the single word."
     },
     {
+     "v": "14:51",
+     "original": "neaniskos … sindona",
+     "rendering": "a young man … a linen cloth",
+     "why": "Only Mark tells it. Both words return: Jesus is buried in a sindōn (15:46), and a neaniskos in white waits in the tomb (16:5). An old guess says the runaway was Mark himself."
+    },
+    {
      "v": "14:62",
      "original": "egō eimi",
      "rendering": "I am",
@@ -25097,7 +25175,7 @@
     {
      "v": "14:72",
      "original": "epibalōn eklaien",
-     "rendering": "he breaks down and wept",
+     "rendering": "he breaks down and weeps",
      "why": "The word suggests a body responding before the mind has finished processing: he breaks. Then he weeps. The moment is physical before it is emotional. Mark does not explain what Peter felt. He describes what his body did."
     }
    ]
