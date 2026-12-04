@@ -3,7 +3,11 @@ const fs=require('fs');
 const {Document,Packer,Paragraph,TextRun,Header,AlignmentType,SectionType,PageNumber,
   FootnoteReferenceRun,TabStopType,BorderStyle,LineRuleType}=require('docx');
 const BOOK=process.argv[2];
-const D=JSON.parse(fs.readFileSync(`/home/claude/print/${BOOK}.print.json`,'utf8'));
+// BOOK "VOL": every book in VOLBOOKS (a JSON list file) in one DOCX, run on: each book's title spans the page
+// width in its own continuous section, and its text follows in a two-column continuous section.
+const VOL=BOOK==='VOL';
+const LIST=VOL?JSON.parse(fs.readFileSync(process.env.VOLBOOKS||'/home/claude/print/vol/books.json','utf8')):[BOOK];
+const NEWPAGE=new Set((process.env.NEWPAGE||'').split(',').filter(Boolean));   // books that start a new page (e.g. Matthew)
 const GOLD='9B7B52',BROWN='5C3A1E',DARK='2C1A0E',BODY='1A1A1A';
 const F='Georgia';
 const SZ=+(process.env.SZ||17), LEAD=+(process.env.LEAD||200);   // 8.5 pt on 10 pt (LEAD in twips)
@@ -17,10 +21,12 @@ function fnPara(n){
       new TextRun({text:n.orig+'. ',font:F,size:FSZ,italics:true,color:DARK}),
       new TextRun({text:n.why,font:F,size:FSZ,color:BODY})]});
 }
+function bookParts(BOOK,bi){
+const D=JSON.parse(fs.readFileSync(`/home/claude/print/${BOOK}.print.json`,'utf8'));
 const children=[];
-children.push(new Paragraph({alignment:AlignmentType.CENTER,spacing:{before:240,after:60},
-  children:[new TextRun({text:BOOK.toUpperCase(),font:F,size:40,bold:true,color:DARK,characterSpacing:60})]}));
-children.push(new Paragraph({alignment:AlignmentType.CENTER,spacing:{before:0,after:200},
+children.push(new Paragraph({alignment:AlignmentType.CENTER,keepNext:true,keepLines:true,pageBreakBefore:VOL&&NEWPAGE.has(BOOK),spacing:{before:(VOL&&bi>0&&!NEWPAGE.has(BOOK))?320:(VOL?0:240),after:40},
+  children:[new TextRun({text:'BK'+bi,font:F,size:2,color:'FFFFFF'}),new TextRun({text:BOOK.toUpperCase(),font:F,size:VOL?30:40,bold:true,color:DARK,characterSpacing:VOL?30:60})]}));
+children.push(new Paragraph({alignment:AlignmentType.CENTER,keepNext:true,spacing:{before:0,after:VOL?160:200},
   border:{bottom:{style:BorderStyle.SINGLE,size:6,color:GOLD,space:6}},
   children:[new TextRun({text:'The Fireside Bible',font:F,size:16,italics:true,color:BROWN})]}));
 const body=[];
@@ -58,15 +64,26 @@ for(const c of Object.keys(D).sort((a,b)=>a-b)){
   // any notes whose verse wasn't placed: attach to the last paragraph
   for(const v of Object.keys(byV)) for(const n of byV[v]){ footnotes[fid]={children:[fnPara(n)]}; body.push(new Paragraph({children:[new FootnoteReferenceRun(fid)]})); fid++; }
 }
+return {children,body};
+}
 const hdr=(even)=>new Header({children:[new Paragraph({
   border:{bottom:{style:BorderStyle.SINGLE,size:4,color:GOLD,space:3}},spacing:{after:0},
   children:[new TextRun({text:'HEADMARK',font:F,size:15,color:'FFFFFF'})]})]});
 const page={size:{width:PW,height:PH},margin:{top:MT,bottom:MB,left:MI,right:MO,header:500,footer:400}};
+const sections=[];
+// VOL: one two-column section for the whole volume. (Continuous sections per book lose text in LibreOffice
+// when a balanced section ends on a page with footnotes, so each title sits in the column instead.)
+if(VOL){ const all=[]; LIST.forEach((bk,bi)=>{ const {children,body}=bookParts(bk,bi); all.push(...children,...body); });
+  sections.push({properties:{page,column:{count:2,space:300}},headers:{default:hdr(false),even:hdr(true)},children:all}); }
+else LIST.forEach((bk,bi)=>{
+  const {children,body}=bookParts(bk,bi);
+  const hd=bi===0?{headers:{default:hdr(false),even:hdr(true)}}:{};
+  const t1=bi===0?{}:{type:NEWPAGE.has(bk)?SectionType.NEXT_PAGE:SectionType.CONTINUOUS};
+  sections.push({properties:{page,...t1,column:{count:1}},...hd,children});
+  sections.push({properties:{page,type:SectionType.CONTINUOUS,column:{count:2,space:300}},children:body});
+});
 const doc=new Document({evenAndOddHeaderAndFooters:true,footnotes,
   styles:{characterStyles:[{id:'ChapMark',name:'ChapMark',run:{font:F,size:2,color:'FFFFFF'}},{id:'ChapNum',name:'ChapNum',run:{font:F,size:34,bold:true,color:GOLD}},{id:'FootnoteReference',name:'footnote reference',run:{superScript:true,size:11,italics:true,color:BROWN,font:F}}],
           paragraphStyles:[{id:'ChapRef',name:'ChapRef',run:{size:2,color:'FFFFFF',font:F},paragraph:{spacing:{before:0,after:0,line:20,lineRule:LineRuleType.EXACT}}},{id:'FootnoteText',name:'footnote text',run:{size:FSZ,font:F}}]},
-  sections:[
-   {properties:{page},headers:{default:hdr(false),even:hdr(true)},children},
-   {properties:{page,type:SectionType.CONTINUOUS,column:{count:2,space:300}},headers:{default:hdr(false),even:hdr(true)},children:body}
-  ]});
-Packer.toBuffer(doc).then(b=>{fs.writeFileSync(`/home/claude/print/${BOOK}_test.docx`,b);console.log('footnotes',fid-1,'paras',body.length);});
+  sections});
+Packer.toBuffer(doc).then(b=>{fs.writeFileSync(`/home/claude/print/${BOOK}_test.docx`,b);console.log('books',LIST.length,'footnotes',fid-1,'sections',sections.length);});
