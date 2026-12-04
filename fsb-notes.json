@@ -6599,7 +6599,7 @@
    "notes": [
     {
      "v": "1:1",
-     "original": "ērxato poieīn kai didāskein — began to do and to teach",
+     "original": "ērxato … poiein te kai didaskein — began to do and to teach",
      "rendering": "Theophilus, my first book told the story of everything Jesus began to do and to teach",
      "why": "Ērxato — began (aorist of archō — to begin, to be first). The verb is not incidental. If Acts is a sequel, what the Gospel records is what Jesus began; Acts is its continuation — what he continues to do through the Spirit and the community. The address to Theophilus ties this volume directly to Luke 1:3, forming a single literary and theological unit."
     },
@@ -6610,8 +6610,20 @@
      "why": "This single phrase is the structural outline of the entire book: Jerusalem (ch. 1–7), Judea and Samaria (ch. 8–12), the ends of the earth (ch. 13–28). It echoes Isaiah 49:6 — ‘that my salvation may reach to the end of the earth’ — marking the apostolic mission as the fulfilment of Israel’s servant calling. The geographic programme is simultaneously a theological one: the expansion of the witness is the expansion of the kingdom."
     },
     {
+     "v": "1:11",
+     "original": "houtōs eleusetai hon tropon etheasasthe auton",
+     "rendering": "He’ll come just as you watched him leave",
+     "why": "Only Luke counts forty days between the resurrection and the going up (v.3), and a cloud takes Jesus from view as at the transfiguration (Luke 9:34). The church keeps Ascension Day on the fortieth day of Easter. He leaves from the Mount of Olives (v.12), where Zechariah saw that “his feet will stand” on the last day (Zech 14:4)."
+    },
+    {
+     "v": "1:19",
+     "original": "Hakeldamach, tout’ estin chōrion haimatos",
+     "rendering": "Akeldama, which means Field of Blood",
+     "why": "Matthew tells Judas’ end differently: he hangs himself, and the priests buy a potter’s field with the returned coins (Matt 27:5–7). Here Judas buys the field himself and falls headlong. Both accounts call it the Field of Blood, and readers since Augustine have tried to join the two. The traditional site is in the Hinnom valley, south of Jerusalem."
+    },
+    {
      "v": "1:26",
-     "original": "edōkan klērous autoīs — they gave / cast lots for them",
+     "original": "edōkan klērous autois — they gave / cast lots for them",
      "rendering": "They draw lots for them, and the lot falls on Matthias. From then on he is counted with the eleven apostles.",
      "why": "This is the last occurrence of lot-casting in the New Testament. From Pentecost onward the community discerns by the Spirit’s direct guidance, not by chance. The detail quietly marks a threshold: the book opens with an old-covenant practice and closes with the Spirit directing the mission outward. The Twelve are reconstituted before Pentecost — the restoration of Israel’s twelve-tribe symbol precedes the Spirit’s outpouring."
     }
@@ -6624,15 +6636,15 @@
    "notes": [
     {
      "v": "2:2–4",
-     "original": "pnoēs baiaīas — of a violent wind/breath; glōssai — tongues / languages",
+     "original": "pnoēs biaias — of a violent wind/breath; glōssai — tongues / languages",
      "rendering": "All at once there’s a sound from the sky, like the roar of a strong wind",
      "why": "Pnoē — breath, wind (same root as pneuma — spirit). The sound is not the wind itself but like it — a comparison, not a meteorological event. Glōssai — the same word for the anatomical tongue and a human language. The fire ‘divides’ (diamerizomenai) and rests individually: the Spirit is simultaneously corporate (filling the house) and personal (resting on each one)."
     },
     {
      "v": "2:24",
-     "original": "lusas tas ōdīnas tou thanātou — loosing the birth-pangs of death",
+     "original": "lysas tas ōdinas tou thanatou — loosing the birth-pangs of death",
      "rendering": "But God raised him up. God broke the birth-pangs of death and set him free",
-     "why": "Ōīdīn — birth-pang, labour pain. The image is startling: death itself has birth-pangs that God loosens. Some scholars see a Hebrew idiom behind this (chebelē māwet — the ropes of death, Ps 18:5), rendered as ōdīnas in the LXX. Either way, the resurrection is not a gentle resuscitation but the violent breaking of death’s grip. The word ‘impossible’ (ouk ēn dunaton) is equally stark: it was metaphysically inconceivable that death could retain him."
+     "why": "Ōdin — birth-pang, labour pain. The image is startling: death itself has birth-pangs that God loosens. Some scholars see a Hebrew idiom behind this (chevlei mavet — the cords of death, Ps 18:4), rendered as ōdinas in the LXX. Either way, the resurrection is not a gentle resuscitation but the violent breaking of death’s grip. The word ‘impossible’ (ouk ēn dynaton) is equally stark: it was metaphysically inconceivable that death could retain him."
     },
     {
      "v": "2:42",
@@ -6649,9 +6661,15 @@
    "notes": [
     {
      "v": "3:6",
-     "original": "argýrion kai chrýson ouk hypārchei moi — silver and gold I do not have",
+     "original": "argyrion kai chrysion ouk hyparchei moi — silver and gold I do not have",
      "rendering": "But Peter says, “I have no silver, no gold. But I’ll give you what I do have. In the name of Jesus the Messiah",
-     "why": "The contrast is precise and deliberate: what the man expects (alms — eleemosūnē) and what he receives (healing in the name of Jesus) define the economy of the resurrection. The formula is memorable: I have no x, but what I have I give. The name (onoma) of Jesus is not an incantation; it is the agent of power — a claim Peter will make explicit before the council in 4:12."
+     "why": "The contrast is precise and deliberate: what the man expects (alms — eleēmosynē) and what he receives (healing in the name of Jesus) define the economy of the resurrection. The formula is memorable: I have no x, but what I have I give. The name (onoma) of Jesus is not an incantation; it is the agent of power — a claim Peter will make explicit before the council in 4:12."
+    },
+    {
+     "v": "3:13",
+     "original": "edoxasen ton paida autou Iēsoun",
+     "rendering": "has brought glory to his Servant Jesus",
+     "why": "Pais means child or servant. Isaiah’s fourth servant song opens in the Greek, “my servant (pais) will understand, and will be lifted up and glorified greatly” (Isa 52:13), and Peter’s words echo it. Apart from a quotation of Isaiah (Matt 12:18), only these chapters of Acts call Jesus God’s pais (3:26; 4:27, 30)."
     },
     {
      "v": "3:15",
@@ -6680,15 +6698,27 @@
     },
     {
      "v": "4:13",
-     "original": "agrāmmatoi kai idiōtai — unlettered and ordinary men",
+     "original": "agrammatoi kai idiōtai — unlettered and ordinary men",
      "rendering": "They see how fearless Peter and John are, and they can tell these are unlettered men, ordinary folks with no training. It amazes them",
-     "why": "Agrāmmatos — one without formal scribal or rhetorical training. Idiōtēs — a private person, one without professional standing (the source of the English ‘idiot’, though the Greek simply means ‘layperson’ or ‘commoner’). The council’s astonishment is that these unaccredited men speak with such authority. The recognition that follows — ‘they had been with Jesus’ — is the answer: their formation is not institutional but personal."
+     "why": "Agrammatos — one without formal scribal or rhetorical training. Idiōtēs — a private person, one without professional standing (the source of the English ‘idiot’, though the Greek simply means ‘layperson’ or ‘commoner’). The council’s astonishment is that these unaccredited men speak with such authority. The recognition that follows — ‘they had been with Jesus’ — is the answer: their formation is not institutional but personal."
+    },
+    {
+     "v": "4:25",
+     "original": "ho tou patros hēmōn dia pneumatos hagiou stomatos Dauid paidos sou eipōn",
+     "rendering": "Through the Holy Spirit, by the mouth of our father David, your servant, you said",
+     "why": "The oldest manuscripts have a tangle here, word for word: “who of our father through the Holy Spirit mouth of David your servant saying.” Later manuscripts smoothed it, and the KJV reads “Who by the mouth of thy servant David hast said.” NA28 keeps the difficult reading; the Fireside renders its sense."
     },
     {
      "v": "4:32",
      "original": "kardia kai psychē mia — heart and soul one",
      "rendering": "The whole crowd of believers is one heart and one soul. Not one of them says of anything he owns, “That’s mine",
      "why": "The phrase echoes the Shema’s command to love God with all one’s heart and soul (Deut 6:5), here applied to the community’s internal unity. Kardia (heart — the seat of will and understanding) and psychē (soul — the whole person, the life) together describe a unity of purpose and being. The shared-possession practice that follows is not the cause of this unity but its expression: the inner oneness manifests as economic solidarity."
+    },
+    {
+     "v": "4:36",
+     "original": "Barnabas, ho estin methermēneuomenon huios paraklēseōs",
+     "rendering": "Barnabas (that means Son of Encouragement)",
+     "why": "The Aramaic behind the name may be bar nevu’ah, “son of prophecy,” and paraklēsis covers a prophet’s urging as well as comfort. Either way the name fits the man: he vouches for Saul (9:27), encourages the new church at Antioch (11:23), and takes on Mark when Paul will not (15:39)."
     }
    ]
   },
@@ -6708,6 +6738,18 @@
      "original": "peitharchein dei theō mallon ē anthrōpois — it is necessary to obey God rather than men",
      "rendering": "Peter and the apostles answer, “We have to obey God, not people.",
      "why": "The formula is absolute and programmatic: it echoes Socrates’ famous reply to the Athenian court (Plato, Apology 29d) and establishes a principle the community will apply throughout Acts. The verb dei — it is necessary, it must be — is the language of divine compulsion, the same word used in 1:16 (‘the Scripture had to be fulfilled’). The apostles are not being defiant; they are being obedient to a higher authority."
+    },
+    {
+     "v": "5:36",
+     "original": "anestē Theudas",
+     "rendering": "Some time ago Theudas came along, claiming to be somebody",
+     "why": "Josephus tells of a Theudas who led followers to the Jordan, promising to part it, and was beheaded under the governor Fadus, about AD 45 (Antiquities 20.97–98). That is a decade after Gamaliel speaks, and long after the revolt of Judas the Galilean in AD 6, whom Gamaliel names next (v.37). Either Luke slipped, or there were two men of this common name."
+    },
+    {
+     "v": "5:39",
+     "original": "mēpote kai theomachoi heurethēte",
+     "rendering": "You might even find yourselves fighting against God",
+     "why": "Gamaliel, Paul’s teacher (22:3), counsels patience: what people build falls apart. The Mishnah remembers him: “When Rabban Gamaliel the Elder died, the glory of the Torah ceased” (Sotah 9:15). His word theomachos, God-fighter, recalls Euripides’ Bacchae, where King Pentheus fights the god Dionysus and loses."
     },
     {
      "v": "5:41",
@@ -6749,21 +6791,33 @@
    "notes": [
     {
      "v": "7:35",
-     "original": "touto’n ho theōs archonta kai lutrōtēn apēstalken — this one God sent as ruler and redeemer",
+     "original": "touton ho theos kai archonta kai lytrōtēn apestalken — this one God sent as ruler and redeemer",
      "rendering": "This is the same Moses they had pushed away ... God sent him to be their ruler and their redeemer",
-     "why": "The rejected-and-sent pattern is the spine of Stephen’s argument. Moses was rejected by his people (‘who made you a ruler?’) and sent by God as ruler and lutrōtēs — redeemer, liberator, one who ransoms (from lytrō — to ransom). The word is rare but resonant: it points forward to the Messiah whom the same pattern will claim. The audience has already been told in 3:15 and 4:10 that the Jesus they rejected is the one God raised. Stephen is making the same argument from a longer arc of history."
+     "why": "The rejected-and-sent pattern is the spine of Stephen’s argument. Moses was rejected by his people (‘who made you a ruler?’) and sent by God as ruler and lytrōtēs — redeemer, liberator, one who ransoms (from lytroō — to ransom). The word is rare but resonant: it points forward to the Messiah whom the same pattern will claim. The audience has already been told in 3:15 and 4:10 that the Jesus they rejected is the one God raised. Stephen is making the same argument from a longer arc of history."
+    },
+    {
+     "v": "7:46",
+     "original": "skēnōma tō oikō Iakōb",
+     "rendering": "a dwelling place for the house of Jacob",
+     "why": "So read Vaticanus, Bezae and the first hand of Sinaiticus. Most later manuscripts and the KJV read “the God of Jacob,” matching the psalm Stephen echoes, where David vows to find “a dwelling for the Mighty One of Jacob” (Ps 132:5). NA28 prints “house,” the harder reading, and so does the Fireside."
     },
     {
      "v": "7:48",
-     "original": "all’ ouch ho hypsistos en cheiropoiqētois katoikei — the Most High does not dwell in things made by hands",
+     "original": "all’ ouch ho hypsistos en cheiropoiētois katoikei — the Most High does not dwell in things made by hands",
      "rendering": "Still, the Most High does not live in houses made by human hands. As the prophet says",
-     "why": "Cheiropoiqētos — made by human hands (cheir — hand; poieō — to make). The word recurs in the context of idols (Lev 26:1 LXX; Isaiah 2:18) and carries a polemical charge: to call the temple ‘made by hands’ is to put it in the category of idolatry. This is the charge latent in the false witnesses’ accusation (6:13–14). Stephen is not rejecting the temple but insisting that no building can contain the God who made heaven and earth."
+     "why": "Cheiropoiētos — made by human hands (cheir — hand; poieō — to make). The word recurs in the context of idols (Lev 26:1 LXX; Isaiah 2:18) and carries a polemical charge: to call the temple ‘made by hands’ is to put it in the category of idolatry. This is the charge latent in the false witnesses’ accusation (6:13–14). Stephen is not rejecting the temple but insisting that no building can contain the God who made heaven and earth."
     },
     {
      "v": "7:55–56",
      "original": "horais tōn ouranōn dianoigomenous — he sees the heavens opened",
      "rendering": "Stephen, though, is full of the Holy Spirit. He gazes up into heaven and sees God’s glory, and Jesus standing at God’s right hand.",
      "why": "The vision inverts Daniel 7:13–14: there the Son of Man comes to the Ancient of Days; here he stands at his right hand. The posture — standing rather than seated — may suggest readiness to receive the martyr, or it may be the posture of witness (a legal term: one who stands to give testimony). Stephen dies as a witness — martys — in both senses of the word that will come to define the community."
+    },
+    {
+     "v": "7:58",
+     "original": "neaniou kaloumenou Saulou",
+     "rendering": "a young man named Saul",
+     "why": "The book’s hero enters the story guarding the cloaks of the men who kill its first martyr. He approves of the killing (8:1) and then hunts the church (8:3). An old saying, often credited to Augustine, runs: had Stephen not prayed, the church would not have had Paul. Stephen prays for his killers as he dies (7:60)."
     }
    ]
   },
@@ -6779,10 +6833,16 @@
      "why": "Diasparēntes — scattered (from diaspairō — to scatter, the same root as diaspora). The scattering intended to silence the word instead multiplies it. The pattern is Lukan and theological: what appears to be defeat turns out to be advance. The word euangelizomenoi (preaching the good news) — the root of ‘evangelism’ and ‘gospel’ — is a participle of ongoing action: they go about continually announcing."
     },
     {
+     "v": "8:18",
+     "original": "prosēnenken autois chrēmata",
+     "rendering": "he offers them money",
+     "why": "Simon tries to buy the power to give the Spirit, and from his name the buying or selling of church office came to be called simony. Peter answers, “To ruin with you and your money both” (v.20). From Justin Martyr and Irenaeus on, the church remembered Simon Magus as the father of heresies."
+    },
+    {
      "v": "8:27",
-     "original": "Aithiops eunouchos dynastes Kandākēs — an Ethiopian eunuch, a court official of Candace",
+     "original": "Aithiops eunouchos dynastes Kandakēs — an Ethiopian eunuch, a court official of Candace",
      "rendering": "there’s a man from Ethiopia, a eunuch, a high official of the Kandake, the queen of the Ethiopians",
-     "why": "The description is precise and loaded. Ethiopian — from the ends of the earth (the geographic edge of the known world for ancient writers). Eunouchos — a castrated male, excluded from the assembly of Israel (Deut 23:1). Court official (dynastes) — a person of power and status. Isaiah 56:3–87 promises that the eunuch who keeps God’s covenant will receive ‘a name better than sons and daughters’ — the very passage the man may have been searching for as he read Isaiah."
+     "why": "The description is precise and loaded. Ethiopian — from the ends of the earth (the geographic edge of the known world for ancient writers). Eunouchos — a castrated male, excluded from the assembly of Israel (Deut 23:1). Court official (dynastes) — a person of power and status. Isaiah 56:3–7 promises that the eunuch who keeps God’s covenant will receive ‘a name better than sons and daughters’ — the very passage the man may have been searching for as he read Isaiah."
     },
     {
      "v": "8:35",
@@ -6810,16 +6870,34 @@
      "why": "The double address (Saoul, Saoul) echoes the divine calls of Moses (Ex 3:4) and Samuel (1 Sam 3:10) — a marker of solemn summons. The question and its answer establish the foundational Lukan theology of the body of Christ: to persecute the community is to persecute Jesus himself. The risen Lord identifies completely with those who bear his name. Saul’s persecution was directed at followers; the voice tells him he has been attacking the Lord."
     },
     {
+     "v": "9:6",
+     "original": "alla anastēthi kai eiselthe eis tēn polin",
+     "rendering": "Now get up and go into the city",
+     "why": "The KJV adds, before these words, “it is hard for thee to kick against the pricks. And he trembling and astonished said, Lord, what wilt thou have me to do?” Hardly any Greek manuscript has them here. They came from the Latin, which borrowed them from Paul’s later tellings (22:10; 26:14), and Erasmus put them into his Greek."
+    },
+    {
      "v": "9:15",
      "original": "skeuos eklogēs estin moi houtos — this one is a chosen vessel / instrument for me",
      "rendering": "But the Lord says to him, “Go. This man is the instrument I’ve chosen to carry my name before the nations and their kings",
-     "why": "Skeuos — a vessel, a container, a utensil (from skēnē — tent; the word Paul himself will use in 2 Cor 4:7 — ‘we have this treasure in jars of clay’). Eklogē — election, selection (from eklego — to choose out). The mission is threefold and deliberately ordered: Gentiles first, then kings, then the children of Israel. The one who persecuted the church now carries the name to the world."
+     "why": "Skeuos — a vessel, a container, a utensil (the word Paul himself will use in 2 Cor 4:7 — ‘we have this treasure in jars of clay’). Eklogē — election, selection (from eklegō — to choose out). The mission is threefold and deliberately ordered: Gentiles first, then kings, then the children of Israel. The one who persecuted the church now carries the name to the world."
+    },
+    {
+     "v": "9:18",
+     "original": "apepesan autou apo tōn ophthalmōn hōs lepides",
+     "rendering": "something like scales drops away from Saul’s eyes",
+     "why": "Lepis is a scale, as of a fish. In Tobit, the old man’s blindness peels away when his son rubs fish gall on his eyes (Tobit 11:13), with a verb from the same root. English took the phrase “the scales fell from his eyes” from this verse. Saul had been blind three days (v.9)."
     },
     {
      "v": "9:31",
      "original": "hē ekklesia … eichēn eirēnēn — the church had peace",
      "rendering": "So the church all through Judea and Galilee and Samaria has peace, and it is being built up",
      "why": "This is one of several summary verses in Acts — editorial pauses in which Luke steps back to describe the community’s state. Eirēnē — peace, wholeness, the Hebrew shalom: not merely the absence of persecution but the positive flourishing of the community. The three regions named — Judea, Galilee, Samaria — recall the geographic programme of 1:8. The community is now established across the territory Jesus himself walked."
+    },
+    {
+     "v": "9:36",
+     "original": "mathētria onomati Tabitha, hē diermēneuomenē legetai Dorkas",
+     "rendering": "a disciple named Tabitha (in Greek her name is Dorcas, which means Gazelle)",
+     "why": "Mathētria, a woman disciple, is used of no one else in the New Testament. Peter’s words, “Tabitha, get up” (v.40), are one letter from Jesus’ “Talitha koum” to Jairus’ daughter (Mark 5:41), and Peter was in that room too (Mark 5:37)."
     }
    ]
   },
@@ -6830,15 +6908,15 @@
    "notes": [
     {
      "v": "10:15",
-     "original": "ha ho theōs ekathārisen su mē koinou — what God has cleansed, do not call common",
+     "original": "ha ho theos ekatharisen sy mē koinou — what God has cleansed, do not call common",
      "rendering": "The voice speaks to him a second time: “What God has made clean, you must not call common.",
      "why": "Koinos — common, shared, unclean in the ritual sense (as opposed to hāgios — holy, set apart). The vision is about far more than food: its application is immediate in the arrival of Cornelius’s men (v. 19) and explicit in Peter’s own interpretation (v. 28 — ‘God has shown me that I should not call any person common or unclean’). The sheet of animals is an enacted parable: the boundary between clean and unclean has been redrawn by the God who made all things."
     },
     {
      "v": "10:34",
-     "original": "ouk estin prosōpolqēmptēs ho theōs — God is not a receiver of faces / a respecter of persons",
+     "original": "ouk estin prosōpolēmptēs ho theos — God is not a receiver of faces / a respecter of persons",
      "rendering": "Then Peter begins to speak: “Now I really see it. God doesn’t play favorites.",
-     "why": "Prosōpolqēmptia — partiality, literally ‘receiving of faces’ (prosōpon — face; lambanō — to receive/take). The idiom comes from the Hebrew nasa’ panim (to lift up the face — to show favour). God does not ‘lift the face’ of the powerful or the privileged. This is the most explicit statement of divine impartiality in Acts and the theological foundation of Gentile inclusion: no ethnic or national status can make one more or less acceptable to God."
+     "why": "Prosōpolēmpsia — partiality, literally ‘receiving of faces’ (prosōpon — face; lambanō — to receive/take). The idiom comes from the Hebrew nasa’ panim (to lift up the face — to show favour). God does not ‘lift the face’ of the powerful or the privileged. This is the most explicit statement of divine impartiality in Acts and the theological foundation of Gentile inclusion: no ethnic or national status can make one more or less acceptable to God."
     },
     {
      "v": "10:44",
@@ -6855,19 +6933,19 @@
    "notes": [
     {
      "v": "11:17",
-     "original": "tis ēmēn dynāmenos kōlyai ton theon — who was I, able to prevent God?",
+     "original": "egō tis ēmēn dynatos kōlysai ton theon — who was I, able to prevent God?",
      "rendering": "So who was I? Could I block God’s way",
      "why": "The rhetorical question is the argument’s pivot. Peter does not say ‘I decided to include Gentiles’; he says ‘God already acted — what could I do?” The theology is passive and doxological: the community’s role is not to decide who is in but to recognise what God has already done. The Jerusalem community’s silence (v. 18) is not agreement in principle but submission to fact: the Spirit has moved."
     },
     {
      "v": "11:19–20",
-     "original": "hoi men … oudēsī Ioudāiois … hoi de … Hellenas — some … only to Jews … but others … to Greeks",
+     "original": "hoi men … mēdeni … ei mē monon Ioudaiois … hoi de … Hellēnas — some … only to Jews … but others … to Greeks",
      "rendering": "They tell the message only to Jews ... start talking to Greeks as well",
      "why": "The contrast is Luke’s editorial observation: some scattered believers continue the Jewish-only mission; unnamed men from Cyprus and Cyrene cross the boundary without authorisation, without a vision, without an apostolic commission. They simply speak to Greeks. The hand of the Lord is with them (v. 21). The expansion of the mission is not always directed from the centre; it breaks out at the margins first."
     },
     {
      "v": "11:26",
-     "original": "christiānous prōtos en Antiocheia — Christians first in Antioch",
+     "original": "Christianous prōtos en Antiocheia — Christians first in Antioch",
      "rendering": "It’s in Antioch that the disciples are first called Christians (Messiah-people)",
      "why": "Christianos — a follower of Christ, formed on the Latin pattern used for members of a household or political faction (Herodians, Caesareans). The name may have been given by outsiders — a label that stuck and was eventually embraced. It marks the moment the movement is visible enough and distinct enough to be named from the outside. Antioch thus produces two things that define later Christianity: the Gentile church and the name by which it will be known."
     }
@@ -6882,19 +6960,31 @@
      "v": "12:5",
      "original": "proseuchē de ēn ektenōs ginomenē hypo tēs ekklesias pros ton theon peri autou — but earnest prayer was being made to God by the church for him",
      "rendering": "So there Peter sits, under lock and key. But the church never stops praying for him, pleading with God earnestly.",
-     "why": "Ektenōs — earnestly, intensely, stretched out (from ekteino — to stretch, to extend). The same word is used in Luke 22:44 of Jesus praying ‘more earnestly’ in Gethsemane. The imperfect tense (ginomenē) indicates continuous, ongoing prayer: the church is praying without ceasing while Peter sleeps. The irony of verse 15 — the praying community refuses to believe their prayer is answered — is tender rather than condemnatory."
+     "why": "Ektenōs — earnestly, intensely, stretched out (from ekteinō — to stretch, to extend). The same word is used in Luke 22:44 of Jesus praying ‘more earnestly’ in Gethsemane. The imperfect tense (ginomenē) indicates continuous, ongoing prayer: the church is praying without ceasing while Peter sleeps. The irony of verse 15 — the praying community refuses to believe their prayer is answered — is tender rather than condemnatory."
+    },
+    {
+     "v": "12:13",
+     "original": "paidiskē … onomati Rhodē",
+     "rendering": "a servant girl named Rhoda",
+     "why": "The name means Rose. She knows Peter’s voice, and in her joy forgets to open the door (v.14). The people praying for his release tell her she has lost her mind, then say, “It’s his angel” (v.15), as if Peter’s angel could sound like Peter. Meanwhile Peter keeps knocking (v.16)."
     },
     {
      "v": "12:23",
      "original": "epataisen auton angelos kyriou anth’ hōn ouk ēnekōn tēn doxan tō theō — an angel of the Lord struck him because he did not give glory to God",
      "rendering": "At once an angel of the Lord strikes him down, because he doesn’t give the glory to God",
-     "why": "The contrast with Peter’s deliverance is structural. Peter is struck to be woken (v. 7); Herod is struck to die (v. 23). Peter deflects honour (v. 26 of ch. 10: ‘stand up; I too am a man’); Herod accepts divine acclamation. The charge — he did not give God the glory — is the defining sin of the powerful in Luke–Acts: the appropriation of honour that belongs to God alone."
+     "why": "The contrast with Peter’s deliverance is structural. Peter is struck to be woken (v. 7); Herod is struck to die (v. 23). Peter deflects honour (10:26: ‘stand up; I too am a man’); Herod accepts divine acclamation. The charge — he did not give God the glory — is the defining sin of the powerful in Luke–Acts: the appropriation of honour that belongs to God alone."
     },
     {
      "v": "12:24",
-     "original": "ho de logos tou theou ēuxanen kai eplqthēneto — but the word of God grew and multiplied",
+     "original": "ho de logos tou theou ēuxanen kai eplēthyneto — but the word of God grew and multiplied",
      "rendering": "But the word of God keeps growing and spreading.",
-     "why": "This is the fourth of Luke’s growth summaries (cf. 2:47; 6:7; 9:31) and perhaps the most compressed. Two verbs: auxanō — to grow, to increase in size; plqthūnomai — to multiply, to become many. The juxtaposition with Herod’s death is pointed: the king who sought to contain the word is eaten by worms; the word itself grows. Luke’s summaries are theological arguments, not just statistics."
+     "why": "This is the fourth of Luke’s growth summaries (cf. 2:47; 6:7; 9:31) and perhaps the most compressed. Two verbs: auxanō — to grow, to increase in size; plēthynomai — to multiply, to become many. The juxtaposition with Herod’s death is pointed: the king who sought to contain the word is eaten by worms; the word itself grows. Luke’s summaries are theological arguments, not just statistics."
+    },
+    {
+     "v": "12:25",
+     "original": "hypestrepsan eis Ierousalēm plērōsantes tēn diakonian",
+     "rendering": "their relief mission to Jerusalem completed, go back",
+     "why": "Read straight, most manuscripts, the oldest among them, say they “returned to Jerusalem,” though 11:30 has already sent them there and 13:1 finds them in Antioch. Some manuscripts read ex or apo, “from,” as the KJV does. NA28 keeps eis, “to,” the harder reading; the Fireside joins “to Jerusalem” to the mission completed."
     }
    ]
   },
@@ -6905,15 +6995,27 @@
    "notes": [
     {
      "v": "13:2",
-     "original": "eipēn to pneuma to hagion — the Holy Spirit said",
+     "original": "eipen to pneuma to hagion — the Holy Spirit said",
      "rendering": "One day, as they’re serving the Lord in worship and going without food, the Holy Spirit speaks: “Set Barnabas and Saul apart for me",
      "why": "The commission for the first missionary journey comes from the Spirit, not from any human authority, and is received during worship and fasting. Aphorisate — set apart (from aphorizō — to separate, to designate). Paul uses the same word of himself in Romans 1:1 (‘set apart for the gospel of God’) — perhaps a retrospective echo of this moment. The phrase ‘for the work to which I have called them’ implies a prior call; the commissioning here is the public recognition of it."
     },
     {
+     "v": "13:9",
+     "original": "Saulos de, ho kai Paulos",
+     "rendering": "Saul, who is also called Paul",
+     "why": "Saul is his Jewish name, after Israel’s first king, also of Benjamin’s tribe (Phil 3:5); Paulus, Latin for “small,” is his Roman one. Luke switches names here, as Paul faces a proconsul named Sergius Paulus (v.7), and from now on Paul leads: “Paul and his companions” (v.13)."
+    },
+    {
+     "v": "13:33",
+     "original": "en tō psalmō gegraptai tō deuterō",
+     "rendering": "As it’s written in the second psalm",
+     "why": "Codex Bezae reads “the first psalm.” Some ancient readers counted Psalms 1 and 2 as one psalm, opening and closing with a blessing (1:1; 2:12), and the Talmud calls them one chapter (Berakhot 9b). Most manuscripts and NA28 read “second.” It is the only psalm the New Testament cites by number."
+    },
+    {
      "v": "13:38–39",
-     "original": "di’ toutou aphēsis hamartiōn kai apo pantōn hōn ouk ēdynqēthe … dikaiothēnai — through this one forgiveness of sins and from all things you were not able to be justified",
+     "original": "di’ toutou aphēsis hamartiōn kai apo pantōn hōn ouk ēdynēthēte … dikaiothēnai — through this one forgiveness of sins and from all things you were not able to be justified",
      "rendering": "it’s through this man that the forgiveness of sins is announced to you ... everyone who believes is set right from through him",
-     "why": "This is the most explicitly Pauline theology in Acts, and one of Luke’s clearest bridges to the letters. Dikaioo — to justify, to acquit, to declare righteous (the same word at the heart of Romans and Galatians). The law cannot justify; faith in the raised Jesus does. The parallel with Peter’s 3:19 (‘repent and turn back that your sins may be wiped away’) shows the same gospel in different vocabularies."
+     "why": "This is the most explicitly Pauline theology in Acts, and one of Luke’s clearest bridges to the letters. Dikaioō — to justify, to acquit, to declare righteous (the same word at the heart of Romans and Galatians). The law cannot justify; faith in the raised Jesus does. The parallel with Peter’s 3:19 (‘repent and turn back that your sins may be wiped away’) shows the same gospel in different vocabularies."
     },
     {
      "v": "13:48",
@@ -6955,15 +7057,21 @@
    "notes": [
     {
      "v": "15:8–9",
-     "original": "kardiognōstēs — the one who knows hearts; katharīsas tē pistei — having cleansed by faith",
+     "original": "kardiognōstēs — the one who knows hearts; katharisas tē pistei — having cleansed by faith",
      "rendering": "And God, who knows every heart ... He made their hearts clean by faith",
-     "why": "Kardiognōstēs — knower of hearts (kardia — heart; ginōskō — to know): a title for God used only here and in 1:24. Peter’s argument is from divine testimony: God, who sees what no human sees, gave the same Spirit to the uncircumcised Cornelius household. The cleansing is katharīsas tē pistei — by faith, not by circumcision. The verb is aorist — a completed act: they are already clean."
+     "why": "Kardiognōstēs — knower of hearts (kardia — heart; ginōskō — to know): a title for God used only here and in 1:24. Peter’s argument is from divine testimony: God, who sees what no human sees, gave the same Spirit to the uncircumcised Cornelius household. The cleansing is katharisas tē pistei — by faith, not by circumcision. The verb is aorist — a completed act: they are already clean."
     },
     {
      "v": "15:10",
-     "original": "tithēntes zugon epi ton trachqlon tōn mathētōn — placing a yoke on the neck of the disciples",
+     "original": "tithēntes zugon epi ton trachēlon tōn mathētōn — placing a yoke on the neck of the disciples",
      "rendering": "by laying a yoke on the disciples’ necks that neither our fathers nor we have been able to carry",
      "why": "Zugos — yoke (an implement of binding, submission, or servitude). Peter’s language is blunt: requiring circumcision of Gentiles is not zeal for the law but a test of God (peirazete ton theon — the same phrase used of Israel’s wilderness failures). The addition ‘that neither our fathers nor we have been able to bear’ is a remarkable concession from a devout Jew: the law itself has been humanly unbearable."
+    },
+    {
+     "v": "15:20",
+     "original": "kai tou pniktou kai tou haimatos",
+     "rendering": "from the meat of strangled animals, and from blood",
+     "why": "Codex Bezae drops “strangled” here and at v.29, and adds the Golden Rule in its negative form: not to do to others what they would not want done to themselves. The food rules then read as moral ones: idolatry, sexual sin and bloodshed. Most manuscripts keep “strangled,” and so do NA28 and the Fireside."
     },
     {
      "v": "15:28",
@@ -6986,15 +7094,21 @@
    "notes": [
     {
      "v": "16:9–10",
-     "original": "anqr horamai Makedones — a vision … a Macedonian man; sunebibasan hoti — concluding that",
+     "original": "horama … anēr Makedōn — a vision … a Macedonian man; symbibazontes — concluding",
      "rendering": "We put it all together and conclude that God has called us to tell them the good news",
-     "why": "The ‘we’ of verse 10 marks the sudden first-person shift that has fascinated readers since antiquity: the narrator joins the party at Troas. Sunebibasan — concluding, inferring (from sumbibazō — to bring together, to infer). The community reasons from the vision to a conclusion. The gospel’s European expansion is not a dramatic revelation but a piece of communal discernment: they look at what they know and conclude God is calling."
+     "why": "The ‘we’ of verse 10 marks the sudden first-person shift that has fascinated readers since antiquity: the narrator joins the party at Troas. Symbibazontes — concluding, inferring (from symbibazō — to bring together, to infer). The community reasons from the vision to a conclusion. The gospel’s European expansion is not a dramatic revelation but a piece of communal discernment: they look at what they know and conclude God is calling."
+    },
+    {
+     "v": "16:12",
+     "original": "hētis estin prōtē[s] meridos tēs Makedonias polis",
+     "rendering": "a leading city in that part of Macedonia",
+     "why": "Rome had divided Macedonia into four districts, merides, and Philippi lay in the first, whose capital was Amphipolis. So NA28 prints a correction found in almost no manuscript, prōtēs, “a city of the first district.” Most manuscripts read prōtē, “a leading city,” as the KJV does (“the chief city”), and so does the Fireside."
     },
     {
      "v": "16:14",
      "original": "hēs ho kyrios diēnoixen tēn kardian — whose heart the Lord opened",
      "rendering": "the Lord opens her heart to take in what Paul is saying",
-     "why": "Dianoīgō — to open fully, to open wide (from dia — through; anoigō — to open). The word is used of the disciples on the Emmaus road (‘he opened the scriptures to us’, Luke 24:45). Lydia is already a worshipper of God (seboomenē ton theon — a God-fearer); the Lord opens what is already oriented toward him. Faith is not created from nothing but from the prior grace of attentiveness."
+     "why": "Dianoigō — to open fully, to open wide (from dia — through; anoigō — to open). The word is used of the disciples on the Emmaus road (‘he opened the scriptures to us’, Luke 24:32). Lydia is already a worshipper of God (seboomenē ton theon — a God-fearer); the Lord opens what is already oriented toward him. Faith is not created from nothing but from the prior grace of attentiveness."
     },
     {
      "v": "16:30–31",
@@ -7016,16 +7130,22 @@
      "why": "Anastatō — to unsettle, to overturn, to stir up (from anistēmi — to stand up, to raise; the same root as anastasis — resurrection). The charge against Paul and Silas is the best unintentional testimony in Acts: the accusers are describing exactly what the resurrection gospel does. Oikoumenē — the inhabited world, the civilised order. The charge is sedition; the truth behind it is transformation."
     },
     {
+     "v": "17:23",
+     "original": "Agnōstō theō",
+     "rendering": "TO AN UNKNOWN GOD",
+     "why": "Pausanias and Philostratus both mention altars at Athens to “unknown gods.” Diogenes Laertius tells how Epimenides of Crete ended a plague there: he let sheep loose from the Areopagus and sacrificed where they lay down, “to the god concerned,” leaving altars without names (Lives 1.110). Paul begins his sermon from one."
+    },
+    {
      "v": "17:28",
-     "original": "en autō gar zōmen kai kinoumētha kai esmen — for in him we live and move and exist",
+     "original": "en autō gar zōmen kai kinoumetha kai esmen — for in him we live and move and exist",
      "rendering": "For in him we live, and move, and have our being.’ As some of your own poets have put it",
      "why": "Paul quotes two Greek poets: the first line is attributed to Epimenides of Crete (c. 600 BCE); the second to Aratus of Cilicia (c. 315–240 BCE), in his Phaenomena. The strategy is significant: Paul does not invent a connection between Greek thought and Jewish-Christian theology but finds threads already present in the culture and pulls them toward the God of Israel and the resurrection. The poets spoke better than they knew."
     },
     {
      "v": "17:30–31",
-     "original": "tous chronous tēs agnoias huperidōn — having overlooked the times of ignorance",
+     "original": "tous chronous tēs agnoias hyperidōn — having overlooked the times of ignorance",
      "rendering": "In the past God overlooked those times of not knowing. But now he calls on all people everywhere to turn their lives around.",
-     "why": "Hypehorāo — to overlook, to pass over without punishing (from hyper — over; horaō — to see). The theological argument is: what was previously left without clear verdict is now brought to a head. The resurrection is not just a datum but a verdict: it constitutes the assurance (pistin — faith-ground, proof) that the Judge is real and the day is coming. The call to repent is universal — pantas pantachou — all people everywhere."
+     "why": "Hyperoraō — to overlook, to pass over without punishing (from hyper — over; horaō — to see). The theological argument is: what was previously left without clear verdict is now brought to a head. The resurrection is not just a datum but a verdict: it constitutes the assurance (pistin — faith-ground, proof) that the Judge is real and the day is coming. The call to repent is universal — pantas pantachou — all people everywhere."
     }
    ]
   },
@@ -7036,21 +7156,33 @@
    "notes": [
     {
      "v": "18:3",
-     "original": "skqnopoioi — tentmakers",
+     "original": "skēnopoioi — tentmakers",
      "rendering": "and since they have the same trade, he stays with them and they work together. They make tents for a living.",
      "why": "Skēnopoios — one who makes tents or leather goods (skēnē — tent; poieō — to make). Paul’s practice of working with his hands while preaching is a consistent feature of his self-presentation in the letters (1 Cor 4:12; 1 Thess 2:9; 2 Thess 3:8). In the ancient world, a philosopher who worked with his hands was unusual and sometimes scorned; Paul’s manual labour is a deliberate statement about the non-mercenary nature of his apostleship."
     },
     {
      "v": "18:9–10",
-     "original": "lalēi … ou sioqēsēis — speak … do not be silent; laos polys — many people",
+     "original": "lalei kai mē siōpēsēs — speak … do not be silent; laos polys — many people",
      "rendering": "One night the Lord speaks to Paul in a vision: “Don’t be afraid. Speak, and don’t go quiet",
      "why": "The night vision comes at a moment of vulnerability: Paul has just been driven from the synagogue (v. 6) and is living next door to it (v. 7). The command not to be silent echoes the prophetic calls of Jeremiah and Isaiah. Laos polys — many people (laos — the people, used in the LXX as the technical term for Israel). In Corinth, the Lord already has a people who are not yet gathered: the mission is to find them."
     },
     {
+     "v": "18:12",
+     "original": "Galliōnos de anthypatou ontos tēs Achaias",
+     "rendering": "while Gallio is proconsul of Achaia",
+     "why": "An inscription found at Delphi, a letter of the emperor Claudius, names Gallio as proconsul, which dates his year to about AD 51–52. It is the firmest date in Paul’s life, and the others are counted from it. Gallio was a brother of the philosopher Seneca, who praised his kindly nature."
+    },
+    {
+     "v": "18:21",
+     "original": "palin anakampsō pros hymas tou theou thelontos",
+     "rendering": "I’ll come back to you, if God wills",
+     "why": "The KJV first has Paul say, “I must by all means keep this feast that cometh in Jerusalem,” with Bezae and most later manuscripts. The oldest manuscripts lack it, and NA28 leaves it out. It may have grown from v.22, where Paul lands at Caesarea and “goes up,” to Jerusalem in the usual sense."
+    },
+    {
      "v": "18:26",
-     "original": "akribēs autoīs exethēnto tēn tou theou hodon — they explained to him the way of God more accurately",
+     "original": "akribesteron autō exethento tēn tou theou hodon — they explained to him the way of God more accurately",
      "rendering": "they take him home and explain the way of God to him more fully",
-     "why": "Akribēs — accurate, precise, exact (the word Luke uses in 1:3 of his own careful investigation). Apollos already knows the way of the Lord and teaches accurately about Jesus, but his understanding is incomplete — bounded by John’s baptism rather than the full Pentecost reality. The correction is offered privately and hospitably: Priscilla’s name appears first in v. 26, suggesting she may be the primary teacher in this mentoring pair."
+     "why": "Akribesteron, from akribēs — accurate, precise, exact (the word Luke uses in 1:3 of his own careful investigation). Apollos already knows the way of the Lord and teaches accurately about Jesus, but his understanding is incomplete — bounded by John’s baptism rather than the full Pentecost reality. The correction is offered privately and hospitably: Priscilla’s name appears first in v. 26, suggesting she may be the primary teacher in this mentoring pair."
     }
    ]
   },
@@ -7076,6 +7208,12 @@
      "original": "ou monon Ephesou alla schēdon pasēs tēs Asias — not only of Ephesus but of almost all Asia",
      "rendering": "Not only here in Ephesus but almost all over the province of Asia, he’s won over large numbers of people",
      "why": "Demetrius’s speech is the most accurate assessment of Paul’s impact in Acts — and it comes from an opponent. The two-year teaching programme in the hall of Tyrannus (v. 10) has resulted in the evangelisation of the whole province. The Pauline letters corroborate this: the churches of Colossae, Laodicea, and Hierapolis (Col 1:2; 4:13) were likely founded during this period by Paul’s co-workers."
+    },
+    {
+     "v": "19:28",
+     "original": "Megalē hē Artemis Ephesiōn",
+     "rendering": "Great is Artemis of the Ephesians!",
+     "why": "Her temple at Ephesus was counted among the seven wonders of the world, and the silversmiths sold small shrines of it (v.24). The KJV calls her Diana, her Roman name. The crowd gathers in the theater, still standing at Ephesus and seating perhaps twenty-five thousand, and chants for two hours (v.34)."
     }
    ]
   },
@@ -7084,6 +7222,12 @@
     "Acts 20 contains Paul’s only speech in Acts addressed to Christian leaders — the Miletus farewell to the Ephesian elders. It is the most personal address in the book: a pastor reviewing his own ministry, warning of dangers ahead, and commending the community to God and the word. The speech echoes the Pastoral Epistles in tone and vocabulary, and ends in a scene of communal grief that is among the most emotionally direct in all of Luke–Acts."
    ],
    "notes": [
+    {
+     "v": "20:9",
+     "original": "neanias onomati Eutychos",
+     "rendering": "A young man named Eutychus (the name means Lucky)",
+     "why": "Paul talks until midnight (v.7), and the boy in the window falls three floors. Paul throws himself on him, as Elijah and Elisha did over dead boys (1 Kgs 17:21; 2 Kgs 4:34): “His life is still in him” (v.10). Then Paul goes back up, breaks bread, and talks until dawn (v.11)."
+    },
     {
      "v": "20:24",
      "original": "all’ oudenos logon poioumai tēn psychēn timian emautō — but I do not count my life of any account as precious to myself",
@@ -7123,9 +7267,15 @@
     },
     {
      "v": "21:36",
-     "original": "aite ho laos boon — the crowd of people was crying out",
+     "original": "to plēthos tou laou krazontes, Aire auton — the crowd of people crying out, Away with him",
      "rendering": "because the crowd keeps pushing after them, yelling, “Away with him!",
      "why": "Aire — take away, lift up, remove (the same word in Luke 23:18 at Jesus’ trial: ‘Away with this man, release to us Barabbas’). The verbal echo is structural: Paul before the crowd in Jerusalem parallels Jesus before the crowd. Luke is showing the reader that the pattern of rejection and custody is not unique to Paul but follows the path of the one whose name he carries."
+    },
+    {
+     "v": "21:38",
+     "original": "ho Aigyptios … tous tetrakischilious andras tōn sikariōn",
+     "rendering": "the Egyptian who started a revolt some time ago and led four thousand of the dagger-men out into the wilderness",
+     "why": "Josephus tells of an Egyptian prophet who led a crowd to the Mount of Olives, promising that Jerusalem’s walls would fall at his word; Felix’s troops scattered them, and he vanished (Antiquities 20.169–172). Josephus puts his following at thirty thousand (War 2.261). The sicarii, dagger-men, killed with knives hidden in their clothes."
     }
    ]
   },
@@ -7136,7 +7286,7 @@
    "notes": [
     {
      "v": "22:3",
-     "original": "bebaideumēs para tous podas Gamaliel — educated at the feet of Gamaliel",
+     "original": "para tous podas Gamaliēl pepaideumenos — educated at the feet of Gamaliel",
      "rendering": "I sat at the feet of Gamaliel",
      "why": "Para tous podas — at the feet of (a rabbinic idiom for discipleship; students sat at the feet of the teacher). Gamaliel was the leading Pharisaic scholar of the first century, grandson of Hillel and the one who argued for restraint toward the apostles in 5:34–39. Paul claims the best credentials available: born a diaspora Jew, raised in Jerusalem, trained by the finest teacher of the age, zealous to the point of violence. His encounter with the risen Jesus is thus not the conversion of a pagan but the reorientation of a devout insider."
     },
@@ -7148,7 +7298,7 @@
     },
     {
      "v": "22:28",
-     "original": "egō pollou kephalaou tēn politeian tautēn ektqsāmēn — I acquired this citizenship for a large sum",
+     "original": "egō pollou kephalaou tēn politeian tautēn ektēsamēn — I acquired this citizenship for a large sum",
      "rendering": "It cost me a lot of money to buy my citizenship,” the commander answers. “Ah, but I was a citizen from birth,” Paul says.",
      "why": "The Roman citizenship is a narrative device Luke uses three times (16:37–39; 22:25–29; 25:10–12) to move Paul through the Roman legal system toward Rome. The tribune bought his citizenship — possibly under Claudius when citizenship was commercially available. Paul’s birth citizenship (likely from Tarsus, a civitas libera) outranks it. The detail establishes Paul’s legal standing and complicates the Roman authorities’ attempts to dispose of him informally."
     }
@@ -7161,7 +7311,7 @@
    "notes": [
     {
      "v": "23:6",
-     "original": "peri elpidos kai anastaseōs nekrōn egō krinoma — concerning hope and resurrection of the dead I am being judged",
+     "original": "peri elpidos kai anastaseōs nekrōn egō krinomai — concerning hope and resurrection of the dead I am being judged",
      "rendering": "It’s for hoping in the resurrection of the dead that I’m being judged",
      "why": "The tactical brilliance of the statement is obvious: Paul divides the council by appealing to the Pharisee–Sadducee fault line. But the theological content is also genuine: the resurrection of Jesus is indeed the fulcrum of Paul’s entire mission. Elpis — hope: not wishful thinking but confident expectation grounded in what God has already done. The hope of the resurrection was Israel’s hope before it was Paul’s; he insists he is on trial for believing what every Pharisee believes."
     },
@@ -7173,7 +7323,7 @@
     },
     {
      "v": "23:16",
-     "original": "ho hyios tēs adelphqs Paulou — the son of Paul’s sister",
+     "original": "ho hyios tēs adelphēs Paulou — the son of Paul’s sister",
      "rendering": "But the son of Paul’s sister hears about the ambush. He goes to the fortress, gets inside, and tells Paul.",
      "why": "The single reference to Paul’s family in Acts — and it is a family member who saves his life. The nephew is unnamed, his age unclear (the Greek could support ‘young man’ or simply ‘the boy’). Luke’s narrative never tells us how the nephew learned of the plot. The detail is reported with the matter-of-fact texture of eyewitness recollection — a person remembered precisely because he was there and it mattered."
     }
@@ -7204,7 +7354,7 @@
     },
     {
      "v": "24:25",
-     "original": "peri dikaiosynqs kai enkrateias kai tou krimatos tou mellontos — concerning righteousness and self-control and the coming judgement",
+     "original": "peri dikaiosynēs kai enkrateias kai tou krimatos tou mellontos — concerning righteousness and self-control and the coming judgement",
      "rendering": "But as Paul goes on reasoning with him about doing what is right, about mastering yourself, and about the judgment that’s coming",
      "why": "The three topics are precisely calibrated to Felix’s situation: righteousness (dikaiosynē — right conduct, justice) speaks to a governor infamous for corruption; enkrateia (self-control, continence) to his adulterous marriage to Drusilla (who had left her husband for him); and the coming judgement to his ultimate accountability. Felix’s alarm (emphobos — filled with fear) is the gospel doing exactly what it is supposed to do. His delay is the text’s tragic note."
     }
@@ -7223,7 +7373,7 @@
     },
     {
      "v": "25:19",
-     "original": "peri tinos Iēsou tethnēkotos hon ephesken ho Paulos zēn — about a certain Jesus who had died, whom Paul claimed to be alive",
+     "original": "peri tinos Iēsou tethnēkotos hon ephasken ho Paulos zēn — about a certain Jesus who had died, whom Paul claimed to be alive",
      "rendering": "about a certain Jesus who is dead, but who Paul insists is alive",
      "why": "Festus’s summary is the most economical statement of the gospel’s central claim in Acts, and it comes from an unbeliever. Tethnēkotos — who had died (perfect participle — a completed and permanent state). Zēn — to be alive (present infinitive — ongoing life). The contrast between the perfect and present tenses is exact: the death is a historical fact; the life is a present claim. Festus’s confusion (‘at a loss’, v. 20) is the honest response of Roman empiricism to a resurrection."
     },
@@ -7242,7 +7392,7 @@
    "notes": [
     {
      "v": "26:14",
-     "original": "sklqron soi pros kentra laktizein — hard for you to kick against the goads",
+     "original": "sklēron soi pros kentra laktizein — hard for you to kick against the goads",
      "rendering": "You’re only hurting yourself, kicking against the goads",
      "why": "The proverb appears only in this account of the conversion (not in ch. 9 or 22). Kentron — goad, spike (an ox-goad used to direct stubborn animals). The image is of an animal kicking against the spike that prods it — only injuring itself. The Greek proverb was well known (Euripides, Pindar, Aeschylus). Its presence in the Hebrew-language speech to Paul (v. 14) may be Luke’s literary choice. Either way it suggests that Paul’s persecution was itself a form of resistance to a divine call already at work in him."
     },
@@ -7266,6 +7416,12 @@
    ],
    "notes": [
     {
+     "v": "27:14",
+     "original": "ho kaloumenos Eurakylōn",
+     "rendering": "the one they call the Northeaster",
+     "why": "Eurakylōn is a sailors’ word found nowhere else in Greek literature, joining Greek euros, the east wind, and Latin aquilo, the north wind. Later manuscripts changed it to Euroklydōn, “east-wind wave,” and the KJV has “Euroclydon.” Such winds still sweep down off Crete in winter."
+    },
+    {
      "v": "27:22–25",
      "original": "euthyēmein — take heart; pisteuō tō theō — I have faith in God",
      "rendering": "But now I urge you, take heart ... I trust God that it will happen just the way I’ve been told",
@@ -7278,10 +7434,16 @@
      "why": "The eucharistic echoes are unmistakable: arton — bread; eucharistēsen — gave thanks (eucharistō); klasas — broke. The same four-action sequence appears in the Last Supper (Luke 22:19) and Emmaus (Luke 24:30). Whether this is the Lord’s Supper or a common meal with eucharistic colouring, Luke’s language marks it as a theologically weighted act. The man in chains feeds the ship."
     },
     {
+     "v": "27:37",
+     "original": "diakosiai hebdomēkonta hex",
+     "rendering": "two hundred and seventy-six of us on board",
+     "why": "Codex Vaticanus reads “about seventy-six.” In Greek letters the two are near twins: “in the ship, 276” is ΤΩΙ ΠΛΟΙΩΙ ΣΟϚ, and “in the ship, about 76” is ΤΩΙ ΠΛΟΙΩΙ ΩΣ ΟϚ. NA28 prints 276. Josephus says his own ship to Rome carried about six hundred (Life 15)."
+    },
+    {
      "v": "27:44",
      "original": "kai houtōs egeneto pantas diasothēnai epi tēn gēn — and so it happened that all were brought safely to land",
      "rendering": "So it is that all of them come safe to land",
-     "why": "Diasoōzō — to bring safely through, to rescue completely (dia — through; sōzō — to save). The verb is the same root as sōtqria — salvation. 276 people reach land safely because the word of God to Paul (v. 24 — ‘God has granted you all those who sail with you’) is exactly fulfilled. The physical rescue is a parable of the larger salvation that Paul carries with him to Rome."
+     "why": "Diasoōzō — to bring safely through, to rescue completely (dia — through; sōzō — to save). The verb is the same root as sōtēria — salvation. 276 people reach land safely because the word of God to Paul (v. 24 — ‘God has granted you all those who sail with you’) is exactly fulfilled. The physical rescue is a parable of the larger salvation that Paul carries with him to Rome."
     }
    ]
   },
@@ -7290,6 +7452,12 @@
     "Acts 28 reaches its destination and ends where no one expected: not with a verdict, not with Paul’s release or martyrdom, but with an open door and an unhindered word. The book’s final word — akōlyūtōs, unhindered — is its theological conclusion. Every attempt to silence the word has failed. Paul is chained; the word is not. The gospel reaches Rome as the risen Lord promised, and the book ends with the mission still in progress."
    ],
    "notes": [
+    {
+     "v": "28:7",
+     "original": "tō prōtō tēs nēsou onomati Popliō",
+     "rendering": "Publius, the chief official of the island",
+     "why": "Luke’s title is “the first man of the island,” and inscriptions on Malta use the same title, prōtos, for its chief magistrate. Paul heals Publius’ father of fever and dysentery (v.8), and the islanders bring their sick. Maltese tradition counts Publius as the island’s first bishop."
+    },
     {
      "v": "28:15",
      "original": "idōn eucharistēsas tō theō elabe tharsos — seeing them he gave thanks to God and took courage",
@@ -7310,9 +7478,9 @@
     },
     {
      "v": "28:31",
-     "original": "akōlyūtōs — without hindrance",
+     "original": "akōlytōs — without hindrance",
      "rendering": "Boldly he tells of the kingdom of God and teaches about the Lord Jesus the Messiah, and nothing and no one can hinder him.",
-     "why": "Akōlyūtōs — unhindered (a — negative; kōlyō — to hinder, to prevent). The word appears nowhere else in the New Testament. It is the book’s final word, and its placement is deliberate. Every opposing force in Acts — the Jerusalem authorities, the Sanhedrin, mob violence, shipwreck, imprisonment — has attempted to stop the word. The final verdict is one word: unhindered. The prisoner preaches; the word is free."
+     "why": "Akōlytōs — unhindered (a — negative; kōlyō — to hinder, to prevent). The word appears nowhere else in the New Testament. It is the book’s final word, and its placement is deliberate. Every opposing force in Acts — the Jerusalem authorities, the Sanhedrin, mob violence, shipwreck, imprisonment — has attempted to stop the word. The final verdict is one word: unhindered. The prisoner preaches; the word is free."
     }
    ]
   }
