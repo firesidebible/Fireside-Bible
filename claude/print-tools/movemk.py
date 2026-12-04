@@ -3,11 +3,12 @@ F='/home/claude/fireside-bible/fsb-content.json'
 d=json.load(open(F))
 bk=[b for t in d['testaments'] for b in t['books'] if b['name']==sys.argv[1]][0]
 moves=json.load(open(sys.argv[2]))
-for c,v,anc in moves:
+for mv in moves:
+    c,v,anc=mv[:3]; only=mv[3] if len(mv)>3 else None   # optional 4th item: paragraph index, when the anchor repeats
     ch=bk['chapters'][c-1]; P=ch['paragraphs']; M=ch['verses']
     i=[k for k,m in enumerate(M) if m[2]==v][0]
     lo=M[i-1][0]; hi=M[i+1][0] if i+1<len(M) else len(P)-1
-    hits=[(pi,P[pi].find(anc)) for pi in range(lo,hi+1) if ch['kinds'][pi]!='heading' and anc in P[pi]]
+    hits=[(pi,P[pi].find(anc)) for pi in range(lo,hi+1) if ch['kinds'][pi]!='heading' and anc in P[pi] and only in (None,pi)]
     assert len(hits)==1 and P[hits[0][0]].count(anc)==1,(c,v,anc,hits)
     pi,off=hits[0]; old=M[i][:]; M[i]=[pi,off,v]
     print(c,v,old,'->',M[i])
