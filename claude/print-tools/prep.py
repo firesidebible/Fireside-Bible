@@ -55,7 +55,7 @@ for ch in bk['chapters']:
         for x in hand.get(c, []):
             fn.append({'v': int(x['v']), 'ref': x.get('ref', f'{c}:{x["v"]}'), 'orig': x['orig'], 'why': x['why']})
     else:
-        notes = N.get(c, {}).get('notes', [])
+        notes = N.get(c, {}).get('notes', []) if MAXPER else []   # no notes asked for (Vol. 2)
         scored = [(len(re.findall(KEY, x['why'])) + (2 if j == 0 else 0), j, x) for j, x in enumerate(notes)]
         pick = sorted(sorted(scored, key=lambda t: -t[0])[:MAXPER], key=lambda t: t[1])
         for sc, j, x in pick:
