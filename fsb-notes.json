@@ -13021,6 +13021,12 @@
    ],
    "notes": [
     {
+     "v": "1:1",
+     "original": "chazon Yesha’yahu ven-Amots — the vision of Isaiah son of Amoz",
+     "rendering": "the vision that Isaiah son of Amoz saw",
+     "why": "“The vision that Isaiah son of Amoz saw.” Yesha’yahu means “YHWH saves,” and yeshu’ah, salvation or rescue, runs through his book (12:2–3). Four kings date him, Uzziah to Hezekiah, about 740–700 BC. Chazon, vision, is what a prophet sees, even when what he sees is words: “the word that Isaiah son of Amoz saw” (2:1)."
+    },
+    {
      "v": "1:2",
      "original": "banim giddalti v'romamti — children I raised and exalted",
      "rendering": "Listen, you skies! Earth, lend me your ear! For YHWH has spoken: “Children I raised, children I lifted high",
@@ -13055,7 +13061,7 @@
      "v": "2:4",
      "original": "v'kitetu charvotam l'ittim — and they will beat their swords into ploughshares",
      "rendering": "They will hammer their swords into plowshares, their spears into pruning knives",
-     "why": "The metalwork is precise: swords (cherev) are hammered into ploughshares (et — the iron blade of a plough); spears (chanit) are reshaped into pruning hooks (mazmerah — the curved knife for trimming vines). The same tools reversed appear in Joel 4:10 as a war-cry: beat your ploughshares into swords. Isaiah's vision is the anti-Joel: the instruments of war returned to agriculture. The verb kitetu — to hammer, to pound — is the work of the blacksmith re-purposing weapons. The nations do not merely disarm; they convert."
+     "why": "The metalwork is precise: swords (cherev) are hammered into ploughshares (et — the iron blade of a plough); spears (chanit) are reshaped into pruning hooks (mazmerah — the curved knife for trimming vines). The same tools reversed appear in Joel 3:10 as a war-cry: beat your ploughshares into swords. Isaiah's vision is the anti-Joel: the instruments of war returned to agriculture. The verb kitetu — to hammer, to pound — is the work of the blacksmith re-purposing weapons. The nations do not merely disarm; they convert."
     },
     {
      "v": "2:22",
@@ -13124,7 +13130,7 @@
      "v": "5:7",
      "original": "vayqav l'mishpat v'hineh mispach — he looked for justice but saw bloodshed",
      "rendering": "He looked for justice, mishpat, and look: bloodshed, mispach! He looked for right, tsedaqah, and listen: a scream, tse’aqah",
-     "why": "The most famous wordplay in Isaiah, possibly in the Hebrew Bible. Mishpat (justice) / mispach (bloodshed): the two words differ by a single vowel and sound nearly identical. Tzedaqah (righteousness) / tze'aqah (a cry, an outcry): again a near-homophone pair. YHWH listened for one sound and heard another. The vineyard produced the right-shaped fruit but with entirely the wrong content — the form of religion without the substance of justice. The wordplay cannot be reproduced in English; it can only be noted and mourned."
+     "why": "The most famous wordplay in Isaiah, possibly in the Hebrew Bible. Mishpat (justice) / mispach (bloodshed): the two words differ by a sound or two and sound nearly identical. Tzedaqah (righteousness) / tze'aqah (a cry, an outcry): again a near-homophone pair. YHWH listened for one sound and heard another. The vineyard produced the right-shaped fruit but with entirely the wrong content — the form of religion without the substance of justice. The wordplay cannot be reproduced in English; it can only be noted and mourned."
     },
     {
      "v": "5:8",
@@ -13149,13 +13155,19 @@
      "v": "6:3",
      "original": "qadosh qadosh qadosh YHWH tzvaot — holy holy holy YHWH of hosts",
      "rendering": "And they call out to one another: “Holy, holy, holy is YHWH of hosts! The whole earth is full of his glory!",
-     "why": "The triple repetition — qadosh qadosh qadosh — is the only triple superlative in the Hebrew Bible applied to God. Hebrew intensifies by repetition: once is a statement, twice is emphasis, three times is absolute and consuming. Qadosh — holy, set apart, wholly other, dangerous in its otherness. Tzvaot — hosts, armies (YHWH of armies — the commander of the heavenly forces). M'lo kol ha'aretz k'vodo — the fullness of the whole earth is his glory: not that the earth contains his glory but that his glory fills the earth as water fills a vessel. This is the song that the Christian liturgy (Sanctus) and Jewish liturgy (Kedushah) have sung from this text ever since."
+     "why": "The triple repetition — qadosh qadosh qadosh — is the only triple superlative in the Hebrew Bible applied to God. Hebrew intensifies by repetition: once is a statement, twice is emphasis, three times is absolute and consuming. Qadosh — holy, set apart, wholly other, dangerous in its otherness. Tzvaot — hosts (YHWH of hosts — the commander of the heavenly forces). M'lo kol ha'aretz k'vodo — the fullness of the whole earth is his glory: not that the earth contains his glory but that his glory fills the earth as water fills a vessel. This is the song that the Christian liturgy (Sanctus) and Jewish liturgy (Kedushah) have sung from this text ever since."
     },
     {
      "v": "6:5",
      "original": "ish t'mei s'fatayim anochi — I am a man of unclean lips",
      "rendering": "I am a man of unclean lips, and I live in the middle of a people of unclean lips",
      "why": "The confession is precise. Isaiah's instrument is his lips — he is a prophet, a speaker. The uncleanness he confesses is not general sinfulness but the specific impurity of one whose mouth has been used for ordinary speech and is now confronted with the source of all speech. S'fatayim — lips (dual form; both lips, the whole speaking apparatus). The progression from I to my people is significant: he does not distinguish himself from the community he has spent five chapters indicting. He is among them, not above them. The coal from the altar (v.7) cleanses the precise instrument that must be made holy."
+    },
+    {
+     "v": "6:9",
+     "original": "shim’u shamoa’ ve’al-tavinu — listen and listen, but do not understand",
+     "rendering": "Listen and listen, but never understand. Look and look, but never see.",
+     "why": "“Listen and listen, but never understand.” In Hebrew these are commands, and v.10 orders the prophet to “make the heart of this people fat.” The Greek turns them into a forecast: “You will hear and not understand… this people’s heart has grown fat.” Jesus (Matt 13:14–15) and Paul (Acts 28:26–27) quote the Greek."
     },
     {
      "v": "6:13",
@@ -13198,7 +13210,7 @@
     {
      "v": "8:1",
      "original": "maher shalal chash baz — swift is the spoil, speedy is the plunder",
-     "rendering": "Name him Maher-shalal-hash-baz: Plunder Hurries, Spoil Races",
+     "rendering": "For Maher-shalal-hash-baz.",
      "why": "The name is a four-word sentence and the longest personal name in the Hebrew Bible. Maher — swift, hurrying; shalal — spoil, plunder (what an army takes); chash — hastening, speeding; baz — prey, booty. The name is the oracle: before this child speaks, Damascus and Samaria will be looted. The public inscription of the name before witnesses (v.2) makes the prophecy a legal document — dated, witnessed, irrefutable. If the child is born and the event occurs, the prophet has spoken truth. Isaiah stakes his reputation on the timeline."
     },
     {
@@ -13206,6 +13218,12 @@
      "original": "mey hashiloach haloch'im l'at — the waters of Shiloah that flow gently",
      "rendering": "Because this people has turned away from the waters of Shiloah that flow along so gently",
      "why": "Shiloah (later Siloam) was Jerusalem's modest water supply — a slow, quiet channel from the Gihon spring. The people have rejected its quiet flow in favour of the dramatic politics of Rezin and Pekah. The contrast Isaiah sets up is between the unhurried provision of YHWH (the gentle waters) and the spectacular flood of Assyria (the River — the Euphrates — in full fury, vv.7–8). To despise the slow, steady gift of God is to invite the overwhelming torrent that replaces it. The gentle waters of Shiloah will later be the pool where Jesus heals a blind man (John 9) — the echo is not accidental in the tradition."
+    },
+    {
+     "v": "8:8",
+     "original": "immanu El — with us is God",
+     "rendering": "from side to side, Immanuel!",
+     "why": "“From side to side, Immanuel!” The child’s name from 7:14 comes back twice: here as a cry while Assyria’s flood rises to Judah’s neck, and at 8:10: “For God is with us: Immanuel.” Immanu El is a sentence, “with us is God,” kept as a name. Matthew reads it of Jesus (Matt 1:23)."
     },
     {
      "v": "8:14",
@@ -13283,6 +13301,12 @@
      "why": "Six attributes of the Spirit are named in three pairs: wisdom (chokhmah) / understanding (binah); counsel (etzah) / strength (gevurah); knowledge (da'at) / fear of YHWH (yir'at YHWH). The pairs are not random: wisdom and understanding govern perception; counsel and strength govern action; knowledge and fear govern relationship with God. The LXX adds a seventh attribute (piety/eusebeia), producing the seven gifts of the Spirit in Christian tradition. The verb nuach — to rest, to settle, to alight — is the same word used of Noah's ark settling on the mountain (Genesis 8:4). The Spirit comes to rest and stays."
     },
     {
+     "v": "11:6",
+     "original": "vegar ze’ev im-keves — the wolf will lodge with the lamb",
+     "rendering": "The wolf will be the lamb’s houseguest",
+     "why": "“The wolf will be the lamb’s houseguest.” Gar is to lodge under another’s roof. People say “the lion and the lamb,” but Isaiah pairs wolf and lamb, leopard and goat, calf and young lion, and a small boy leads them. It comes back at 65:25: “The wolf and the lamb will graze as one.”"
+    },
+    {
      "v": "11:9",
      "original": "ki mal'ah ha'aretz de'ah et YHWH kamayim layam m'kasim — for the earth will be full of the knowledge of YHWH as the waters cover the sea",
      "rendering": "for the knowledge of YHWH will fill the earth the way the waters cover the seabed",
@@ -13305,7 +13329,7 @@
      "v": "12:3",
      "original": "ush'avtem mayim b'sason mima'ayney hayeshu'ah — you will draw water with joy from the wells of salvation",
      "rendering": "With joy you will draw water from the wells of salvation.",
-     "why": "Ma'ayaney hayeshu'ah — wells of salvation (ma'ayan — a spring, a source; yeshu'ah — salvation, the word from which the name Yeshua / Jesus derives). The image picks up the water of Shiloah from 8:6 — the gentle flow that was rejected. Now the people will draw joyfully from the springs of the very thing they despised. B'sason — with gladness, with exultation (sason — the kind of joy that breaks into noise). Jesus quotes this passage at the Feast of Tabernacles (John 7:37–38), standing up and crying out as the water-drawing ceremony reached its climax: 'If anyone thirsts, let him come to me and drink.'"
+     "why": "Ma'ayaney hayeshu'ah — wells of salvation (ma'ayan — a spring, a source; yeshu'ah — salvation, the word from which the name Yeshua / Jesus derives). The image picks up the water of Shiloah from 8:6 — the gentle flow that was rejected. Now the people will draw joyfully from the springs of the very thing they despised. B'sason — with gladness, with exultation (sason — the kind of joy that breaks into noise). The water-drawing rite of the Feast of Tabernacles took its name from this verse, and on the feast's last day Jesus stood up and cried out (John 7:37–38): 'If anyone thirsts, let him come to me and drink.'"
     },
     {
      "v": "12:6",
@@ -13355,7 +13379,7 @@
      "v": "14:12",
      "original": "heylel ben shachar — Day Star, son of the dawn",
      "rendering": "How you have fallen from the sky, Shining Star, son of the dawn! How you have been chopped down to the ground",
-     "why": "Heylel — the shining one, the brilliant one (from halal — to shine; related to hallelujah). Ben shachar — son of the dawn. The image is the morning star (Venus) at its most brilliant — the last bright point before the sun rises, which then disappears in the daylight. The king who claimed to ascend above the stars is compared to the star that cannot hold its position at sunrise. The Latin Vulgate translated heylel as Lucifer (the light-bearer), and the passage became in Christian tradition the account of Satan's fall (Luke 10:18; Revelation 12:9). In its original context it is a political taunt; in the wider tradition it carries cosmic weight."
+     "why": "Heylel — the shining one, the brilliant one (from halal — to shine; spelled like the halal of hallelujah, 'praise', though a different word). Ben shachar — son of the dawn. The image is the morning star (Venus) at its most brilliant — the last bright point before the sun rises, which then disappears in the daylight. The king who claimed to ascend above the stars is compared to the star that cannot hold its position at sunrise. The Latin Vulgate translated heylel as Lucifer (the light-bearer), and the passage became in Christian tradition the account of Satan's fall (Luke 10:18; Revelation 12:9). In its original context it is a political taunt; in the wider tradition it carries cosmic weight."
     },
     {
      "v": "14:27",
@@ -13524,7 +13548,7 @@
      "v": "21:9",
      "original": "naflah naflah Bavel — fallen, fallen is Babylon",
      "rendering": "Fallen, fallen is Babylon",
-     "why": "The double fall — naflah naflah — is the emphatic announcement, the prophetic perfect treating the future as accomplished. The watchman who has stood through the whole night (v.8) finally sees the riders and hears the word. Revelation 14:8 and 18:2 quote this exact formula: 'Fallen, fallen is Babylon the great' — the echo runs from Isaiah through the Psalms to the apocalyptic tradition, where Babylon becomes the cipher for every oppressive empire. The shattering of her gods' images is the verification: the idols of Egypt trembled (19:1); Babylon's are broken. YHWH who rode the cloud to Egypt has now dealt with the empire to the east."
+     "why": "The double fall — naflah naflah — is the emphatic announcement, the prophetic perfect treating the future as accomplished. The watchman who has stood through the whole night (v.8) finally sees the riders and hears the word. Revelation 14:8 and 18:2 quote this exact formula: 'Fallen, fallen is Babylon the great' — the echo runs from Isaiah to the apocalyptic tradition, where Babylon becomes the cipher for every oppressive empire. The shattering of her gods' images is the verification: the idols of Egypt trembled (19:1); Babylon's are broken. YHWH who rode the cloud to Egypt has now dealt with the empire to the east."
     },
     {
      "v": "21:11–12",
@@ -13653,9 +13677,9 @@
     },
     {
      "v": "26:19",
-     "original": "yich'yu metecha n'velatecha yekumun — your dead will live, their bodies will rise",
+     "original": "yichyu metekha nevelati yequmun — your dead will live, my dead bodies will rise",
      "rendering": "Your dead will live! My dead bodies will get up! Wake up and shout for joy, you who dwell in the dust",
-     "why": "This is one of only two unambiguous statements of bodily resurrection in the Hebrew Bible (the other is Daniel 12:2). Metecha — your dead (YHWH's dead, those who belong to him). N'velatecha yekumun — their bodies (or corpses) will rise (qum — to arise, to stand up). Shochney afar — those who dwell in the dust (the dwelling-place of the dead; dust is the common grave of Genesis 3:19). The dew image is striking: tal oroth — dew of lights, luminous dew (the morning dew that makes things grow, now bringing resurrection growth). The earth gives birth (tapil) to what the community could not: the new life that labour alone cannot produce."
+     "why": "This is one of only two unambiguous statements of bodily resurrection in the Hebrew Bible (the other is Daniel 12:2). Metecha — your dead (YHWH's dead, those who belong to him). Nevelati yequmun — my dead bodies (or corpses) will rise (qum — to arise, to stand up). Shochney afar — those who dwell in the dust (the dwelling-place of the dead; dust is the common grave of Genesis 3:19). The dew image is striking: tal orot — dew of lights, luminous dew (the morning dew that makes things grow, now bringing resurrection growth). The earth gives birth (tapil) to what the community could not: the new life that labour alone cannot produce."
     }
    ]
   },
@@ -13699,7 +13723,7 @@
      "v": "28:16",
      "original": "hineni yissad b'Tzion even — look, I am laying in Zion a stone",
      "rendering": "Look, I am laying in Zion a stone, a stone that has been tested, a cornerstone of great worth, set deep as a foundation",
-     "why": "Even bochan — a tested stone (bochan — tested, assayed, proved reliable; the word used for testing precious metals). Pnat yiqrat — a precious cornerstone (pnat — corner, the load-bearing angle stone; yiqrat — of value, precious). Musar — a sure foundation (from yasad — to found, to establish). The one who believes (ha'ame'in) will not be in haste — lo yachish — will not flee in panic when the scourge comes through (v.18). Peter quotes this verse in 1 Peter 2:6 and Paul in Romans 9:33, both applying it to Christ as the tested stone. The foundation that outlasts the covenant with death."
+     "why": "Even bochan — a tested stone (bochan — tested, assayed, proved reliable; the word used for testing precious metals). Pnat yiqrat — a precious cornerstone (pnat — corner, the load-bearing angle stone; yiqrat — of value, precious). Musad mussad — a sure foundation, founded firm (from yasad — to found, to establish). The one who believes (ha'ame'in) will not be in haste — lo yachish — will not flee in panic when the scourge comes through (v.18). Peter quotes this verse in 1 Peter 2:6 and Paul in Romans 9:33, both applying it to Christ as the tested stone. The foundation that outlasts the covenant with death."
     },
     {
      "v": "28:29",
@@ -13718,7 +13742,7 @@
      "v": "29:13",
      "original": "b'fiv uvisafatav kibduni v'libboh richaq mimeni — with their mouth and lips they honour me but their heart is far from me",
      "rendering": "Because this people comes near with their mouths and honors me with their lips, but their hearts are a long way from me",
-     "why": "The indictment is precise: the problem is not the absence of religion but its disconnection from the interior. Kibbeduni — they honour me (kibbud — the honour due to parents, to God; it is being performed correctly). Libbam rachaq mimeni — their heart is far from me (rachaq — to be distant, to withdraw). The fear of God (yir'atam oti) has become a mitzvat anashim m'lummadah — a commandment learned by rote from people, a human tradition rehearsed without conviction. Jesus quotes this verse in Matthew 15:8–9 and Mark 7:6–7 against the Pharisees' tradition: the ancient indictment of Temple religion becomes the indictment of scribal tradition."
+     "why": "The indictment is precise: the problem is not the absence of religion but its disconnection from the interior. Kibbeduni — they honour me (kibbud — the honour due to parents, to God; it is being performed correctly). Libbo richaq mimmenni — their heart is far from me (rachaq — to be distant, to withdraw). The fear of God (yir'atam oti) has become a mitzvat anashim m'lummadah — a commandment learned by rote from people, a human tradition rehearsed without conviction. Jesus quotes this verse in Matthew 15:8–9 and Mark 7:6–7 against the Pharisees' tradition: the ancient indictment of Temple religion becomes the indictment of scribal tradition."
     },
     {
      "v": "29:16",
@@ -13743,7 +13767,7 @@
      "v": "30:15",
      "original": "b'shuvah v'nachat tivvashe'un b'hashqet uvivtacha tihyeh gevuratechem — in returning and rest you will be saved, in quietness and trust will be your strength",
      "rendering": "In returning and rest you will be saved; in quietness and in confidence will be your strength",
-     "why": "Four words of counter-political wisdom: shuvah (returning — the great repentance word, turning back to YHWH), nachat (rest — the settling of anxiety, the stillness of one who has stopped running), hashqet (quietness — the silence of one who is not agitating), and bitachon (trust — the confident resting of weight on something reliable, from batach — to lean on). The four form a programme: return, rest, be quiet, trust. The political leaders want horses and speed; YHWH offers the opposite of every military value. The refusal — lo avitem — but you were not willing — is one of the most heartbreaking phrases in Isaiah."
+     "why": "Four words of counter-political wisdom: shuvah (returning — the great repentance word, turning back to YHWH), nachat (rest — the settling of anxiety, the stillness of one who has stopped running), hashqet (quietness — the silence of one who is not agitating), and bitchah (trust — the confident resting of weight on something reliable, from batach — to lean on). The four form a programme: return, rest, be quiet, trust. The political leaders want horses and speed; YHWH offers the opposite of every military value. The refusal — lo avitem — but you were not willing — is one of the most heartbreaking phrases in Isaiah."
     },
     {
      "v": "30:18",
@@ -13843,13 +13867,19 @@
      "v": "34:4",
      "original": "v'naqlu kol tzva hashamayim v'niggalu kassefer hashamayim — all the host of heaven will rot, the skies will be rolled up like a scroll",
      "rendering": "Every host of heaven will melt away, and the sky will be rolled up like a scroll",
-     "why": "Niggalu kassefer — rolled up like a scroll (from galal — to roll; sefer — scroll, book). The image of the sky as a scroll being rolled closed appears here for the first time in the prophets and echoes through apocalyptic literature: Revelation 6:14 quotes it directly. The stars that nations worshipped as gods (the host of heaven — tzeva hashamayim) melt away (namaqqu — to putrefy, to dissolve). The cosmic framework of Edom's religious world — the astral deities — collapses with it. This is the opposite of creation: in Genesis the heavens were spread out; here they are rolled up."
+     "why": "Niggalu kassefer — rolled up like a scroll (from galal — to roll; sefer — scroll, book). The image of the sky as a scroll being rolled closed appears here for the first time in the prophets and echoes through apocalyptic literature: Revelation 6:14 echoes it. The stars that nations worshipped as gods (the host of heaven — tzeva hashamayim) melt away (namaqqu — to putrefy, to dissolve). The cosmic framework of Edom's religious world — the astral deities — collapses with it. This is the opposite of creation: in Genesis the heavens were spread out; here they are rolled up."
     },
     {
      "v": "34:11",
      "original": "v'natah aleha qav tohu v'avney vohu — he will stretch over it the measuring line of chaos and the plumb line of emptiness",
      "rendering": "He will stretch over it the measuring line of formlessness and the plumb line of emptiness, tohu and vohu",
      "why": "Tohu va'vohu — chaos and emptiness: the exact phrase from Genesis 1:2, the condition of the earth before creation ('without form and void'). The builder's measuring line (qav) and plumb line (avney — stones) are the tools of construction; here they are applied not to build but to measure out and confirm desolation. YHWH un-creates Edom. The land is returned to its pre-creation state. The theological point: the same divine ordering that made the cosmos can unmake what has stood in permanent hostility to his purposes."
+    },
+    {
+     "v": "34:14",
+     "original": "lilit — Lilith, the night creature",
+     "rendering": "There too Lilith, the night creature, will settle",
+     "why": "“There too Lilith, the night creature, will settle.” Lilit, found only here in the Bible, is named among the wild things of a ruined land. Babylonian spells knew lilitu, a female demon, and later Jewish legend made Lilith Adam’s first wife. The King James has “screech owl,” the Latin lamia. The Fireside keeps the name."
     },
     {
      "v": "34:16",
@@ -13871,6 +13901,12 @@
      "why": "Yasus — will be glad, will exult (the verb of intense joy, used of bridegrooms and warriors celebrating victory). The subject is midbar — the wilderness itself. The desert does not merely receive water; it actively rejoices. Kachavatzelet — like a crocus (chavatzelet — a bulb flower, possibly the narcissus or asphodel; a flower that springs suddenly from apparently dead ground). The image sets the tone: what was dead is not merely healed but transformed into an agent of joy. The wilderness has its own voice and its own song before any human arrives."
     },
     {
+     "v": "35:5",
+     "original": "az tippaqachnah einei ivrim — then the eyes of the blind will be opened",
+     "rendering": "Then the eyes of the blind will open wide, and the ears of the deaf will come unplugged.",
+     "why": "“Then the eyes of the blind will open wide, and the ears of the deaf will come unplugged.” The desert blooms, and the lame will “bound like a deer.” When John asks from prison if he is the one, Jesus answers with these signs: “the blind can see and the lame can walk” (Matt 11:5)."
+    },
+    {
      "v": "35:8",
      "original": "derech haqodesh yiqqarei lah — it will be called the Way of Holiness",
      "rendering": "There will be a raised road there, a way, and its name will be the Way of Holiness",
@@ -13889,6 +13925,12 @@
     "Chapter 36 begins the historical narrative that occupies chapters 36–39 — largely parallel to 2 Kings 18–20. The Rabshakeh's speech is one of the great pieces of political rhetoric in the ancient world: psychologically shrewd, theologically audacious, delivered in the language of Judah within earshot of the defenders on the wall. It is the test case for everything Isaiah has been saying about trust and fear for thirty-five chapters."
    ],
    "notes": [
+    {
+     "v": "36:1",
+     "original": "bishnat arba esreh — in the fourteenth year (chapters 36–39 retell 2 Kings 18–20)",
+     "rendering": "In King Hezekiah’s fourteenth year",
+     "why": "“In King Hezekiah’s fourteenth year.” Chapters 36–39 retell 2 Kings 18–20 almost word for word, in prose between Isaiah’s poems, with Assyria’s siege in 701 BC. They end with envoys from Babylon and Isaiah’s word that everything will be carried there (39:6). Chapter 40 speaks to the exiles in Babylon: “Comfort, comfort my people.”"
+    },
     {
      "v": "36:6",
      "original": "mish'enet haqaneh hara'utz hazeh — this broken reed of a staff",
@@ -13996,6 +14038,12 @@
      "why": "Nacham nacham — the doubled imperative of comfort (nacham — to comfort, to console, to breathe deeply in response to grief; the word of the midwife, the mourner's friend). The doubling is urgency: comfort her now, comfort her thoroughly. Al lev — speak to the heart (literally: speak upon the heart; the idiom of intimate persuasion, used of a man speaking tenderly to a woman he loves in Genesis 34:3 and Ruth 2:13). Tzeva'ah — her warfare, her hard service (the word for military campaign or forced labour). The exile is over. The debt is paid. Not merely acquitted but overpaid — kiflayim, double — more than enough has been received."
     },
     {
+     "v": "40:3",
+     "original": "qol qore bammidbar pannu derekh YHWH — a voice calls: in the wilderness clear the road of YHWH",
+     "rendering": "Cut a road through the wilderness for YHWH!",
+     "why": "“Cut a road through the wilderness for YHWH!” In Hebrew the road runs through the wilderness. The Greek joins “in the wilderness” to the voice, and so the Gospels hear John the Baptist calling in the desert (Mark 1:3; John 1:23). At Qumran the verse sent a community into the desert to study the Torah."
+    },
+    {
      "v": "40:8",
      "original": "u'devar Eloheinu yaqum l'olam — but the word of our God will stand forever",
      "rendering": "The grass dries up and the flower droops, but the word of our God stands forever.",
@@ -14024,7 +14072,7 @@
      "v": "41:10",
      "original": "al tira ki imm'cha ani — do not fear, for I am with you",
      "rendering": "don’t be afraid, for I am with you",
-     "why": "Al tira — do not fear (the most-repeated divine command in all of Scripture; it appears here in its fullest Deutero-Isaianic form). Ki imm'cha ani — for I am with you (the formula of divine accompaniment: the covenant presence that makes fear irrational). The four verbs of divine action that follow accumulate like a hand tightening its grip: imatzticha (I will strengthen you), af azarticha (yes, I will help you — the af intensifies: indeed, surely), temachticha (I will uphold you, support you from beneath). Ymin tzidqi — my righteous right hand: the right hand is the hand of power and covenant-keeping; tzidqi — my righteousness, my rightness. YHWH upholds with his character, not merely his strength."
+     "why": "Al tira — do not fear (the most-repeated divine command in all of Scripture; it appears here in its fullest Deutero-Isaianic form). Ki imm'cha ani — for I am with you (the formula of divine accompaniment: the covenant presence that makes fear irrational). The three verbs of divine action that follow accumulate like a hand tightening its grip: imatzticha (I will strengthen you), af azarticha (yes, I will help you — the af intensifies: indeed, surely), temachticha (I will uphold you, support you from beneath). Ymin tzidqi — my righteous right hand: the right hand is the hand of power and covenant-keeping; tzidqi — my righteousness, my rightness. YHWH upholds with his character, not merely his strength."
     },
     {
      "v": "41:14",
@@ -14074,13 +14122,13 @@
      "v": "43:19",
      "original": "hineni oseh chadashah — look, I am doing a new thing",
      "rendering": "Look, I am doing something new",
-     "why": "Chadashah — a new thing (from chadash — new, fresh; the same root as the new covenant of Jeremiah 31 and the new creation of Isaiah 65). Titzmacha — now it springs forth (tzamach — to sprout, to grow; the verb of the Branch of chapter 4:2 and the shoot from Jesse in 11:1). The new thing is being planted even as the prophet speaks. The wilderness-way and desert-rivers of vv.19–20 reverse the exodus direction: in the first exodus YHWH made a path through the sea; in the new exodus he makes a path through the desert. The geography of return is different from the geography of escape — but the maker of ways is the same."
+     "why": "Chadashah — a new thing (from chadash — new, fresh; the same root as the new covenant of Jeremiah 31 and the new creation of Isaiah 65). Titzmacha — now it springs forth (tzamach — to sprout, to grow; the verb of the Branch of chapter 4:2). The new thing is being planted even as the prophet speaks. The wilderness-way and desert-rivers of vv.19–20 reverse the exodus direction: in the first exodus YHWH made a path through the sea; in the new exodus he makes a path through the desert. The geography of return is different from the geography of escape — but the maker of ways is the same."
     },
     {
      "v": "43:25",
      "original": "anochi anochi hu mocheh f'sha'echa — I — I am he who blots out your transgressions for my own sake",
      "rendering": "I, I am the One who blots out your rebellions for my own sake, and your sins I will not remember.",
-     "why": "Anochi anochi hu — I, I am he: the doubled pronoun is emphatic to the point of exclusivity. Mocheh — blots out (machah — to wipe away, to obliterate, as one wipes a tablet clean). L'ma'ani — for my own sake: YHWH's motivation for forgiveness is not Israel's merit or repentance but YHWH's own character and purposes. This is theologically radical: the forgiveness is not earned, not deserved, not conditional on adequate prior repentance. It flows from YHWH's identity. The parallel with 8:12 — I will remember their sins no more — is exact; the new covenant promise and the comfort oracle share the same verb: lo ezkor."
+     "why": "Anochi anochi hu — I, I am he: the doubled pronoun is emphatic to the point of exclusivity. Mocheh — blots out (machah — to wipe away, to obliterate, as one wipes a tablet clean). L'ma'ani — for my own sake: YHWH's motivation for forgiveness is not Israel's merit or repentance but YHWH's own character and purposes. This is theologically radical: the forgiveness is not earned, not deserved, not conditional on adequate prior repentance. It flows from YHWH's identity. The parallel with Jeremiah 31:34 — I will remember their sins no more — is exact; the new covenant promise and the comfort oracle share the same verb: lo ezkor."
     }
    ]
   },
@@ -14096,6 +14144,12 @@
      "why": "The double outpouring — water on the land, Spirit on the people — is a single act: the physical and spiritual restoration are simultaneous and inseparable. Etoch ruchi — I will pour my Spirit (natzal — to pour out, to shed; ruach — Spirit). The image of the Spirit poured like rain echoes 32:15 and anticipates Joel 2:28 (I will pour out my Spirit on all flesh), which Peter quotes at Pentecost. The willows by flowing streams (v.4) that spring up among the grass are the image of the restored community: rooted in the Spirit's water, growing visibly, multiplying beyond the original family ('this one' and 'another' and yet 'another' in v.5)."
     },
     {
+     "v": "44:6",
+     "original": "ani rishon va’ani acharon — I am the first and I am the last",
+     "rendering": "I am the first, and I am the last; and besides me there is no God.",
+     "why": "“I am the first, and I am the last; and besides me there is no God.” In the trials of chapters 40–48 the idols are summoned to foretell the future, and cannot (41:21–24). The title returns at 48:12. In Revelation the risen Jesus takes it: “I am the First and the Last” (Rev 1:18)."
+    },
+    {
      "v": "44:20",
      "original": "ro'eh efer — he feeds on ashes",
      "rendering": "He herds ashes",
@@ -14105,7 +14159,7 @@
      "v": "44:28",
      "original": "ha'omer l'Koresh ro'i — who says of Cyrus, he is my shepherd",
      "rendering": "who says of Cyrus, ‘He is my shepherd",
-     "why": "The naming of Cyrus (Koresh — the Persian form of the name) is unprecedented in prophetic literature: a foreign ruler named by name and commissioned before his birth (Cyrus conquered Babylon in 539 BCE; this text is dated by most scholars to the exile, making the naming prospective). Ro'i — my shepherd (the same title YHWH claims for himself in 40:11, now given to a Gentile king). Kol cheftzi yashlem — he will complete all my pleasure, fulfil my purpose. The idol-maker of vv.9–20 could not deliver; Cyrus, YHWH's designated shepherd, will. The irony is complete: YHWH uses a pagan conqueror to accomplish what Israel's religion could not."
+     "why": "The naming of Cyrus (Koresh — the Persian form of the name) is unprecedented in prophetic literature: a foreign ruler named by name and commissioned for his task (Cyrus conquered Babylon in 539 BCE; most scholars date this text to the exile, before that conquest). Ro'i — my shepherd (the same title YHWH claims for himself in 40:11, now given to a Gentile king). Kol cheftzi yashlem — he will complete all my pleasure, fulfil my purpose. The idol-maker of vv.9–20 could not deliver; Cyrus, YHWH's designated shepherd, will. The irony is complete: YHWH uses a pagan conqueror to accomplish what Israel's religion could not."
     }
    ]
   },
@@ -14124,13 +14178,13 @@
      "v": "45:7",
      "original": "yotzer or uvore choshech — I form light and create darkness",
      "rendering": "I form the light and create darkness. I make peace and create disaster. I, YHWH, do all these things.",
-     "why": "The verse is a theological statement aimed at Persian Zoroastrianism, which posited two equal divine powers — Ahura Mazda (light/good) and Ahriman (darkness/evil). YHWH claims both: I am the maker of both or and choshech, shalom and ra (well-being and calamity). The monotheism of Deutero-Isaiah is absolute: there is no second divine power that manages darkness while YHWH manages light. The theological consequence is uncomfortable but honest — YHWH is responsible for both dimensions of reality. The ancient morning prayer (Yotzer Or) of Jewish liturgy takes its name from this verse, reciting it daily as a declaration of monotheism against all dualist alternatives."
+     "why": "The verse is a theological statement aimed at Persian Zoroastrianism, which posited two equal divine powers — Ahura Mazda (light/good) and Ahriman (darkness/evil). YHWH claims both: I am the maker of both or and choshech, shalom and ra (well-being and calamity). The monotheism of Deutero-Isaiah is absolute: there is no second divine power that manages darkness while YHWH manages light. The theological consequence is uncomfortable but honest — YHWH is responsible for both dimensions of reality. The ancient morning prayer (Yotzer Or) of Jewish liturgy takes its name from this verse, reciting it daily with its last words changed to 'creates all things'."
     },
     {
      "v": "45:22–23",
      "original": "panu elai v'hivvashe'u kol afsei aretz — turn to me and be saved, all the ends of the earth",
      "rendering": "Turn your faces to me and be rescued, every last corner of the earth! For I am God, and there is none else.",
-     "why": "The invitation panu elai — turn to me — is universal: kol afsei aretz, all the ends of the earth, not merely Israel. The sworn oath (bi nishba'ti — by myself I have sworn; since YHWH has no one greater to swear by, 6:13) makes the universal homage irrevocable. Tichra kol berech — every knee will bow (kara — to bend the knee in submission or worship). Tishava kol lashon — every tongue will swear (shava — to take an oath of allegiance). Paul quotes this in Romans 14:11 for the final accountability of all humanity and in Philippians 2:10–11 as the consequence of Christ's exaltation. The exile community's promise of universal YHWH-recognition becomes the New Testament's picture of cosmic Christological lordship."
+     "why": "The invitation panu elai — turn to me — is universal: kol afsei aretz, all the ends of the earth, not merely Israel. The sworn oath (bi nishba'ti — by myself I have sworn; since YHWH has no one greater to swear by, Hebrews 6:13) makes the universal homage irrevocable. Tichra kol berech — every knee will bow (kara — to bend the knee in submission or worship). Tishava kol lashon — every tongue will swear (shava — to take an oath of allegiance). Paul quotes this in Romans 14:11 for the final accountability of all humanity and in Philippians 2:10–11 as the consequence of Christ's exaltation. The exile community's promise of universal YHWH-recognition becomes the New Testament's picture of cosmic Christological lordship."
     }
    ]
   },
@@ -14178,7 +14232,7 @@
     },
     {
      "v": "47:13–14",
-     "original": "hovrei shamayim ha'osherim bakochavim — those who divide the heavens, who gaze at the stars",
+     "original": "hovrei shamayim hachozim bakkokhavim — those who divide the heavens, who gaze at the stars",
      "rendering": "those who chart the heavens, who stare at the stars",
      "why": "Babylon was the ancient world's great centre of astronomical observation and astrological prediction — hovrei shamayim (dividers of the heavens, those who section the sky into zones for reading) and chozim bakochavim (star-gazers) were the empire's equivalent of strategic intelligence analysts. They could not predict the coming of Cyrus. They cannot save the city their predictions were meant to protect. The fire that consumes them is not the coal of chapter 6 (which purified Isaiah's lips) and not the fire of the altar (which was life-giving): this is the fire of judgment that produces no warmth and no light for anyone."
     }
@@ -14206,6 +14260,12 @@
      "original": "lu hiqshavta l'mitzvotai vayehi cha'nahar shlomecha — oh that you had listened to my commandments! Then your peace would have been like a river",
      "rendering": "Oh, that you had listened to my commands! Then your peace would have flowed like a river",
      "why": "Lu — oh that (the particle of unfulfilled wish, the counterfactual sigh). The verse is YHWH mourning the path not taken: what Israel's shalom and righteousness could have been, expressed in two of the most beautiful similes in the book. Ka'nahar shlomecha — your peace like a river (the deep, wide, powerful flow of a perennial stream — not a seasonal wadi but the Jordan or the Euphrates at full flow). Tzidqatcha k'galei hayam — your righteousness like the waves of the sea (the endless, rolling succession of waves, each one coming from behind the last). The exile was not YHWH's preference; it was the consequence of the path Israel chose. The wish-lament is genuine grief."
+    },
+    {
+     "v": "48:22",
+     "original": "ein shalom amar YHWH larsha’im — there is no peace, says YHWH, for the wicked",
+     "rendering": "“There is no peace,” says YHWH, “for the wicked.”",
+     "why": "“There is no peace,” says YHWH, “for the wicked.” The line closes chapters 40–48. It comes back to close 49–57, “says my God” (57:21), and the book’s last verse, on the rebels’ undying worm and fire, closes 58–66. So many read chapters 40–66 as three sets of nine, each ending on the same warning."
     }
    ]
   },
@@ -14218,7 +14278,7 @@
      "v": "49:2",
      "original": "vayasem pi k'cherev chaddah — he made my mouth like a sharp sword",
      "rendering": "He has made my mouth like a sharp sword. In the shade of his hand he kept me hidden",
-     "why": "The two weapon images — sword and arrow — describe the Servant's instrument (the mouth, the word) and the paradox of his hiddenness. Cherev chaddah — a sharp sword (sharp implies precision and penetration, not brutality). Chetz barur — a polished arrow (barur — selected, purified, the best arrow in the quiver). But both are concealed: b'tzel yado histarani (in the shadow of his hand he hid me), b'ashpato hechbiyaniy (in his quiver he concealed me). The Servant is prepared and powerful but not yet deployed. The hiddenness is not abandonment but preservation — held in reserve for the moment of greatest need."
+     "why": "The two weapon images — sword and arrow — describe the Servant's instrument (the mouth, the word) and the paradox of his hiddenness. Cherev chaddah — a sharp sword (sharp implies precision and penetration, not brutality). Chetz barur — a polished arrow (barur — selected, purified, the best arrow in the quiver). But both are concealed: b'tzel yado hechbi'ani (in the shadow of his hand he hid me), b'ashpato histirani (in his quiver he concealed me). The Servant is prepared and powerful but not yet deployed. The hiddenness is not abandonment but preservation — held in reserve for the moment of greatest need."
     },
     {
      "v": "49:6",
@@ -14247,9 +14307,9 @@
     },
     {
      "v": "50:5–6",
-     "original": "gabi natati l'makkim u'l'hochim et l'chayai — I gave my back to those who strike and my cheeks to those who pull out the beard",
+     "original": "gevi natatti l'makkim ul'chayai l'mortim — I gave my back to those who strike and my cheeks to those who pull out the beard",
      "rendering": "The Lord YHWH unstopped my ear, and I did not push back. I did not slip away.",
-     "why": "The three acts of violence are specific and escalating: striking the back (punishment), pulling the beard (the ultimate humiliation in ancient Near Eastern culture — the beard was a man's honour, to tear it was to strip his dignity), spitting in the face (the gesture of absolute contempt, used in Numbers 12:14 and Deuteronomy 25:9 as a judicial shaming act). Natati — I gave (the verb is active and voluntary, not passive: the Servant presents himself for the violence). The passion narrative in all four gospels mirrors these three acts in sequence. Isaiah's Servant does not merely predict suffering — he enacts the theology of non-retaliation."
+     "why": "The three acts of violence are specific and escalating: striking the back (punishment), pulling the beard (the ultimate humiliation in ancient Near Eastern culture — the beard was a man's honour, to tear it was to strip his dignity), spitting in the face (the gesture of absolute contempt, used in Numbers 12:14 and Deuteronomy 25:9 as a judicial shaming act). Natati — I gave (the verb is active and voluntary, not passive: the Servant presents himself for the violence). The passion narratives echo the blows and the spitting (Matthew 26:67; Mark 14:65). Isaiah's Servant does not merely predict suffering — he enacts the theology of non-retaliation."
     },
     {
      "v": "50:7",
@@ -14293,13 +14353,19 @@
      "v": "52:7",
      "original": "mah na'vu al heharim raglei m'vasser — how beautiful upon the mountains are the feet of the herald",
      "rendering": "How lovely, up on the hills, the feet of the runner with good news, calling out “Peace!”, bringing word of good things",
-     "why": "Na'vu — beautiful, lovely (from naveh — the loveliness of rightness in place). The feet are beautiful not for their own sake but because of where they have been going and what news they carry. M'vasser — the herald, the one who brings good news (basar — to bring news; this is the verbal root of the Greek euangelion — gospel). The five things the herald publishes: shalom (peace), tov (good things), yeshu'ah (salvation), and the royal proclamation malach Elohayich — your God reigns. Paul quotes this verse in Romans 10:15 as the basis for the sending of the gospel messenger. The mountains are the same mountains from which the signal was raised throughout the book."
+     "why": "Na'vu — beautiful, lovely (from naveh — the loveliness of rightness in place). The feet are beautiful not for their own sake but because of where they have been going and what news they carry. M'vasser — the herald, the one who brings good news (basar — to bring news; the Hebrew word that the Greek renders with euangelion — gospel). The four things the herald publishes: shalom (peace), tov (good things), yeshu'ah (salvation), and the royal proclamation malach Elohayich — your God reigns. Paul quotes this verse in Romans 10:15 as the basis for the sending of the gospel messenger. The mountains are the same mountains from which the signal was raised throughout the book."
     },
     {
      "v": "52:13–14",
      "original": "hineh yaskil avdi... mishchat me'ish mar'ehu — my servant will act wisely... his appearance was marred beyond human semblance",
      "rendering": "Look, my servant will have insight and thrive. He will rise, be lifted up, and stand very high.",
      "why": "Yaskil — will prosper, will act wisely, will have insight (sakal — to be prudent, to succeed, to bring to a right outcome; the word of the wise administrator). The threefold exaltation — yarum v'nissa v'gavah m'od — echoes the throne-room vision of 6:1 where YHWH sat ram v'nissa (high and lifted up). The Servant will share in the divine exaltation. But the route to it goes through mishchat — disfigurement (from shachat — to ruin, to corrupt, to spoil; the pit-word). The juxtaposition of marred appearance and supreme exaltation in adjacent verses is the book's central paradox made visible."
+    },
+    {
+     "v": "52:15",
+     "original": "ken yazzeh goyim rabbim — so he will sprinkle many nations (the Greek: many nations will marvel)",
+     "rendering": "so now he will sprinkle many nations.",
+     "why": "“So now he will sprinkle many nations.” Yazzeh is the priest’s verb for sprinkling blood or water (Lev 4:6; 16:14). The Greek has “many nations will marvel at him,” which suits the kings who “clamp their mouths shut.” Paul quotes the Greek of the next lines for his mission to those who never heard (Rom 15:21)."
     }
    ]
   },
@@ -14309,10 +14375,28 @@
    ],
    "notes": [
     {
+     "v": "53:3",
+     "original": "ish makh’ovot vidua choli — a man of pains, acquainted with sickness",
+     "rendering": "a man of pains, well acquainted with sickness.",
+     "why": "“A man of pains, well acquainted with sickness.” The King James has “a man of sorrows, and acquainted with grief,” the words Handel set in Messiah. The Hebrew is plainer: makh’ovot are pains, choli is sickness. Chadal ishim, “people shunned him,” is one dropped from human company: “we counted him as nothing.”"
+    },
+    {
      "v": "53:4–5",
      "original": "achen cholayenu hu nasa v'mach'oveinu s'valam... v'hu m'cholal mipsha'einu — surely he has borne our griefs and carried our sorrows... he was pierced for our transgressions",
      "rendering": "Yet it was our sicknesses he carried, our pains he bore on his back, while we thought him struck down",
      "why": "The substitution language is exact and accumulating. Nasa — lifted up, bore (the word of the scapegoat in Leviticus 16:22 who bears the sins of the people into the wilderness). S'valam — carried them (saval — to bear as a burden, to carry a heavy load). M'cholal — pierced, wounded (chalal — to pierce through; but also chalal — to begin, to profane; the word carries overtones of being made common, made nothing). Medukka — crushed, shattered (dakka — to crush to powder). The prepositions — mipsha'einu (for our transgressions), me'avonoteinu (for our iniquities) — are substitutionary: the consequences meant for us fell on him. Matthew 8:17 applies v.4 to Jesus's healings; 1 Peter 2:24 applies v.5 to the cross."
+    },
+    {
+     "v": "53:7",
+     "original": "kasseh lattevach yuval — like a lamb led to the slaughter",
+     "rendering": "Like a lamb led to the slaughter, like a ewe silent before her shearers, he did not open his mouth.",
+     "why": "“Like a lamb led to the slaughter, like a ewe silent before her shearers, he did not open his mouth.” The Ethiopian official is reading these lines in Greek when Philip runs up to his chariot (Acts 8:32–33). The Greek of v.8 differs from the Hebrew: “In his humiliation, justice was taken from him.”"
+    },
+    {
+     "v": "53:9",
+     "original": "ve’et ashir bemotav — and with a rich man in his death (Hebrew: his deaths)",
+     "rendering": "and with a rich man in his death",
+     "why": "“And with a rich man in his death.” The Hebrew says “in his deaths,” a plural that may mean a violent death. Some read ashir, rich, as a slip for “evildoers,” to match “the wicked” beside it. Matthew tells of wealthy Joseph of Arimathea laying Jesus in “a new tomb of his own” (Matt 27:57–60)."
     },
     {
      "v": "53:10",
@@ -14487,13 +14571,13 @@
      "v": "60:6",
      "original": "kulam miSheva yavo'u — all those from Sheba will come, they will bring gold and frankincense",
      "rendering": "A flood of camels will cover you, the young camels of Midian and Ephah. Out of Sheba they all come",
-     "why": "The verse is the direct source of the Magi tradition in Matthew 2:11 — the gifts of gold and frankincense (and by extension myrrh from 60:17's precious materials) brought by those who come from the east to the one born to be king. Sheba — the ancient kingdom of southern Arabia (the Queen of Sheba of 1 Kings 10), the origin of the incense trade route. The camels of Midian and Ephah (the northern Arabian tribes) add to the picture of the whole caravan route from the east converging on Zion. Isaiah's eschatological vision becomes Matthew's historical geography."
+     "why": "The verse lies behind the Magi tradition of Matthew 2:11 — the gifts of gold and frankincense (Matthew adds myrrh) brought by those who come from the east to the one born to be king. Sheba — the ancient kingdom of southern Arabia (the Queen of Sheba of 1 Kings 10), the origin of the incense trade route. The camels of Midian and Ephah (the northern Arabian tribes) add to the picture of the whole caravan route from the east converging on Zion. Isaiah's eschatological vision becomes Matthew's historical geography."
     },
     {
      "v": "60:19–20",
      "original": "v'hayah lach YHWH l'or olam — YHWH will be your everlasting light",
      "rendering": "The sun will be no more your light by day, and the moon will not shine on you to give you its glow",
-     "why": "The sun and moon — the two great lights of Genesis 1:16, created on the fourth day to govern day and night — are superseded. Not destroyed but rendered redundant. Lo yavo od shim'shech — your sun will no more go down (the sun that went down at noon over the land in Amos 8:9 as judgment, reversed: the light that fails no more). Revelation 21:23 quotes this directly: the city has no need of sun or moon because the glory of God illuminates it and its lamp is the Lamb. The new creation's light is not natural but personal — YHWH himself as the light source, available without cessation."
+     "why": "The sun and moon — the two great lights of Genesis 1:16, created on the fourth day to govern day and night — are superseded. Not destroyed but rendered redundant. Lo yavo od shim'shech — your sun will no more go down (the sun that went down at noon over the land in Amos 8:9 as judgment, reversed: the light that fails no more). Revelation 21:23 echoes this: the city has no need of sun or moon because the glory of God illuminates it and its lamp is the Lamb. The new creation's light is not natural but personal — YHWH himself as the light source, available without cessation."
     }
    ]
   },
@@ -14578,6 +14662,12 @@
    ],
    "notes": [
     {
+     "v": "64:1",
+     "original": "lu-qara’ta shamayim yaradta — oh that you would tear the heavens and come down (Hebrew 63:19)",
+     "rendering": "Oh, if only you would rip the heavens open and come down",
+     "why": "“Oh, if only you would rip the heavens open and come down.” The prayer of 63:7–64:12 begs God to break through as at Sinai, when mountains shook. Mark tells Jesus’s baptism with the same picture: “the heavens are ripped open, and the Spirit descends on him” (Mark 1:10). In Hebrew Bibles the verse is 63:19."
+    },
+    {
      "v": "64:4",
      "original": "umei'olam lo sham'u lo he'ezinu ayin lo ra'atah — from of old no one has heard, no ear has perceived, no eye has seen",
      "rendering": "Never since time began has anyone heard, no ear has ever picked it up, no eye has ever seen a God but you",
@@ -14587,7 +14677,7 @@
      "v": "64:6",
      "original": "k'veged iddim kol tzidqoteinu — all our righteous deeds are like a polluted garment",
      "rendering": "We have all turned into something unclean, and every right thing we have done is like a cloth stained with monthly blood",
-     "why": "Beged iddim — a menstrual cloth, a garment rendered ritually impure (iddim — the plural of niddah, the term for menstrual impurity in Leviticus 15). The verse is a statement about the contamination of even righteous acts when performed by a community that has abandoned the relationship they were meant to express. The image does not say righteousness is worthless — it says these righteous acts, performed in this relational context of abandonment, carry the stain of impurity. The falling leaf (navel — dried, withered; the word of 40:7–8, where the grass withers) and the wind (avon — iniquity, but also the wind that blows the chaff away) make the image of dissolution complete."
+     "why": "Beged iddim — a menstrual cloth, a garment rendered ritually impure (iddim — from a rare word for a woman's monthly period; compare niddah, menstrual impurity in Leviticus 15). The verse is a statement about the contamination of even righteous acts when performed by a community that has abandoned the relationship they were meant to express. The image does not say righteousness is worthless — it says these righteous acts, performed in this relational context of abandonment, carry the stain of impurity. The falling leaf (navel — dried, withered; the word of 40:7–8, where the grass withers) and the wind (our iniquities carry us off like the wind that blows the chaff away) make the image of dissolution complete."
     },
     {
      "v": "64:8",
@@ -14606,13 +14696,13 @@
      "v": "65:1",
      "original": "nidrashhti l'lo sha'alu nimtzeti l'lo viqshuni — I was ready to be sought by those who did not ask for me",
      "rendering": "I let myself be sought by those who did not ask. I was found by those who were not looking for me",
-     "why": "The opening verse is YHWH's counter to the community's complaint that he is absent. Not: I was absent — but: I was present and you were not looking. Nidrashhti — I allowed myself to be sought (from darash — to seek; the Niphal passive/reflexive suggests YHWH is the one making himself available, not merely being discovered by accident). Hineni hineni — here I am, here I am: the doubled response of availability (hineni — the word Abraham said to God on Moriah, that Moses said at the burning bush, that Isaiah said in the throne-room). Paul quotes v.1–2 in Romans 10:20–21 as describing the Gentiles who found YHWH without seeking and Israel who resisted YHWH's outstretched hands."
+     "why": "The opening verse is YHWH's counter to the community's complaint that he is absent. Not: I was absent — but: I was present and you were not looking. Nidrashti — I allowed myself to be sought (from darash — to seek; the Niphal passive/reflexive suggests YHWH is the one making himself available, not merely being discovered by accident). Hineni hineni — here I am, here I am: the doubled response of availability (hineni — the word Abraham said to God on Moriah, that Moses said at the burning bush, that Isaiah said in the throne-room). Paul quotes v.1–2 in Romans 10:20–21 as describing the Gentiles who found YHWH without seeking and Israel who resisted YHWH's outstretched hands."
     },
     {
      "v": "65:17",
      "original": "ki hineni bore shamayim chadashim v'aretz chadashah — for look, I create new heavens and a new earth",
      "rendering": "For look: I am creating new heavens and a new earth. The first things will not be remembered",
-     "why": "Bore — creating (bara — the creation verb of Genesis 1:1, used exclusively of divine creative action). Shamayim chadashim v'aretz chadashah — new heavens and a new earth: the word chadash (new, fresh) signals not replacement but transformation — a new quality of existence, not destruction of the old order but its renovation. Lo tizakernahh v'lo ta'alenu al lev — they will not be remembered or come upon the heart (al lev — literally upon the heart, into the consciousness; the former troubles will not even be a memory). Revelation 21:1 opens with this verse; 2 Peter 3:13 quotes it as the Christian's hope. The book that began with Israel's rebellion against YHWH ends with a creation that cannot contain grief."
+     "why": "Bore — creating (bara — the creation verb of Genesis 1:1, used exclusively of divine creative action). Shamayim chadashim v'aretz chadashah — new heavens and a new earth: the word chadash (new, fresh) signals not replacement but transformation — a new quality of existence, not destruction of the old order but its renovation. Lo tizzakarnah v'lo ta'alenah al lev — they will not be remembered or come upon the heart (al lev — literally upon the heart, into the consciousness; the former troubles will not even be a memory). Revelation 21:1 opens with an echo of this verse; 2 Peter 3:13 looks for it as the Christian's hope. The book that began with Israel's rebellion against YHWH ends with a creation that cannot contain grief."
     },
     {
      "v": "65:24–25",
@@ -14644,6 +14734,12 @@
      "original": "kol basar l'hishtachavot l'fanai — all flesh will come to worship before me",
      "rendering": "From new moon to new moon, and from Sabbath to Sabbath, all flesh will come to bow down in front of me",
      "why": "The liturgical calendar of the new creation: mide'i chodesh b'chodsho — from new moon to new moon (the monthly cycle of time); umide'i shabbat b'shabbato — from Sabbath to Sabbath (the weekly cycle). Kol basar — all flesh: the universal congregation of 40:5 (all flesh will see it together), now gathered not just to see but to worship (l'hishtachavot — to bow down, to prostrate oneself). The book that began with YHWH summons heaven and earth as witnesses against Israel (1:2) ends with all flesh as YHWH's worshippers. The witnesses become the congregation. The indictment becomes the invitation. Here ends the Book of Isaiah."
+    },
+    {
+     "v": "66:24",
+     "original": "tola’tam lo tamut ve’isham lo tikhbeh — their worm will not die and their fire will not be quenched",
+     "rendering": "for their worm will not die, and their fire will not be quenched",
+     "why": "“For their worm will not die, and their fire will not be quenched.” The book ends with the rebels’ corpses outside the city. Jesus takes the line for Gehenna (Mark 9:48). When the synagogue reads this chapter aloud, it repeats v.23 after v.24, so the reading ends with all flesh coming to worship."
     }
    ]
   }
