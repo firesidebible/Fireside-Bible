@@ -17990,6 +17990,12 @@
      "why": "En arche — in the beginning: the first words of Genesis in the Greek Septuagint (en arche epoiesen ho theos — in the beginning God made). John opens his Gospel in the register of creation. Logos — word, speech, reason, the principle of rational order — is one of the richest terms in ancient Greek philosophy and Jewish thought simultaneously. In Stoic philosophy, the logos was the rational principle holding the cosmos together. In Jewish wisdom tradition (Proverbs 8, Sirach 24, Wisdom of Solomon 9), wisdom was personified as God's agent in creation. In Philo of Alexandria, the logos was the divine intermediary between the transcendent God and the material world. John takes all of this freight and says: the logos became flesh. Three statements build in the first verse: the Word was (pre-existent), the Word was with God (distinct from the Father), the Word was God (sharing the divine nature). The Greek kai theos en ho logos — and God was the Word — is carefully constructed: theos without the article (ho theos would mean 'the God', i.e. the Father specifically), indicating divine nature rather than identity with the Father. The Word is fully God without being simply identical to the Father."
     },
     {
+     "v": "1:3",
+     "original": "chōris autou egeneto oude hen ho gegonen",
+     "rendering": "not one thing that exists came to be apart from him",
+     "why": "Early manuscripts have little punctuation, and ho gegonen (what has come to be) can end verse 3 or begin verse 4: “What came to be in him was life.” Most early Christian writers read it the second way, as NA28 does. The Fireside, like the KJV, ends the sentence with verse 3."
+    },
+    {
      "v": "1:5",
      "original": "to phos en te skotia phainei, kai he skotia auto ou katelaben",
      "rendering": "And the light keeps on shining in the dark, and the dark has never put it out, never even understood it.",
@@ -18008,6 +18014,30 @@
      "why": "Monogenes — unique, one of a kind, only. The KJV's 'only begotten' (following the Latin unigenitus) imports a sense of generation that is not necessarily in the Greek. Monogenes is more precisely 'one of a kind' or 'unique' — the uniqueness being the ground of the glory and the intimacy. In verse 18, the phrase ho monogenes theos — the unique Son, God himself — is the strongest christological statement in the prologue: he who is at the Father's side, in the most intimate possible relationship, is himself God, and he is the one who has exegeted (exegesato — made known, explained, narrated, literally 'exegeted') the Father to the world."
     },
     {
+     "v": "1:14",
+     "original": "plērēs charitos kai alētheias",
+     "rendering": "brimming with grace and truth",
+     "why": "Grace and truth answer God’s name at Sinai, “overflowing with steadfast love and faithfulness” (Exod 34:6), chesed and emet. There Moses asked to see God’s glory and saw only his back (Exod 33:23); here “we gaze on his glory.” Verse 17 draws the line: the law came through Moses, grace and truth through Jesus."
+    },
+    {
+     "v": "1:18",
+     "original": "monogenēs theos",
+     "rendering": "the one-of-a-kind, who is God himself",
+     "why": "The oldest manuscripts (P66, P75, Sinaiticus, Vaticanus) read monogenēs theos, “the one-of-a-kind, God.” Most later manuscripts read “the one-of-a-kind Son,” followed by the KJV’s “only begotten Son.” NA28 reads “God.” The prologue that opened with “the Word was God” (v.1) closes by saying it again."
+    },
+    {
+     "v": "1:19",
+     "original": "hoi Ioudaioi",
+     "rendering": "the Judean leaders",
+     "why": "John uses hoi Ioudaioi about seventy times: for the Jewish people (“salvation comes from the Jews,” 4:22), for Judeans as distinct from Galileans, and often for the temple authorities who oppose Jesus. The Fireside renders it by context (“Judean leaders,” “Judean people,” “the Jews”), so that words aimed at the authorities are not heard against a whole people."
+    },
+    {
+     "v": "1:28",
+     "original": "en Bēthania",
+     "rendering": "at Bethany, on the far side of the Jordan",
+     "why": "Origen could find no Bethany by the Jordan, only the village near Jerusalem (11:18). Shown a place called Bethabara where John was said to have baptized, he preferred that name, and later manuscripts and the KJV follow him. The oldest manuscripts read Bethany, as NA28 does. The site is still debated."
+    },
+    {
      "v": "1:29",
      "original": "ide ho amnos tou theou ho airon ten hamartian tou kosmou",
      "rendering": "Look! There is God’s Lamb, the one who carries away the sin of the world",
@@ -18015,9 +18045,9 @@
     },
     {
      "v": "1:38–39",
-     "original": "pou meneis… meinan par auto ten hemeran ekienen",
+     "original": "pou meneis… par’ autō emeinan tēn hēmeran ekeinēn",
      "rendering": "“where are you staying?” ... and they stay with him the rest of that day",
-     "why": "Meneis / meinan — the verb menō (to remain, abide, stay, dwell). This is the first appearance of John's signature word — the verb that will carry enormous theological weight in chapters 14–15 (abide in me, and I in you; my Father and I will come and make our dwelling with him). The disciples' first question — where are you staying? — is not simply a request for an address. Jesus' answer — come and see, and they remained with him — is John's first portrait of what following Jesus means: not merely intellectual assent but dwelling, staying, remaining. The tenth hour (about 4pm) is noted with eyewitness precision — the kind of detail that survives in memory."
+     "why": "Meneis / emeinan — the verb menō (to remain, abide, stay, dwell). This is the first appearance of John's signature word — the verb that will carry enormous theological weight in chapters 14–15 (abide in me, and I in you; my Father and I will come and make our dwelling with him). The disciples' first question — where are you staying? — is not simply a request for an address. Jesus' answer — come and see, and they remained with him — is John's first portrait of what following Jesus means: not merely intellectual assent but dwelling, staying, remaining. The tenth hour (about 4pm) is noted with eyewitness precision — the kind of detail that survives in memory."
     }
    ]
   },
@@ -18030,7 +18060,7 @@
      "v": "2:4",
      "original": "ti emoi kai soi, gynai; oupo hekei he hora mou",
      "rendering": "Jesus says to her, “Woman, what does that have to do with you and me? My hour hasn’t come yet.",
-     "why": "Ti emoi kai soi — what to me and to you? A Hebrew idiom (mah-li walach) meaning 'what business do we have together in this?' or 'what does this have to do with us?' It is not rude, but it is a distancing phrase — Jesus is declining his mother's implicit request while acknowledging her. Gynai — woman — is the address Jesus uses for his mother twice in John: here and at the cross (19:26). It is not disrespectful in Greek (it is the normal form of address for an adult woman) but it is not warm either. It signals that Jesus is responding not as her son but in another register. The hour (he hora mou) is John's most loaded term: it runs through the Gospel as the appointed moment of Jesus' death and glorification (7:30, 8:20: his hour has not yet come; 12:23, 13:1, 17:1: the hour has come). The miracle at Cana happens in the shadow of an hour not yet arrived."
+     "why": "Ti emoi kai soi — what to me and to you? A Hebrew idiom (mah-li valakh) meaning 'what business do we have together in this?' or 'what does this have to do with us?' It is not rude, but it is a distancing phrase — Jesus is declining his mother's implicit request while acknowledging her. Gynai — woman — is the address Jesus uses for his mother twice in John: here and at the cross (19:26). It is not disrespectful in Greek (it is the normal form of address for an adult woman) but it is not warm either. It signals that Jesus is responding not as her son but in another register. The hour (he hora mou) is John's most loaded term: it runs through the Gospel as the appointed moment of Jesus' death and glorification (7:30, 8:20: his hour has not yet come; 12:23, 13:1, 17:1: the hour has come). The miracle at Cana happens in the shadow of an hour not yet arrived."
     },
     {
      "v": "2:11",
@@ -18040,7 +18070,7 @@
     },
     {
      "v": "2:19–21",
-     "original": "lusate ton naon touton… ekeinos de elegen peri tou naou tou somatos autou",
+     "original": "lysate ton naon touton… ekeinos de elegen peri tou naou tou somatos autou",
      "rendering": "Jesus answers them, “Tear this temple down, and in three days I’ll raise it up again.",
      "why": "The Temple saying is the most deliberately ambiguous statement in chapter 2 — and John tells us it was misunderstood at the time and only understood later (v.22: when he is raised from the dead, his disciples remember). The Greek naos means the sanctuary itself, the inner shrine, rather than the whole Temple complex (hieron, used in v.14). Jesus' body is the new naos — the place where God dwells, the new Tabernacle of 1:14. The three-day resurrection promise embedded in the Temple saying is the Gospel's first passion prediction — spoken in the Temple courts, to people who cannot yet hear it. John's irony runs deep: the Temple authorities demand a sign, and Jesus gives them the one sign they will not accept."
     },
@@ -18068,6 +18098,12 @@
      "original": "to pneuma hopou thelei pnei… houtōs estin pas ho gegennēmenos ek tou pneumatos",
      "rendering": "The wind blows wherever it likes ... That’s how it is with everyone born of the Spirit",
      "why": "Pneuma means both wind and spirit in Greek (as ruach means both in Hebrew). The sentence works in both registers simultaneously: the wind blows where it wishes, and you hear its sound but do not know its origin or destination — so it is with the Spirit. The invisibility, unpredictability, and freedom of the wind is an image of the Spirit's sovereign action. You experience the effects (you hear the sound) without controlling the cause. The Spirit-birth, like the wind, is real and audible but cannot be managed or predicted by human will. Nicodemus, a teacher of Israel who has come to Jesus at night precisely to control the terms of his inquiry, is being told that the thing he seeks cannot be controlled."
+    },
+    {
+     "v": "3:13",
+     "original": "ho huios tou anthrōpou",
+     "rendering": "the one who came down out of heaven: the Son of Man",
+     "why": "Later manuscripts and the KJV add “which is in heaven,” so that the Son of Man is in heaven even while speaking on earth. The oldest manuscripts, P66 and P75 among them, lack the words, and NA28 leaves them out. Jesus’ going up to the Father is still to come (20:17)."
     },
     {
      "v": "3:16",
@@ -18105,7 +18141,7 @@
     },
     {
      "v": "4:21–24",
-     "original": "pneuma ho theos, kai tous proskunountas en pneumati kai aletheia dei proskynein",
+     "original": "pneuma ho theos, kai tous proskynountas en pneumati kai aletheia dei proskynein",
      "rendering": "God is spirit. So the ones who worship him must do it in spirit and in truth",
      "why": "Pneuma ho theos — God is spirit. Not 'a spirit' (there is no article) but spirit as his essential nature. The worship controversy (this mountain vs. Jerusalem) is resolved not by adjudicating the two locations but by transcending the question: true worship is not located at a place but occurs in spirit (en pneumati) and truth (aletheia). In John's Gospel, Spirit and Truth are not merely qualities of worship but persons — the Holy Spirit, whom Jesus will send (14:17, 16:13), is the Spirit of Truth. Worship in spirit and truth is ultimately worship shaped by the Spirit whom Jesus gives and centred on Jesus who is the truth (14:6). The woman asks a geographical question; Jesus answers with a pneumatology."
     },
@@ -18135,6 +18171,12 @@
    ],
    "notes": [
     {
+     "v": "5:2",
+     "original": "Bēthzatha",
+     "rendering": "a pool called in Aramaic Bethzatha",
+     "why": "The manuscripts spell the name three ways: Bethzatha (Sinaiticus), Bethsaida (P75, Vaticanus) and Bethesda (most later manuscripts and the KJV). NA28 reads Bethzatha. The Copper Scroll from Qumran names a Beth Eshdatayin, “house of the twin pools,” and a pair of pools has been excavated beside the church of St Anne."
+    },
+    {
      "v": "5:3–4",
      "original": "ekdechomenōn tēn tou hudatos kinēsin. angelos gar kata kairon katebainen en tē kolymbēthra",
      "rendering": "They are waiting for the water to move, because at certain times an angel goes down into the pool and stirs the water up",
@@ -18150,7 +18192,7 @@
      "v": "5:17",
      "original": "ho pater mou heos arti ergazetai, kago ergazomai",
      "rendering": "My Father has never stopped working, right up to this moment, and I’m working too",
-     "why": "The most compact Christological claim in the chapter — and the one that drives the authorities to murderous intent (v.18). YHWH's ongoing sustaining work of creation (the world does not run itself; creation is a continuous act, not a completed one) does not stop on the Sabbath: the sun rises, the rain falls, people are born and die. Jesus aligns himself with that unceasing divine work. The response of the Jewish authorities is theologically precise: they understand the claim perfectly. He is calling God his own Father (idon patera — his own Father, not 'our Father' in the communal Jewish sense) and making himself equal with God (ison heauton poion to theo). The controversy is not a misunderstanding; it is a recognition."
+     "why": "The most compact Christological claim in the chapter — and the one that drives the authorities to murderous intent (v.18). YHWH's ongoing sustaining work of creation (the world does not run itself; creation is a continuous act, not a completed one) does not stop on the Sabbath: the sun rises, the rain falls, people are born and die. Jesus aligns himself with that unceasing divine work. The response of the Jewish authorities is theologically precise: they understand the claim perfectly. He is calling God his own Father (idion patera — his own Father, not 'our Father' in the communal Jewish sense) and making himself equal with God (ison heauton poion to theo). The controversy is not a misunderstanding; it is a recognition."
     },
     {
      "v": "5:24",
@@ -18181,7 +18223,7 @@
      "v": "6:20",
      "original": "ego eimi; me phobeisthe",
      "rendering": "But he says to them, “I AM. Don’t be afraid.",
-     "why": "The second absolute I AM in John, echoing the first in chapter 4 (ego eimi, ho lalon soi) and the sea-walking scene in Mark (6:50: tharseite, ego eimi). In John the sea-crossing is compacted into six verses — no storm, no disciples straining at oars, no rebuke of the wind. Jesus simply walks across the water, says I AM, and the boat arrives. The compression is deliberate: John is not narrating a miracle but placing another theophany at the structural parallel to the feeding. The one who fed five thousand with five loaves is the same one who walks on the deep and says I AM. The connection is the theology of the discourse that follows."
+     "why": "The second absolute I AM in John, echoing the first in chapter 4 (ego eimi, ho lalon soi) and the sea-walking scene in Mark (6:50: tharseite, ego eimi). In John the sea-crossing is compacted into six verses — a rough sea (v.18), but no rebuke of the wind and no Peter on the water. Jesus simply walks across the water, says I AM, and the boat arrives. The compression is deliberate: John is not narrating a miracle but placing another theophany at the structural parallel to the feeding. The one who fed five thousand with five loaves is the same one who walks on the deep and says I AM. The connection is the theology of the discourse that follows."
     },
     {
      "v": "6:35",
@@ -18203,9 +18245,15 @@
     },
     {
      "v": "6:68–69",
-     "original": "kyrie, pros tina apeleusometha; rhemata zoes aionios echeis",
+     "original": "kyrie, pros tina apeleusometha; rhemata zoes aioniou echeis",
      "rendering": "Lord, who else would we go to? The words you speak are the words of eternal life ... you are God’s Holy One",
      "why": "Peter's confession in John is structurally parallel to but different from the Synoptic confession (Mark 8:29: you are the Messiah). Here the ground of the confession is not a title but an experience: you have the words (rhemata — utterances, specific spoken words, the things you have actually said) of eternal life. We have believed and come to know — the order is characteristic of John's epistemology: believing precedes knowing, not the other way round. The confession comes at the moment of maximum departure: many disciples have just left (v.66). Peter speaks for those who have stayed, and what keeps them is not certainty but the impossibility of going anywhere else. To whom shall we go? is not a rhetorical question. It is the question of someone who has considered the alternatives and found them empty."
+    },
+    {
+     "v": "6:69",
+     "original": "su ei ho hagios tou theou",
+     "rendering": "you are God’s Holy One",
+     "why": "The oldest manuscripts have this rare title, which elsewhere in the Gospels only a demon uses (Mark 1:24; Luke 4:34). Later manuscripts brought Peter’s words into line with his confession in Matthew, and the KJV reads “that Christ, the Son of the living God” (Matt 16:16). NA28 reads “the Holy One of God.”"
     }
    ],
    "outro": [
@@ -18222,6 +18270,12 @@
      "original": "ho kairos ho emos oupo parestin",
      "rendering": "My time hasn’t come yet ... my time hasn’t fully come yet",
      "why": "Kairos — time, the right moment, the appointed season. The same word as in the Synoptics' announcement of the kingdom (Mark 1:15: the kairos is fulfilled). Jesus uses it here and in verse 8 to decline his brothers' pressure to go public at the feast. The brothers' kairos is always ready (v.6: ho de kairos ho hymeteros pantote estin hetoimos — your time is always ready); Jesus has an appointed moment and it has not yet arrived. The theological freight of the hour/time language runs through John to its fulfilment in 12:23 (the hour has come for the Son of Man to be glorified) and 17:1 (Father, the hour has come). Everything before that moment is a not-yet."
+    },
+    {
+     "v": "7:8",
+     "original": "egō ouk anabainō eis tēn heortēn tautēn",
+     "rendering": "I’m not going up to this festival",
+     "why": "Two verses later Jesus goes (v.10), and Jerome reports that the pagan critic Porphyry called him fickle for it. Many manuscripts, the oldest papyri among them, read oupō (not yet), as the KJV does. NA28 prints ouk (not), the harder reading, and so does the Fireside. His time has not yet fully come."
     },
     {
      "v": "7:37–38",
@@ -18258,11 +18312,11 @@
      "v": "8:24, 28",
      "original": "ean gar me pisteusete hoti ego eimi… tote gnosesthe hoti ego eimi",
      "rendering": "Unless you believe that I AM, you will die in your sins ... then you will know that I AM",
-     "why": "Two absolute I AM statements in rapid succession — the first a condition (unless you believe that I AM, you will die in your sins), the second a promise (when you have lifted up the Son of Man, then you will know that I AM). The Greek ego eimi here has no predicate — it is the bare divine name, the Septuagint's rendering of YHWH's self-identification in Exodus 3:14 (ego eimi ho on — I AM the one who is) and the repeated ego eimi of Isaiah 40–55. The lifting up of the Son of Man (hypsōthē, the cross/glorification word from 3:14 and 12:32) is the moment when I AM will become undeniable — even to those who do not believe now."
+     "why": "Two absolute I AM statements in rapid succession — the first a condition (unless you believe that I AM, you will die in your sins), the second a promise (when you have lifted up the Son of Man, then you will know that I AM). The Greek ego eimi here has no predicate — it is the bare divine name, the Septuagint's rendering of YHWH's self-identification in Exodus 3:14 (ego eimi ho on — I AM the one who is) and the repeated ego eimi of Isaiah 40–55. The lifting up of the Son of Man (hypsōsēte, the cross/glorification word from 3:14 and 12:32) is the moment when I AM will become undeniable — even to those who do not believe now."
     },
     {
      "v": "8:32",
-     "original": "he aletheia eleutherösei hymas",
+     "original": "he aletheia eleutherōsei hymas",
      "rendering": "You’ll come to know the truth, and the truth will make you free.",
      "why": "Aletheia — truth. In John's Gospel, truth is not primarily a philosophical category (accurate propositions) but a person: Jesus is the truth (14:6), the Spirit is the Spirit of truth (14:17, 15:26, 16:13). Eleutherosei — will free, will liberate. The freedom Jesus offers is freedom from slavery to sin (v.34: everyone who commits sin is a slave to sin), which in John's framework means freedom from the condition of being unable to abide in the Father's house. The Jews' immediate objection (we have never been enslaved) is historically inaccurate (Egypt, Babylon, Rome) and spiritually revealing: they cannot see the slavery because they cannot see the sin. The truth that liberates is first the truth that convicts."
     },
@@ -18270,7 +18324,7 @@
      "v": "8:44",
      "original": "ekeinos anthropoktonos en ap' arches… hoti pseudes estin kai ho pater autou",
      "rendering": "From the very beginning he has been a killer of people ... he is the father of lies",
-     "why": "Anthropoktonos — human-killer, murderer of people. The background is Genesis 3 (the serpent's deception) and the rabbinic tradition that the devil brought death into the world through the Fall. The description of the devil as having no truth in him (ouk estin aletheia en auto) is the negative image of Jesus who is the truth: where Jesus is characterised by aletheia (truth), the devil is characterised by pseudos (lie) and his complete inability to stand in truth. The devil and Jesus are the two ultimate origins in John — the one from above (God/truth/life/light), the one from below (lie/death/darkness). The confrontation of chapter 8 is the visible form of this invisible cosmic opposition."
+     "why": "Anthropoktonos — human-killer, murderer of people. The background is Genesis 3 (the serpent's deception) and the Jewish tradition that death entered the world through the devil’s envy (Wisdom 2:24). The description of the devil as having no truth in him (ouk estin aletheia en auto) is the negative image of Jesus who is the truth: where Jesus is characterised by aletheia (truth), the devil is characterised by pseudos (lie) and his complete inability to stand in truth. The devil and Jesus are the two ultimate origins in John — the one from above (God/truth/life/light), the one from below (lie/death/darkness). The confrontation of chapter 8 is the visible form of this invisible cosmic opposition."
     },
     {
      "v": "8:58",
@@ -18296,7 +18350,7 @@
     },
     {
      "v": "9:7",
-     "original": "hypago nipsai eis ten kolymhbetran tou Silōam, ho hermeneuetai Apestalmenos",
+     "original": "hypago nipsai eis ten kolymbēthran tou Silōam, ho hermeneuetai Apestalmenos",
      "rendering": "Go and wash in the Pool of Siloam,” he tells him (Siloam means Sent)",
      "why": "The Pool of Siloam (from shilloach, sent) is the reservoir at the southern end of Jerusalem fed by Hezekiah's tunnel from the Gihon spring — and it is from this pool that the water was drawn each morning during the Feast of Tabernacles. John notes the etymology: Sent. In John's Gospel, Jesus is the one sent by the Father (more than forty references to the one who sent me). The blind man is healed by mud, sent to the pool of the Sent One, and comes back seeing. The layers of the sign accumulate silently: the sent man goes to the pool named Sent, in the feast where water from that pool was poured at the altar, and sees."
     },
@@ -18311,6 +18365,12 @@
      "original": "en hamartiais su egennethe holos kai su didaskeis hemas",
      "rendering": "They answer him, “You were born steeped in sin from head to toe, and you’re trying to teach us?” And they throw him out.",
      "why": "The expulsion from the synagogue is the chapter's legal climax — and it is entirely ironic. The authorities who began by trying to determine who sinned (v.2: who sinned, this man or his parents?) end by declaring that the man was born in utter sin (en hamartiais su egennethe holos — in sins you were entirely born). They have completed the circle of their own logic and expelled the evidence that disproves their theology. The man who began as a beggar outside the gates has been brought inside to testify and thrown back outside — and it is in the outside, with Jesus, that he comes to full sight."
+    },
+    {
+     "v": "9:35",
+     "original": "ton huion tou anthrōpou",
+     "rendering": "Do you trust in the Son of Man?",
+     "why": "Later manuscripts and the KJV read “the Son of God,” the more usual one to believe in. The oldest manuscripts (P66, P75, Sinaiticus, Vaticanus) read “the Son of Man,” Jesus’ own name for himself, as NA28 does. The man asks, “Who is he, sir?” (v.36), and then worships him (v.38)."
     },
     {
      "v": "9:39–41",
@@ -18330,15 +18390,21 @@
    "notes": [
     {
      "v": "10:11, 18",
-     "original": "ho poimen ho kalos ten psychen autou tithenai… ego titheemi ten psychen mou",
+     "original": "ho poimen ho kalos ten psychen autou tithenai… ego tithēmi ten psychen mou",
      "rendering": "A good shepherd will lay his own life down for the sheep ... I lay it down of my own free will",
-     "why": "Tithemi ten psychen — to place, set down, lay down the soul/life. Psyche in Greek carries both meanings simultaneously: life (the biological fact of being alive) and soul (the inner self, the person). The laying down is voluntary and deliberate — tithemi is an active verb, not a passive one. Jesus is not a victim; he is an agent who chooses the moment and manner of his death. Verse 18 makes the point explicit three times: no one takes it from me (ouk airei ap' emou), I lay it down of my own accord (ego titheemi auten), I have authority to lay it down and authority to take it up. The cross in John is never merely something done to Jesus; it is something Jesus does."
+     "why": "Tithemi ten psychen — to place, set down, lay down the soul/life. Psyche in Greek carries both meanings simultaneously: life (the biological fact of being alive) and soul (the inner self, the person). The laying down is voluntary and deliberate — tithemi is an active verb, not a passive one. Jesus is not a victim; he is an agent who chooses the moment and manner of his death. Verse 18 makes the point explicit three times: no one takes it from me (ouk airei ap' emou), I lay it down of my own accord (ego tithēmi auten), I have authority to lay it down and authority to take it up. The cross in John is never merely something done to Jesus; it is something Jesus does."
     },
     {
      "v": "10:16",
      "original": "alla probata echō ha ouk estin ek tes aules tautes… mia poimne, heis poimen",
      "rendering": "and there will be one flock, with one shepherd",
      "why": "The other sheep are one of John's most quietly significant phrases — other sheep, not of this fold (aule — enclosure, court, fold), who will also hear his voice and be gathered. The result is mia poimne, heis poimen — one flock, one shepherd. Not many flocks and one shepherd, but one flock. The distinction matters: the flock is not defined by its origin (Jewish, Gentile, this fold, that fold) but by its unity under the one shepherd. The phrase anticipates the ingathering of Gentiles that will be narrated in the book of Acts and theorised in Paul's letters — here it is simply declared as the shepherd's intention."
+    },
+    {
+     "v": "10:29",
+     "original": "ho patēr mou ho dedōken moi pantōn meizon estin",
+     "rendering": "What my Father has given me is greater than everything",
+     "why": "The manuscripts tangle here. Codex Vaticanus and the Latin have the neuter: what the Father has given is greater than all. Most later manuscripts and the KJV read “My Father, which gave them me, is greater than all.” NA28 prints the harder neuter reading, and so does the Fireside."
     },
     {
      "v": "10:30",
@@ -18381,7 +18447,7 @@
      "v": "11:35",
      "original": "edakrysen ho Iesous",
      "rendering": "Jesus weeps.",
-     "why": "Edakrysen — he shed tears, he wept. The verb is different from the one used for Mary and the Jews weeping (klaiō — sobbing, crying aloud). Jesus' weeping is quieter, different in character — not the public mourning of the crowd but something more interior. The verse is two words in Greek (edakrysen ho Iesous) and the shortest in the New Testament. Its weight comes from everything surrounding it: the claim to be the resurrection and the life just made, the raising about to happen, and yet — he weeps. The one who will call Lazarus out of the tomb in minutes stands at the tomb and sheds tears. The tears are not meaningless performance; they are the real response of the one who has taken on full humanity to the weight of human death and grief."
+     "why": "Edakrysen — he shed tears, he wept. The verb is different from the one used for Mary and the Jews weeping (klaiō — sobbing, crying aloud). Jesus' weeping is quieter, different in character — not the public mourning of the crowd but something more interior. The verse is two words in Greek (edakrysen ho Iesous) and the shortest verse in English Bibles (in Greek, 1 Thessalonians 5:16 is shorter). Its weight comes from everything surrounding it: the claim to be the resurrection and the life just made, the raising about to happen, and yet — he weeps. The one who will call Lazarus out of the tomb in minutes stands at the tomb and sheds tears. The tears are not meaningless performance; they are the real response of the one who has taken on full humanity to the weight of human death and grief."
     },
     {
      "v": "11:49–52",
@@ -18400,13 +18466,19 @@
      "v": "12:3",
      "original": "he de Mariam labousa litran myrou nardou pistikes polytimou eleipsen tous podas tou Iesou",
      "rendering": "Then Mary takes a whole pound of perfume, pure nard, very costly, and anoints Jesus’ feet and wipes his feet with her hair",
-     "why": "In John, Mary anoints Jesus' feet (not his head, as in Matthew and Mark). The gesture is one of radical humility: anointing the head is an act of honour (as with kings and priests), but anointing the feet and wiping them with her hair is self-abasement — the hair, a woman's glory (1 Corinthians 11:15), becomes the towel. The house is filled with the fragrance (he de oikia eplerothe ek tes osmes tou myrou): the scent of the perfume, the weight of the act, the coming burial it anticipates — everything fills the room. This is the scene immediately before Jesus begins his final journey to Jerusalem, and it is the only explicit act of worship directed at Jesus in the Fourth Gospel before the resurrection."
+     "why": "In John, Mary anoints Jesus' feet (not his head, as in Matthew and Mark). The gesture is one of radical humility: anointing the head is an act of honour (as with kings and priests), but anointing the feet and wiping them with her hair is self-abasement — the hair, a woman's glory (1 Corinthians 11:15), becomes the towel. The house is filled with the fragrance (he de oikia eplerothe ek tes osmes tou myrou): the scent of the perfume, the weight of the act, the coming burial it anticipates — everything fills the room. This is the scene just before Jesus enters Jerusalem (12:12)."
+    },
+    {
+     "v": "12:23",
+     "original": "elēlythen hē hōra",
+     "rendering": "The hour is here",
+     "why": "Since Cana the hour has been “not yet” (2:4); no one can seize Jesus “because his hour hasn’t come yet” (7:30; 8:20). Now Greeks ask to see him (v.21), and the hour arrives. It is the hour “to be glorified,” and in John the cross itself is the glory (13:31; 17:1)."
     },
     {
      "v": "12:24",
      "original": "ean me ho kokkos tou sitou pesōn eis ten gen apothane, autos monos menei",
      "rendering": "unless a grain of wheat drops into the ground and dies, it stays just what it is, one lonely grain",
-     "why": "The grain of wheat is John's only real parable — a single image compressed into two verses, doing the theological work that the Synoptics spread across many parables. Autos monos menei — it remains alone, it abides by itself. The word monos (alone) echoes throughout the Gospel: the Father does not leave Jesus alone (8:29, 16:32), the disciples will not be left orphans (14:18). The seed that refuses to die remains alone — isolated, unfruitful, hoarding its life. The seed that falls and dies — apothane, the same word for Jesus' death throughout — bears much fruit (karpon polun). The cross is not the tragedy that precedes the resurrection; it is the necessary condition of the abundance the resurrection produces."
+     "why": "The grain of wheat is one of the few parables in John — a single image compressed into two verses, doing the theological work that the Synoptics spread across many parables. Autos monos menei — it remains alone, it abides by itself. The word monos (alone) echoes throughout the Gospel: the Father does not leave Jesus alone (8:29, 16:32), the disciples will not be left orphans (14:18). The seed that refuses to die remains alone — isolated, unfruitful, hoarding its life. The seed that falls and dies — apothane, the same word for Jesus' death throughout — bears much fruit (karpon polun). The cross is not the tragedy that precedes the resurrection; it is the necessary condition of the abundance the resurrection produces."
     },
     {
      "v": "12:32",
@@ -18461,6 +18533,12 @@
      "why": "Another absolute I AM — ego eimi without predicate — at the end of a sentence about foreknowledge. Jesus tells them of the betrayal in advance so that when it happens their faith in I AM is confirmed rather than destroyed. The betrayal, the denial, the scattering — none of it will be a surprise to him; all of it has been said. The I AM who knows the end from the beginning is not undone by the events of the passion; he has already incorporated them into his self-disclosure. Even Judas going out into the night is under the sovereignty of ego eimi."
     },
     {
+     "v": "13:23",
+     "original": "hon ēgapa ho Iēsous",
+     "rendering": "the one Jesus loves",
+     "why": "This disciple is never named. He leans against Jesus at the supper, stands by the cross (19:26), runs to the tomb (20:2), and at the end is said to have written the book (21:24). Since Irenaeus, the church has identified him with John son of Zebedee, who is never named in this Gospel either."
+    },
+    {
      "v": "13:34",
      "original": "entolen kainen didomi hymin, hina agapate allelous",
      "rendering": "I’m giving you a new commandment: love one another. The way I have loved you, that’s how you are to love one another.",
@@ -18483,7 +18561,7 @@
      "v": "14:6",
      "original": "ego eimi he hodos kai he aletheia kai he zoe",
      "rendering": "Jesus says to him, “I am the way, the truth, and the life. Nobody reaches the Father except through me.",
-     "why": "The sixth and most comprehensive I AM with predicate — three nouns joined under one ego eimi. Hodos — the way, the road, the path (the word early Christianity used for itself before it was called Christianity: Acts 9:2, 'those belonging to the Way'). Aletheia — truth (the word that runs through the Gospel like a spine: the Spirit of truth, the truth that sets free, full of grace and truth). Zoe — life (the word that has been at the centre since 1:4: in him was life). The three are not independent predicates but a single compound claim: the way to the Father is through the one who is the truth about the Father and the life of the Father. Thomas asked 'how can we know the way?' and the answer is: you know him already."
+     "why": "The sixth I AM with predicate — three nouns joined under one ego eimi. Hodos — the way, the road, the path (the word early Christianity used for itself before it was called Christianity: Acts 9:2, 'those belonging to the Way'). Aletheia — truth (the word that runs through the Gospel like a spine: the Spirit of truth, the truth that sets free, full of grace and truth). Zoe — life (the word that has been at the centre since 1:4: in him was life). The three are not independent predicates but a single compound claim: the way to the Father is through the one who is the truth about the Father and the life of the Father. Thomas asked 'how can we know the way?' and the answer is: you know him already."
     },
     {
      "v": "14:16–17",
@@ -18564,7 +18642,7 @@
     },
     {
      "v": "16:21",
-     "original": "he gyne hotan tiktte lypen echei, hoti ēlthen he hora autes",
+     "original": "he gyne hotan tiktē lypen echei, hoti ēlthen he hora autes",
      "rendering": "A woman in labor is in pain, because her hour has come. But once her baby is born, she forgets the anguish",
      "why": "He hora autes — her hour has come. The hour-language used throughout John for Jesus' death and glorification is here applied to the woman in labour. The analogy works at multiple levels: the sorrow of labour is real and the joy of birth is real, and the joy does not cancel the sorrow but completes it. The disciples' grief at the passion will be real; the resurrection joy will be real. And the joy will be of a different order from the grief — not merely relief that the sorrow is over, but the arrival of a new life that the sorrow was the cost of bringing forth. The woman no longer remembers the anguish (ou mnemoneuei tes thlipseōs) — not because it is suppressed but because the joy of what has been born fills the space."
     },
@@ -18609,7 +18687,7 @@
      "v": "17:24",
      "original": "thelo hina hopou eimi ego kakeinoi osin met' emou, hina theōrōsin ten doxan ten emen",
      "rendering": "Father, here is what I want: wherever I am, I want the ones you have given me there with me",
-     "why": "Thelo — I want, I will, I desire. Jesus prays not by petition alone but by declaration of desire. The desire is total inclusion: he wants the disciples where he is (hopou eimi ego — where I AM, with the characteristic I AM resonance) and he wants them to see his glory. The glory they are to see is the glory given before the foundation of the world (pro kataboles kosmou — before the world's foundation, the same phrase as in 1 John 1:1 and Ephesians 1:4). What began before creation ends in the disciples seeing the love that predates everything. The prayer closes on love: the love with which the Father has loved the Son from before the world began will be in the disciples, and Jesus in them. The Gospel's last word before the passion is love."
+     "why": "Thelo — I want, I will, I desire. Jesus prays not by petition alone but by declaration of desire. The desire is total inclusion: he wants the disciples where he is (hopou eimi ego — where I AM, with the characteristic I AM resonance) and he wants them to see his glory. The glory they are to see is the glory given before the foundation of the world (pro kataboles kosmou — before the world's foundation, the same phrase as in Ephesians 1:4 and 1 Peter 1:20). What began before creation ends in the disciples seeing the love that predates everything. The prayer closes on love: the love with which the Father has loved the Son from before the world began will be in the disciples, and Jesus in them. The Gospel's last word before the passion is love."
     }
    ]
   },
@@ -18666,13 +18744,13 @@
     },
     {
      "v": "19:22",
-     "original": "ho gegrpha gegrpha",
+     "original": "ho gegrapha, gegrapha",
      "rendering": "Pilate answers, “What I have written, I have written, and it stays written.",
-     "why": "Ho gegrapha, gegrapha — what I have written, I have written. The perfect tense used twice: it is written, and it stands written. Pilate's refusal to change the inscription is one of the Gospel's great ironies — the man who asked 'what is truth?' has inadvertently written the most theologically precise statement in the passion narrative and will not change it at the request of the religious authorities. The title JESUS THE NAZARENE, THE KING OF THE JEWS in three languages (Aramaic, Latin, Greek) is the Gospel's three-language proclamation of the truth Pilate declined to stay and hear: this is the King, and what has been written will not be unwritten."
+     "why": "Ho gegrapha, gegrapha — what I have written, I have written. The perfect tense used twice: it is written, and it stands written. Pilate's refusal to change the inscription is one of the Gospel's great ironies — the man who asked 'what is truth?' has inadvertently written the most theologically precise statement in the passion narrative and will not change it at the request of the religious authorities. The title JESUS OF NAZARETH, THE KING OF THE JEWS in three languages (Aramaic, Latin, Greek) is the Gospel's three-language proclamation of the truth Pilate declined to stay and hear: this is the King, and what has been written will not be unwritten."
     },
     {
      "v": "19:28–30",
-     "original": "teteletai… paredōken to pneuma",
+     "original": "tetelestai… paredōken to pneuma",
      "rendering": "he says, “It is finished.” Then he bows his head and hands over his spirit",
      "why": "Tetelestai — it is finished, it is completed, it has been brought to its telos. The word is the perfect of teleō, and its root telos is the same as in 13:1: agapesas autous eis telos — having loved them to the uttermost. The love that began the Book of Glory with eis telos finds its completion on the cross with tetelestai. The word is not a cry of defeat but of accomplishment: the work the Father gave him to do (17:4: I glorified you, having completed the work) is done. Paredōken to pneuma — he handed over the spirit. The verb paradidōmi is the passion verb throughout: Judas hands him over, Pilate hands him over to be crucified. Now Jesus hands over his spirit. But in John the word pneuma carries its full theological weight: he hands over the Spirit. The disciples gathered at the cross (19:25–27) may be the first recipients of what will be formally given in 20:22."
     },
@@ -18697,21 +18775,21 @@
    "notes": [
     {
      "v": "20:7",
-     "original": "to soudarion ho en epi tes kephales autou, ou meta ton othonier keimenon alla choris entetyligmenon eis hena topon",
+     "original": "to soudarion ho en epi tes kephales autou, ou meta ton othoniōn keimenon alla choris entetyligmenon eis hena topon",
      "rendering": "and the face cloth that was on Jesus’ head. It isn’t lying with the wrappings; it’s rolled up in a place all its own.",
-     "why": "The soudarion — face cloth, burial napkin — is described with precise detail: not lying with the linen wrappings but rolled up (entetyligmenon — wrapped together, folded) in a separate place. The detail has been interpreted variously. The most theologically significant reading: a body hastily stolen (Mary's first assumption, v.2) would not have left the grave clothes arranged; a resurrection of a different order from resuscitation (Lazarus came out still bound, v.44: lusen auton, loose him) left the cloths in their place while the body passed through them. The Beloved Disciple sees the face cloth and believes (v.8) — before seeing the risen Jesus, before understanding the Scripture. Something in the arrangement of cloth and space is sufficient."
+     "why": "The soudarion — face cloth, burial napkin — is described with precise detail: not lying with the linen wrappings but rolled up (entetyligmenon — wrapped together, folded) in a separate place. The detail has been interpreted variously. The most theologically significant reading: a body hastily stolen (Mary's first assumption, v.2) would not have left the grave clothes arranged; a resurrection of a different order from resuscitation (Lazarus came out still bound, 11:44: lysate auton, unwrap him) left the cloths in their place while the body passed through them. The Beloved Disciple sees the face cloth and believes (v.8) — before seeing the risen Jesus, before understanding the Scripture. Something in the arrangement of cloth and space is sufficient."
     },
     {
      "v": "20:16–17",
      "original": "Mariam… me mou haptou, oupō gar anabebeka pros ton patera",
      "rendering": "Jesus says to her, “Mary.” She turns and says to him in Aramaic, “Rabbouni!” ... Stop clinging to me",
-     "why": "The scene turns on a name and a touch. Jesus has asked twice 'whom are you seeking?' (the same question he asked the soldiers in the garden of arrest, 18:4, 7 — and the question the disciples asked in 1:38). Mary does not recognise him until he says her name: Mariam. The Aramaic form, not the Greek Mariam — the familiar, intimate address. She responds Rabbouni — not Rabbi (teacher) but the heightened, intimate form: my teacher, dear teacher. Jesus' response — me mou haptou — is often rendered 'do not touch me,' but haptō means to grip, to cling, to hold on. She has seized him and is holding on. He tells her not to cling because the ascension is coming and the relationship they have had is about to change: not less intimate but differently present, through the Spirit who will dwell in them."
+     "why": "The scene turns on a name and a touch. Jesus has asked twice 'whom are you seeking?' (the same question he asked the soldiers in the garden of arrest, 18:4, 7 — and the question the disciples asked in 1:38). Mary does not recognise him until he says her name: Mariam, the Semitic form of her name, where John elsewhere writes Maria (20:1, 11): the familiar, intimate address. She responds Rabbouni — not Rabbi (teacher) but the heightened, intimate form: my teacher, dear teacher. Jesus' response — me mou haptou — is often rendered 'do not touch me,' but haptō means to grip, to cling, to hold on. She has seized him and is holding on. He tells her not to cling because the ascension is coming and the relationship they have had is about to change: not less intimate but differently present, through the Spirit who will dwell in them."
     },
     {
      "v": "20:22",
      "original": "enephysesen kai legei autois, labete pneuma hagion",
      "rendering": "Then he breathes on them, as God once breathed life into the first man, and says, “Receive the Holy Spirit.",
-     "why": "Enephysesen — he breathed into, he blew upon. The word is used only one other time in the Greek Bible: in Genesis 2:7, where YHWH breathes into the nostrils of the adam and he becomes a living being (enephysesen eis to prosopon autou pnoen zoes). The resurrection appearance in the locked room is a new creation scene: as God breathed life into the first human being, Jesus breathes the Holy Spirit into the new community. The Easter evening is John's Pentecost — the giving of the Spirit that the Farewell Discourse promised, now enacted in a single breath. John does not narrate a Pentecost fifty days later; the Spirit is given on the day of resurrection, in a breath."
+     "why": "Enephysesen — he breathed into, he blew upon. The word is rare in the Greek Bible. It is used in Genesis 2:7, where YHWH breathes into the nostrils of the adam and he becomes a living being (enephysesen eis to prosopon autou pnoen zoes), and again when Elijah breathes on the widow’s son (1 Kings 17:21) and the breath blows on the slain in the valley of bones (Ezekiel 37:9). The resurrection appearance in the locked room is a new creation scene: as God breathed life into the first human being, Jesus breathes the Holy Spirit into the new community. The Easter evening is John's Pentecost — the giving of the Spirit that the Farewell Discourse promised, now enacted in a single breath. John does not narrate a Pentecost fifty days later; the Spirit is given on the day of resurrection, in a breath."
     },
     {
      "v": "20:28",
@@ -18724,6 +18802,12 @@
      "original": "makarioi hoi me idontes kai pisteusantes",
      "rendering": "Jesus says to him, “You believe because you’ve seen me. How blessed are the ones who have never seen, and believe anyway!",
      "why": "The beatitude is addressed not to the disciples in the room but to the reader. Every reader of the Gospel is among those who have not seen and yet are asked to believe. The purpose statement that follows (vv.30–31) confirms this: the Gospel is written for those who were not present — so that by reading they may believe, and by believing they may have life in Jesus' name. The Gospel is itself a form of the Beloved Disciple's witness: he saw and believed (v.8); the book he wrote is offered to those who must believe without seeing. Thomas's beatitude at the end of chapter 20 is the invitation the whole Gospel has been extending since its first word."
+    },
+    {
+     "v": "20:31",
+     "original": "hina pisteu[s]ēte",
+     "rendering": "so you’ll come to trust",
+     "why": "The manuscripts differ by one letter. Most read pisteusēte (come to trust), as if the book were written to win new believers; P66, Sinaiticus and Vaticanus read pisteuēte (go on trusting), as if written for believers already. NA28 puts the sigma in brackets. The Fireside follows the first reading."
     }
    ]
   },
