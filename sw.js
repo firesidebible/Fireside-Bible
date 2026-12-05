@@ -34,7 +34,7 @@ const CORE = [
   './icons/icon-512.png',
   './icons/maskable-192.png',
   './icons/maskable-512.png',
-  './icons/apple-touch-icon.png',
+  './icons/apple-touch-icon-180.png',
   './icons/favicon-32.png'
 ];
 const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..800;1,14..32,400..700&display=swap';
