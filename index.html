@@ -77,7 +77,7 @@
   }
   html[data-theme="dark"] #devo-panel,
   html[data-theme="dark"] #about-panel { background: #161616; border: 1px solid var(--rule); }
-  html, body, #reader, #sidebar, #notes-section, #topbar, #nav-bar {
+  html, body, #reader, #sidebar, #topbar, #nav-bar {
     transition: background-color .25s, color .25s, border-color .25s;
   }
 
@@ -402,10 +402,26 @@
 
   /* ── Typography ───────────────────────────────────────────────────── */
   #chapter-heading {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
     font-size: .72rem; font-weight: 700;
     letter-spacing: .16em; color: var(--accent);
     text-transform: uppercase; margin-bottom: 12px;
   }
+  /* Chapter notes: the chapter's introduction, its notes on the whole
+     passage, and its closing note, opened from the chapter heading */
+  #chapter-notes-btn {
+    flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px;
+    background: none; border: 1px solid var(--accent); color: var(--accent);
+    border-radius: 999px; padding: 5px 11px 5px 9px; min-height: 30px;
+    font: inherit; font-size: .64rem; letter-spacing: .14em; cursor: pointer;
+    position: relative; white-space: nowrap;
+  }
+  #chapter-notes-btn::after { content: ''; position: absolute; inset: -8px -4px; }
+  #chapter-notes-btn[hidden] { display: none; }
+  #chapter-notes-btn svg { width: 13px; height: 13px; }
+  #chapter-notes-btn.on { background: var(--accent); color: var(--on-ink); }
+  @media (hover: hover) { #chapter-notes-btn:hover { background: var(--accent); color: var(--on-ink); } }
+  #chapter-notes-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   #chapter-title {
     font-size: 3rem; font-weight: 800;
     letter-spacing: -.035em; line-height: 1.02; color: var(--ink);
@@ -498,11 +514,6 @@
     flex: 1; font-size: .7rem; font-weight: 700;
     letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
   }
-  #note-pop-show {
-    background: none; border: none; cursor: pointer; color: var(--sidebar-dim);
-    font-size: .78rem; font-weight: 600; padding: 8px 6px; min-height: 36px;
-  }
-  #note-pop-show:hover { color: var(--ink); }
   #note-pop-close {
     background: none; border: none; cursor: pointer; color: var(--ink);
     width: 36px; height: 36px; border-radius: 50%; font-size: 1rem; line-height: 1;
@@ -513,85 +524,15 @@
     padding: 4px 18px 16px; font-size: .95rem; line-height: 1.6;
   }
   #note-pop-body .note-block { border-top: none; padding: 12px 0 0; }
-  #note-pop-body .note-block + .note-block { border-top: 1px solid var(--rule); margin-top: 12px; }
-  .note-block .note-letter {
-    background: none; border: none; padding: 0; cursor: pointer;
-    font: inherit; font-style: italic; font-weight: 700; color: var(--accent); margin-right: .45em;
-  }
-  @media (hover: hover) { .note-block .note-letter:hover { text-decoration: underline; text-underline-offset: 2px; } }
-  .note-block.found { animation: noteFound 1.6s var(--ease); }
-  @keyframes noteFound { from { background: var(--verse-glow); } to { background: transparent; } }
+  #note-pop-body .note-block + .note-block,
+  #note-pop-body .notes-intro + .note-block { border-top: 1px solid var(--rule); margin-top: 12px; }
+  #note-pop-body .notes-intro { margin: 12px 0 0; }
+  #note-pop-body .notes-intro p:last-child { margin-bottom: 0; }
+  #note-pop-body .notes-covers { margin: 12px 0 0; }
+  #note-pop-body .notes-outro { margin-top: 16px; }
   #chapter-body strong, #chapter-body b { font-weight: 700; color: var(--ink); }
 
-  /* ── Notes pane: docked to the bottom of the window, scrolls on its own ── */
-  :root { --notes-h: 36vh; --notes-head: 46px; }
-  #notes-section {
-    display: none;
-    position: fixed; left: 0; right: 0; bottom: var(--footer-h);
-    height: var(--notes-h);
-    background: var(--bg);
-    border-top: 2px solid var(--rule-strong);
-    z-index: 50;
-    flex-direction: column;
-  }
-  body.has-notes #notes-section { display: flex; }
-  body.has-notes #reader { bottom: calc(var(--footer-h) + var(--notes-h)); }
-  body.has-notes.notes-collapsed { --notes-h: var(--notes-head); }
-  body.notes-dragging #reader, body.notes-dragging #notes-section { transition: none !important; }
-
-  #notes-head {
-    flex-shrink: 0; height: var(--notes-head);
-    display: flex; align-items: center; gap: 10px;
-    padding: 0 6px 0 22px;
-    border-bottom: 1px solid var(--rule);
-    touch-action: none; user-select: none; -webkit-user-select: none;
-    cursor: ns-resize; position: relative;
-  }
-  /* grab handle */
-  #notes-head::before {
-    content: ''; position: absolute; top: 5px; left: 50%;
-    width: 36px; height: 4px; margin-left: -18px;
-    border-radius: 2px; background: var(--rule);
-  }
-  #notes-label {
-    flex: 1; min-width: 0;
-    font-size: .7rem; font-weight: 700;
-    letter-spacing: .16em; text-transform: uppercase; color: var(--ink);
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  }
-  #notes-label .notes-where { color: var(--accent); margin-left: .6em; }
-  #notes-toggle {
-    background: none; border: none; cursor: pointer;
-    min-width: 44px; min-height: 44px; border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    color: var(--ink);
-  }
-  #notes-toggle:active { background: var(--hover); }
-  #notes-toggle .notes-chevron {
-    font-size: .6rem; color: var(--accent);
-    transform: rotate(90deg);
-    transition: transform .25s var(--ease);
-  }
-  body.notes-collapsed #notes-toggle .notes-chevron { transform: rotate(-90deg); }
-
-  #notes-body {
-    flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch;
-    overscroll-behavior: contain;
-    padding: 6px 22px 28px;
-    font-size: .95rem; line-height: 1.65; color: var(--ink-soft);
-  }
-  body.notes-collapsed #notes-body { display: none; }
-  #notes-inner { max-width: 640px; margin: 0 auto; }
-
-  @media (min-width: 860px) {
-    #notes-section { left: var(--sidebar-w); transition: left .35s var(--ease); }
-    body.nav-closed #notes-section { left: 0; }
-    #notes-head {
-      padding-left: max(22px, calc((100% - 640px) / 2));
-      padding-right: max(6px, calc((100% - 640px) / 2 - 14px));
-    }
-  }
-
+  /* ── Note text, as the pop-ups show it ──────────────────────────────── */
   .notes-intro { font-style: italic; margin-bottom: 1.6em; color: var(--ink); }
   .notes-intro p { margin-bottom: .9em; }
 
@@ -739,7 +680,7 @@
       <p>Choose a book and chapter from the navigation panel.</p>
     </div>
     <div id="chapter-view" style="display:none">
-      <div id="chapter-heading"></div>
+      <div id="chapter-heading"><span id="chapter-where"></span><button id="chapter-notes-btn" type="button" hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16M4 10h16M4 15h10M4 20h7"/></svg>Chapter notes</button></div>
       <h1 id="chapter-title"></h1>
       <span class="ornament">✦ ✦ ✦</span>
       <div id="chapter-body"></div>
@@ -747,20 +688,9 @@
   </div>
 </div>
 
-<section id="notes-section" aria-label="Translator's notes">
-  <div id="notes-head">
-    <div id="notes-label">Notes<span class="notes-where"></span></div>
-    <button id="notes-toggle" aria-expanded="true" aria-label="Collapse notes">
-      <span class="notes-chevron">&#9658;</span>
-    </button>
-  </div>
-  <div id="notes-body"><div id="notes-inner"></div></div>
-</section>
-
 <div id="note-pop" role="dialog" aria-modal="false" aria-labelledby="note-pop-title">
   <div id="note-pop-head">
     <div id="note-pop-title">Note</div>
-    <button id="note-pop-show">Show in notes</button>
     <button id="note-pop-close" aria-label="Close note">&#10005;</button>
   </div>
   <div id="note-pop-body"></div>
@@ -896,7 +826,6 @@ let devoData = null, devoPromise = null, devoKeys = [], devoIndex = -1;
 const sidebarInner   = document.getElementById('sidebar-inner');
 const splash         = document.getElementById('splash');
 const chapterView    = document.getElementById('chapter-view');
-const chapterHeading = document.getElementById('chapter-heading');
 const chapterTitle   = document.getElementById('chapter-title');
 const chapterBody    = document.getElementById('chapter-body');
 const chapterRef     = document.getElementById('chapter-ref');
@@ -910,11 +839,6 @@ const aboutBtn       = document.getElementById('about-btn');
 const aboutBackdrop  = document.getElementById('about-backdrop');
 const aboutClose     = document.getElementById('about-close');
 const aboutBody      = document.getElementById('about-body');
-const notesSection   = document.getElementById('notes-section');
-const notesToggle    = document.getElementById('notes-toggle');
-const notesBody      = document.getElementById('notes-body');
-const notesInner     = document.getElementById('notes-inner');
-const notesWhere     = document.querySelector('#notes-label .notes-where');
 const devoBtn        = document.getElementById('devo-btn');
 const devoBackdrop   = document.getElementById('devo-backdrop');
 const devoBody       = document.getElementById('devo-body');
@@ -1027,7 +951,7 @@ function navigateTo(ti, bi, ci) {
   void chapterView.offsetWidth;
   chapterView.classList.add('fadein');
 
-  chapterHeading.textContent = testament.name + '  \u00b7  ' + book.name;
+  document.getElementById('chapter-where').textContent = testament.name + '  \u00b7  ' + book.name;
   chapterTitle.textContent   = chapter.title ? chapter.number + '. ' + chapter.title : 'Chapter ' + chapter.number;
   closeNotePop(true); curNotes = null;
   chapterBody.innerHTML      = renderParagraphs(chapter.paragraphs || [], chapter.verses);
@@ -1127,13 +1051,10 @@ function findNotesEntry(bookName, chNum) {
   return null;
 }
 
-/* One note as the pane and the pop-up both show it: reference (with its
-   letter when the note has one in the text), original, explanation. */
-function noteBlockHTML(n, idx, letter) {
-  var html = ['<div class="note-block" id="nb-' + idx + '">'];
-  var head = '';
-  if (letter) head += '<button class="note-letter" data-letter="' + letter + '" aria-label="Go to the verse for note ' + letter + '">' + letter + '</button>';
-  head += '<span class="note-ref">' + esc(n.v || '') + '</span>';
+/* One note as the pop-ups show it: reference, original, explanation. */
+function noteBlockHTML(n) {
+  var html = ['<div class="note-block">'];
+  var head = '<span class="note-ref">' + esc(n.v || '') + '</span>';
   if (n.rendering) head += '  —  “' + esc(n.rendering) + '”';
   html.push('<div class="note-v">' + head + '</div>');
   if (n.original) html.push('<div class="note-original">' + esc(n.original) + '</div>');
@@ -1146,17 +1067,11 @@ function noteBlockHTML(n, idx, letter) {
   return html.join('');
 }
 
-function renderNotes(bookName, chNum, letters) {
-  var found = findNotesEntry(bookName, chNum);
-  if (!found) {
-    notesInner.innerHTML = '<p style="opacity:.6;font-style:italic">No notes for this chapter.</p>';
-    return;
-  }
-  var entry = found.entry;
-  var byIdx = {};
-  (letters || []).forEach(function(x) { byIdx[x.idx] = x.letter; });
-  var html = [];
-
+/* The chapter's own notes: its introduction, the notes on the whole passage
+   (no single verse, e.g. Psalm 119's eight "All 22" notes), and its closing
+   note. Every other note sits on its verse as a letter. */
+function chapterNotesHTML(bookName, found, whole) {
+  var entry = found.entry, html = [];
   if (entry.covers) {
     html.push('<div class="notes-covers">These notes cover ' + esc(bookName) + ' ' + esc(entry.covers) + '.</div>');
   }
@@ -1165,26 +1080,25 @@ function renderNotes(bookName, chNum, letters) {
       return '<p>' + esc(p) + '</p>';
     }).join('') + '</div>');
   }
-  (entry.notes || []).forEach(function(n, idx) {
-    if (n.heading) {
-      html.push('<div class="note-heading">' + esc(n.heading) + '</div>');
-      return;
-    }
-    html.push(noteBlockHTML(n, idx, byIdx[idx]));
-  });
+  whole.forEach(function(n) { html.push(noteBlockHTML(n)); });
   if (entry.outro && entry.outro.length) {
     html.push('<div class="notes-outro">' + entry.outro.map(function(p) {
       return '<p>' + esc(p) + '</p>';
     }).join('') + '</div>');
   }
-  notesInner.innerHTML = html.join('');
+  return html.join('');
+}
+function hasChapterNotes(found, whole) {
+  if (!found) return false;
+  var e = found.entry;
+  return !!((e.intro && e.intro.length) || (e.outro && e.outro.length) || whole.length);
 }
 
 /* ── Note letters and pop-ups ───────────────────────────────────────────
    As in the Kindle edition: each note gets a small letter (a, b, c ...,
    starting again each chapter, in verse order) after the last words of its
-   verse. Tapping the letter opens that note in a pop-up. The notes pane
-   keeps showing the whole chapter's notes, now with the same letters. */
+   verse. Tapping the letter opens that note in a pop-up. The chapter's
+   introduction and whole-passage notes open from the chapter heading. */
 function noteLetterName(i) {
   var s = '', n = i + 1, r;
   while (n) { r = (n - 1) % 26; s = String.fromCharCode(97 + r) + s; n = Math.floor((n - 1) / 26); }
@@ -1196,22 +1110,24 @@ function noteVerse(ref, entryCh) {
   if (!m) return null;
   return { ch: m[1] ? parseInt(m[1], 10) : entryCh, v: parseInt(m[2], 10) };
 }
-function chapterNoteLetters(found, chNum) {
+function chapterNoteLetters(found, chNum, whole) {
   if (!found) return [];
   var entryCh = parseInt(found.key, 10), list = [];
   (found.entry.notes || []).forEach(function(n, idx) {
     if (n.heading) return;
     var r = noteVerse(n.v, entryCh);
     if (r && r.ch === chNum) list.push({ idx: idx, v: r.v, note: n });
+    else if (!r && whole) whole.push(n);
   });
   list.sort(function(a, b) { return a.v - b.v || a.idx - b.idx; });
   list.forEach(function(x, i) { x.letter = noteLetterName(i); });
   return list;
 }
 
-var curNotes = null;   // { label, list } for the chapter on screen
+var curNotes = null;   // { label, list, html } for the chapter on screen
 function placeNoteLetters(label, list) {
-  curNotes = { label: label, list: list };
+  curNotes = curNotes || {};
+  curNotes.label = label; curNotes.list = list;
   var byV = {}, order = [];
   list.forEach(function(x) {
     var v = x.v;
@@ -1254,9 +1170,9 @@ function placeNoteLetters(label, list) {
 var notePop      = document.getElementById('note-pop');
 var notePopTitle = document.getElementById('note-pop-title');
 var notePopBody  = document.getElementById('note-pop-body');
-var notePopShow  = document.getElementById('note-pop-show');
 var notePopClose = document.getElementById('note-pop-close');
 var popAnchor = null, popItem = null;
+var chapterNotesBtn = document.getElementById('chapter-notes-btn');
 
 function findLetterItem(letter) {
   if (!curNotes) return null;
@@ -1269,13 +1185,20 @@ function markVerse(v, on) {
 function openNotePop(btn) {
   var item = findLetterItem(btn.dataset.letter);
   if (!item) return;
+  showPop(btn, item, curNotes.label + ':' + item.v + '  \u00b7  Note ' + item.letter, noteBlockHTML(item.note));
+}
+function openChapterPop() {
+  if (!curNotes || !curNotes.html) return;
+  showPop(chapterNotesBtn, null, curNotes.label + '  \u00b7  Chapter notes', curNotes.html);
+}
+function showPop(btn, item, title, html) {
   if (popAnchor === btn && notePop.classList.contains('open')) { closeNotePop(); return; }
   closeNotePop(true);
   popAnchor = btn; popItem = item;
   btn.classList.add('on'); btn.setAttribute('aria-expanded', 'true');
-  markVerse(item.v, true);
-  notePopTitle.textContent = curNotes.label + ':' + item.v + '  ·  Note ' + item.letter;
-  notePopBody.innerHTML = noteBlockHTML(item.note, 'pop', null);
+  if (item) markVerse(item.v, true);
+  notePopTitle.textContent = title;
+  notePopBody.innerHTML = html;
   notePopBody.scrollTop = 0;
   notePop.style.maxHeight = '';
   notePop.classList.add('open');
@@ -1336,29 +1259,10 @@ chapterBody.addEventListener('click', function(ev) {
   openNotePop(b);
 });
 notePopClose.addEventListener('click', function() { closeNotePop(); });
-notePopShow.addEventListener('click', function() {
-  var item = popItem;
-  closeNotePop(true);
-  if (!item) return;
-  if (NOTES_PREF.collapsed) { NOTES_PREF.collapsed = false; applyNotesPref(); saveNotesPref(); }
-  var block = document.getElementById('nb-' + item.idx);
-  if (!block) return;
-  setTimeout(function() {
-    var top = block.getBoundingClientRect().top - notesBody.getBoundingClientRect().top + notesBody.scrollTop;
-    notesBody.scrollTo({ top: Math.max(0, top - 8), behavior: 'smooth' });
-    block.classList.remove('found'); void block.offsetWidth; block.classList.add('found');
-  }, 60);
-});
-// In the pane, a note's letter goes back to its verse.
-notesInner.addEventListener('click', function(ev) {
-  var b = ev.target.closest('button.note-letter');
-  if (!b) return;
-  var item = findLetterItem(b.dataset.letter);
-  if (item) scrollToVerse(item.v);
-});
+chapterNotesBtn.addEventListener('click', function(ev) { ev.stopPropagation(); openChapterPop(); });
 document.addEventListener('pointerdown', function(ev) {
   if (!notePop.classList.contains('open')) return;
-  if (notePop.contains(ev.target) || ev.target.closest('button.nr')) return;
+  if (notePop.contains(ev.target) || ev.target.closest('button.nr, #chapter-notes-btn')) return;
   closeNotePop(true);
 });
 document.addEventListener('keydown', function(ev) {
@@ -1367,41 +1271,23 @@ document.addEventListener('keydown', function(ev) {
 reader.addEventListener('scroll', function() { if (popAnchor) positionNotePop(true); }, { passive: true });
 window.addEventListener('resize', function() { if (popAnchor) positionNotePop(true); });
 
-/* The notes pane stays docked at the bottom while you read. It shows the
-   current chapter's notes, hides itself for chapters without notes, and
-   remembers whether it was collapsed and how tall you dragged it. */
-var NOTES_PREF = { collapsed: false, h: null };
-try { NOTES_PREF = Object.assign(NOTES_PREF, JSON.parse(localStorage.getItem('fsb-notes-pane') || '{}')); } catch (e) {}
-function saveNotesPref() { try { localStorage.setItem('fsb-notes-pane', JSON.stringify(NOTES_PREF)); } catch (e) {} }
-function applyNotesPref() {
-  document.body.classList.toggle('notes-collapsed', !!NOTES_PREF.collapsed);
-  notesToggle.setAttribute('aria-expanded', NOTES_PREF.collapsed ? 'false' : 'true');
-  notesToggle.setAttribute('aria-label', NOTES_PREF.collapsed ? 'Expand notes' : 'Collapse notes');
-  if (NOTES_PREF.h) document.documentElement.style.setProperty('--notes-h', NOTES_PREF.h + 'vh');
-}
-
+/* Notes load in the background. Once they are in, the chapter on screen gets
+   its note letters, and the Chapter notes button when it has any. */
 var notesSeq = 0;
 async function setupNotes(bookName, chNum) {
   var seq = ++notesSeq;
-  notesWhere.textContent = bookName + ' ' + chNum;
-  notesBody.scrollTop = 0;
+  chapterNotesBtn.hidden = true;
   if (!notesData) {
-    notesInner.innerHTML = '<p style="opacity:.5;font-style:italic">Loading notes\u2026</p>';
-    document.body.classList.add('has-notes');
     try { await loadNotes(); }
-    catch (e) {
-      if (seq !== notesSeq) return;
-      notesInner.innerHTML = '<p style="color:var(--accent)">Could not load notes (' + esc(e.message) + '). Make sure fsb-notes.json is in the same directory.</p>';
-      return;
-    }
+    catch (e) { return; }   // the text reads fine without notes
     if (seq !== notesSeq) return;   // reader moved on while loading
   }
-  var found = findNotesEntry(bookName, chNum);
-  var letters = chapterNoteLetters(found, chNum);
-  document.body.classList.toggle('has-notes', !!found);
-  if (found) renderNotes(bookName, chNum, letters);
-  else notesInner.innerHTML = '';
+  var found = findNotesEntry(bookName, chNum), whole = [];
+  var letters = chapterNoteLetters(found, chNum, whole);
+  curNotes = { html: hasChapterNotes(found, whole) ? chapterNotesHTML(bookName, found, whole) : '' };
   placeNoteLetters(bookName + ' ' + chNum, letters);
+  chapterNotesBtn.hidden = !curNotes.html;
+  chapterNotesBtn.setAttribute('aria-label', 'Chapter notes for ' + bookName + ' ' + chNum);
 }
 
 /* ── Devotional ─────────────────────────────────────────────────────── */
@@ -1479,47 +1365,6 @@ devoToday.addEventListener('click', function() {
     renderDevo(idx >= 0 ? idx : 0);
   }
 });
-
-notesToggle.addEventListener('click', function(ev) {
-  ev.stopPropagation();
-  NOTES_PREF.collapsed = !NOTES_PREF.collapsed;
-  applyNotesPref(); saveNotesPref();
-});
-
-/* Drag the notes header up or down to resize the pane. A tap (no drag)
-   on the header toggles it, same as the chevron. */
-(function() {
-  var head = document.getElementById('notes-head');
-  var startY = 0, startH = 0, moved = false, dragging = false;
-  function vh() { return window.innerHeight / 100; }
-  head.addEventListener('pointerdown', function(ev) {
-    if (ev.target.closest('#notes-toggle')) return;
-    dragging = true; moved = false; startY = ev.clientY;
-    startH = notesSection.getBoundingClientRect().height;
-    head.setPointerCapture(ev.pointerId);
-  });
-  head.addEventListener('pointermove', function(ev) {
-    if (!dragging) return;
-    var dy = startY - ev.clientY;
-    if (!moved && Math.abs(dy) < 6) return;
-    moved = true;
-    document.body.classList.add('notes-dragging');
-    if (NOTES_PREF.collapsed) { NOTES_PREF.collapsed = false; applyNotesPref(); }
-    var h = Math.min(70, Math.max(18, (startH + dy) / vh()));
-    NOTES_PREF.h = Math.round(h * 10) / 10;
-    document.documentElement.style.setProperty('--notes-h', NOTES_PREF.h + 'vh');
-  });
-  function end() {
-    if (!dragging) return;
-    dragging = false;
-    document.body.classList.remove('notes-dragging');
-    if (!moved) { NOTES_PREF.collapsed = !NOTES_PREF.collapsed; applyNotesPref(); }
-    saveNotesPref();
-  }
-  head.addEventListener('pointerup', end);
-  head.addEventListener('pointercancel', end);
-})();
-applyNotesPref();
 
 /* ── Light / dark toggle ────────────────────────────────────────────── */
 (function() {
