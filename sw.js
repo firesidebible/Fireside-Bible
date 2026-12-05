@@ -2,7 +2,7 @@
  *
  * What it does
  *   - On first visit it saves the reader, the whole Bible, the notes, the
- *     devotional, the icons and the Inter font, so the app opens and reads
+ *     devotional and the Inter font, so the app opens and reads
  *     with no connection.
  *   - Every time the app opens (or comes back to the front) while online, it
  *     quietly asks GitHub Pages whether any of those files changed. Changed
@@ -28,20 +28,19 @@ const CORE = [
   './index.html',
   './fsb-content.json',
   './fsb-notes.json',
-  './fsb-devotional.json',
-  './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/maskable-192.png',
-  './icons/maskable-512.png',
-  './icons/apple-touch-icon-180.png',
-  './icons/favicon-32.png'
+  './fsb-devotional.json'
 ];
+// The app manifest and icons are left to the browser on purpose. iPhone
+// fetches the home-screen icon itself when you tap Add to Home Screen, and if
+// this worker answers that request it can fall back to a plain letter tile.
+const LEFT_ALONE = ['./manifest.webmanifest', './icons/'];
 const FONT_CSS = 'https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..800;1,14..32,400..700&display=swap';
 const README   = 'https://raw.githubusercontent.com/firesidebible/Fireside-Bible/main/README.md';
 
 const abs = (p) => new URL(p, self.registration.scope).href;
 const CORE_URLS = CORE.map(abs);
+const LEFT_ALONE_URLS = LEFT_ALONE.map(abs);
+const leftAlone = (u) => LEFT_ALONE_URLS.some((p) => u === p || (p.endsWith('/') && u.startsWith(p)));
 const INDEX = abs('./index.html');
 const READY = abs('./__fsb-update-ready');      // marker: the pending set is complete
 const CHECK_GAP = 10 * 60 * 1000;                // look for updates at most every 10 minutes
@@ -136,6 +135,11 @@ self.addEventListener('activate', (event) => {
     const keep = [LIVE, PENDING, EXTRA];
     const names = await caches.keys();
     await Promise.all(names.filter((n) => n.startsWith('fsb-') && !keep.includes(n)).map((n) => caches.delete(n)));
+    // Earlier versions saved the icons and manifest too; drop those copies.
+    for (const name of [LIVE, PENDING]) {
+      const c = await caches.open(name);
+      for (const req of await c.keys()) if (leftAlone(req.url)) await c.delete(req);
+    }
     await self.clients.claim();
   })());
 });
@@ -215,6 +219,7 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (leftAlone(url.origin + url.pathname)) return;   // straight to the network
 
   // Opening the app: serve the saved reader. If an update finished downloading
   // and no other window is using the old one, put it in place first.
