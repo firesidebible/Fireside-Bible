@@ -76,23 +76,28 @@
     --scrim:        rgba(0,0,0,.7);
   }
   html[data-theme="dark"] #devo-panel,
-  html[data-theme="dark"] #about-panel { background: #161616; border: 1px solid var(--rule); }
+  html[data-theme="dark"] #about-panel,
+  html[data-theme="dark"] #bm-panel { background: #161616; border: 1px solid var(--rule); }
   html, body, #reader, #sidebar, #topbar, #nav-bar {
     transition: background-color .25s, color .25s, border-color .25s;
   }
 
-  #theme-btn {
+  #theme-btn, #bm-btn {
     background: none; border: 1px solid var(--rule); color: var(--ink);
     width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
     display: flex; align-items: center; justify-content: center;
     cursor: pointer; padding: 0;
   }
-  #theme-btn svg { width: 16px; height: 16px; }
+  #theme-btn svg, #bm-btn svg { width: 16px; height: 16px; }
+  /* Bookmark button: an outline ribbon, filled red when this chapter is bookmarked */
+  #bm-btn svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+  #bm-btn.on { color: var(--accent); border-color: var(--accent); }
+  #bm-btn.on svg { fill: currentColor; }
   #theme-btn .sun { display: none; }
   html[data-theme="dark"] #theme-btn .sun { display: block; }
   html[data-theme="dark"] #theme-btn .moon { display: none; }
-  #theme-btn:active { background: var(--hover); border-color: var(--ink); }
-  @media (hover: hover) { #theme-btn:hover { border-color: var(--ink); } }
+  #theme-btn:active, #bm-btn:active { background: var(--hover); border-color: var(--ink); }
+  @media (hover: hover) { #theme-btn:hover, #bm-btn:hover { border-color: var(--ink); } }
 
   html { height: 100%; -webkit-text-size-adjust: 100%; }
   body {
@@ -170,14 +175,14 @@
   }
 
   /* ── Modals (shared look) ─────────────────────────────────────────── */
-  #devo-backdrop, #about-backdrop {
+  #devo-backdrop, #about-backdrop, #bm-backdrop {
     display: none; position: fixed; inset: 0;
     background: var(--scrim);
     z-index: 200; align-items: center; justify-content: center; padding: 16px;
   }
-  #devo-backdrop.open, #about-backdrop.open { display: flex; }
+  #devo-backdrop.open, #about-backdrop.open, #bm-backdrop.open { display: flex; }
 
-  #devo-panel, #about-panel {
+  #devo-panel, #about-panel, #bm-panel {
     background: var(--bg); border-radius: 14px;
     width: 100%; max-height: 85vh;
     display: flex; flex-direction: column;
@@ -185,23 +190,74 @@
   }
   #devo-panel  { max-width: 560px; }
   #about-panel { max-width: 640px; }
+  #bm-panel    { max-width: 460px; }
 
-  #devo-header, #about-header {
+  #devo-header, #about-header, #bm-header {
     display: flex; align-items: center; justify-content: space-between;
     padding: 10px 10px 10px 22px; border-bottom: 1px solid var(--rule); flex-shrink: 0;
   }
-  #devo-header h2, #about-header h2 {
+  #devo-header h2, #about-header h2, #bm-header h2 {
     font-size: .7rem; font-weight: 700;
     letter-spacing: .14em; color: var(--accent);
     text-transform: uppercase;
   }
-  #devo-close, #about-close {
+  #devo-close, #about-close, #bm-close {
     background: none; border: none; font-size: 1.1rem;
     color: var(--ink); cursor: pointer; line-height: 1;
     min-width: 44px; min-height: 44px; border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
   }
-  #devo-close:active, #about-close:active { background: var(--hover); }
+  #devo-close:active, #about-close:active, #bm-close:active { background: var(--hover); }
+
+  /* ── Bookmarks ────────────────────────────────────────────────────── */
+  #bm-body {
+    overflow-y: auto; -webkit-overflow-scrolling: touch;
+    padding: 20px 22px 22px; flex: 1;
+  }
+  #bm-add {
+    width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--ink); border: 1px solid var(--ink); color: var(--on-ink);
+    font-size: .85rem; font-weight: 600; border-radius: 999px;
+    min-height: 46px; padding: 0 18px; cursor: pointer;
+    transition: background .2s, border-color .2s;
+  }
+  #bm-add svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; flex-shrink: 0; }
+  #bm-add:active { background: var(--accent); border-color: var(--accent); }
+  @media (hover: hover) { #bm-add:not(:disabled):hover { background: var(--accent); border-color: var(--accent); } }
+  #bm-add:disabled { background: none; color: var(--sidebar-dim); border-color: var(--rule); cursor: default; }
+  #bm-add:disabled svg { fill: currentColor; }
+  .bm-label {
+    font-size: .66rem; font-weight: 700; letter-spacing: .16em;
+    text-transform: uppercase; color: var(--accent); margin: 26px 0 6px;
+  }
+  #bm-list { list-style: none; }
+  #bm-list li { display: flex; align-items: center; border-bottom: 1px solid var(--rule); }
+  #bm-list li:last-child { border-bottom: none; }
+  .bm-go {
+    flex: 1; min-width: 0; text-align: left; background: none; border: none;
+    color: var(--ink); cursor: pointer; padding: 11px 6px 11px 0; min-height: 52px;
+    display: flex; flex-direction: column; gap: 2px; border-radius: 6px;
+  }
+  .bm-go strong { font-size: 1rem; font-weight: 700; letter-spacing: -.01em; }
+  .bm-go span { font-size: .74rem; color: var(--sidebar-dim); font-variant-numeric: tabular-nums; }
+  .bm-go.here strong::after {
+    content: 'Reading now'; margin-left: 8px; vertical-align: 2px;
+    font-size: .58rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+  }
+  .bm-go:active { background: var(--hover); }
+  @media (hover: hover) { .bm-go:hover strong { color: var(--accent); } }
+  .bm-del {
+    background: none; border: none; color: var(--sidebar-dim); cursor: pointer;
+    width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+    font-size: .95rem; line-height: 1; display: flex; align-items: center; justify-content: center;
+  }
+  .bm-del:active { background: var(--hover); color: var(--accent); }
+  @media (hover: hover) { .bm-del:hover { color: var(--accent); } }
+  .bm-empty { font-size: .92rem; line-height: 1.6; color: var(--ink-soft); padding: 6px 0 2px; }
+  .bm-foot {
+    font-size: .74rem; line-height: 1.5; color: var(--sidebar-dim);
+    margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--rule);
+  }
 
   /* ── Devotional ───────────────────────────────────────────────────── */
   #devo-body {
@@ -286,7 +342,9 @@
     font-size: .72rem; font-weight: 500;
     color: var(--sidebar-dim); text-align: center; line-height: 1.3;
     min-width: 0; overflow: hidden;
+    display: flex; align-items: center; justify-content: center; gap: 8px;
   }
+  #nav-label { min-width: 0; overflow: hidden; }
   #nav-center strong {
     display: block; color: var(--ink); font-weight: 700; font-size: .85rem;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
@@ -700,7 +758,7 @@
   <button class="nav-btn" id="btn-prev" disabled>
     <span class="arrow">&#8592;</span> Previous
   </button>
-  <div id="nav-center"><span id="nav-label">&#8212;</span></div>
+  <div id="nav-center"><span id="nav-label">&#8212;</span><button id="bm-btn" aria-label="Bookmarks" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg></button></div>
   <button class="nav-btn" id="btn-next" disabled>
     Next <span class="arrow">&#8594;</span>
   </button>
@@ -717,6 +775,21 @@
       <button class="devo-nav-btn" id="devo-prev">&#8592; Prev</button>
       <button class="devo-nav-btn" id="devo-today">Today</button>
       <button class="devo-nav-btn" id="devo-next">Next &#8594;</button>
+    </div>
+  </div>
+</div>
+
+<div id="bm-backdrop">
+  <div id="bm-panel" role="dialog" aria-modal="true" aria-labelledby="bm-title">
+    <div id="bm-header">
+      <h2 id="bm-title">Bookmarks</h2>
+      <button id="bm-close" aria-label="Close bookmarks">&#10005;</button>
+    </div>
+    <div id="bm-body">
+      <button id="bm-add" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg><span id="bm-add-text">Bookmark this spot</span></button>
+      <div class="bm-label">Saved</div>
+      <ul id="bm-list"></ul>
+      <p class="bm-foot">The reader also reopens where you last stopped. Bookmarks are kept in this browser on this device, so clearing the browser&rsquo;s data erases them.</p>
     </div>
   </div>
 </div>
@@ -856,6 +929,7 @@ async function init() {
     buildIndex();
     buildSidebar();
     loadNotes(); // fetch notes in the background; don't block the reader
+    resumeLastSpot();
   } catch (e) {
     splash.innerHTML = '<h2>Could not load content</h2><p>Make sure fsb-content.json is in the same directory.</p><p style="font-size:.8rem;opacity:.4;margin-top:8px">' + e.message + '</p>';
   }
@@ -965,6 +1039,7 @@ function navigateTo(ti, bi, ci) {
   updateNavButtons();
   setupNotes(book.name, chapter.number);
   reader.scrollTo({ top: 0, behavior: 'instant' });
+  bmAfterNavigate();
 }
 
 /* ── Verse picker ───────────────────────────────────────────────────── */
@@ -1501,6 +1576,204 @@ aboutBtn.addEventListener('click', openAbout);
 aboutClose.addEventListener('click', closeAbout);
 aboutBackdrop.addEventListener('click', function(e) { if (e.target === aboutBackdrop) closeAbout(); });
 document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeAbout(); });
+
+/* ── Bookmarks and picking up where you left off ────────────────────── */
+// Both live in this browser's own storage (no account), so each device keeps
+// its own, and clearing the browser's data erases them. A spot is saved by
+// book name, chapter number and verse, so it survives changes to the text.
+var LAST_KEY = 'fsb-last', BM_KEY = 'fsb-bookmarks';
+var bmBtn      = document.getElementById('bm-btn');
+var bmBackdrop = document.getElementById('bm-backdrop');
+var bmClose    = document.getElementById('bm-close');
+var bmAdd      = document.getElementById('bm-add');
+var bmAddText  = document.getElementById('bm-add-text');
+var bmList     = document.getElementById('bm-list');
+var bmFoot     = bmBackdrop.querySelector('.bm-foot');
+var bmCanStore = (function() {
+  try { localStorage.setItem('fsb-test', '1'); localStorage.removeItem('fsb-test'); return true; }
+  catch (e) { return false; }
+})();
+
+function storeGet(key, fallback) {
+  try { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+  catch (e) { return fallback; }
+}
+function storeSet(key, val) {
+  try { localStorage.setItem(key, JSON.stringify(val)); return true; } catch (e) { return false; }
+}
+function loadBookmarks() {
+  var list = storeGet(BM_KEY, []);
+  return Array.isArray(list) ? list.filter(function(x) { return x && x.b && x.c; }) : [];
+}
+
+// Where the reader is now: the chapter on screen and the verse at the top of it
+// (no verse while the chapter heading is still in view).
+function currentSpot() {
+  if (currentFlat < 0) return null;
+  var x = flatIndex[currentFlat];
+  var t = bible.testaments[x.ti], b = t.books[x.bi], c = b.chapters[x.ci];
+  var limit = reader.getBoundingClientRect().top + 60, v = null;
+  var marks = chapterBody.querySelectorAll('[id^="v-"]');
+  for (var i = 0; i < marks.length; i++) {
+    if (marks[i].getBoundingClientRect().top <= limit) v = Number(marks[i].id.slice(2)) || marks[i].id.slice(2);
+    else break;
+  }
+  return { t: t.name, b: b.name, c: c.number, v: v };
+}
+function spotLabel(s) { return s.b + ' ' + s.c + (s.v ? ':' + s.v : ''); }
+function sameSpot(a, b) { return a.b === b.b && String(a.c) === String(b.c) && String(a.v || '') === String(b.v || ''); }
+function findSpot(s) {
+  for (var i = 0; i < flatIndex.length; i++) {
+    var x = flatIndex[i], t = bible.testaments[x.ti], b = t.books[x.bi], c = b.chapters[x.ci];
+    if (b.name === s.b && String(c.number) === String(s.c) && (!s.t || t.name === s.t)) return x;
+  }
+  return null;
+}
+
+// Last spot read: saved on every chapter change and as the reader scrolls.
+var lastTimer = null;
+function saveLastSpot() {
+  clearTimeout(lastTimer); lastTimer = null;
+  var s = currentSpot();
+  if (s) storeSet(LAST_KEY, s);
+}
+reader.addEventListener('scroll', function() {
+  if (currentFlat < 0) return;
+  clearTimeout(lastTimer);
+  lastTimer = setTimeout(saveLastSpot, 400);
+}, { passive: true });
+document.addEventListener('visibilitychange', function() { if (document.visibilityState === 'hidden' && lastTimer) saveLastSpot(); });
+window.addEventListener('pagehide', function() { if (lastTimer) saveLastSpot(); });
+
+function bmAfterNavigate() {
+  saveLastSpot();
+  updateBmBtn();
+}
+
+// Put a verse at the top of the screen. Used when reopening, and repeated
+// while fonts and note letters settle, until the reader touches the page.
+var pinV = null;
+function pinVerse() {
+  var mark = pinV && document.getElementById('v-' + pinV);
+  if (!mark) return;
+  var top = mark.getBoundingClientRect().top - reader.getBoundingClientRect().top + reader.scrollTop;
+  reader.scrollTo({ top: Math.max(0, top - 32), behavior: 'instant' });
+}
+function unpin() { pinV = null; }
+['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function(ev) {
+  window.addEventListener(ev, unpin, { passive: true, capture: true });
+});
+
+function resumeLastSpot() {
+  var s = storeGet(LAST_KEY, null);
+  var x = s && s.b ? findSpot(s) : null;
+  if (!x) return;
+  navigateTo(x.ti, x.bi, x.ci);
+  if (!s.v) return;
+  pinV = s.v;
+  pinVerse();
+  requestAnimationFrame(pinVerse);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function() { pinVerse(); });
+  if (notesPromise) notesPromise.then(function() { setTimeout(pinVerse, 0); }, function() {});
+  setTimeout(unpin, 4000);
+}
+
+function updateBmBtn() {
+  var s = currentFlat >= 0 ? currentSpot() : null;
+  var on = !!s && loadBookmarks().some(function(m) { return m.b === s.b && String(m.c) === String(s.c); });
+  bmBtn.classList.toggle('on', on);
+  bmBtn.setAttribute('aria-label', on ? 'Bookmarks (this chapter is bookmarked)' : 'Bookmarks');
+}
+
+function bmDate(ms) {
+  if (!ms) return '';
+  var d = new Date(ms), now = new Date();
+  var opts = { month: 'short', day: 'numeric' };
+  if (d.getFullYear() !== now.getFullYear()) opts.year = 'numeric';
+  try { return 'Saved ' + d.toLocaleDateString(undefined, opts); } catch (e) { return ''; }
+}
+
+function renderBookmarks() {
+  var here = currentSpot(), list = loadBookmarks();
+  if (!bmCanStore) {
+    bmAdd.disabled = true;
+    bmAddText.textContent = 'Bookmarks can’t be saved here';
+  } else if (!here) {
+    bmAdd.disabled = true;
+    bmAddText.textContent = 'Open a chapter to bookmark it';
+  } else if (list.some(function(m) { return sameSpot(m, here); })) {
+    bmAdd.disabled = true;
+    bmAddText.textContent = spotLabel(here) + ' is bookmarked';
+  } else {
+    bmAdd.disabled = false;
+    bmAddText.textContent = 'Bookmark ' + spotLabel(here);
+  }
+  bmList.innerHTML = '';
+  if (!list.length) {
+    var li = document.createElement('li');
+    li.innerHTML = '<p class="bm-empty">No bookmarks yet. Open a chapter, scroll to the verse you want at the top of the screen, and tap the button above.</p>';
+    bmList.appendChild(li);
+  }
+  list.forEach(function(m, i) {
+    var li = document.createElement('li');
+    var go = document.createElement('button');
+    go.type = 'button'; go.className = 'bm-go';
+    if (here && m.b === here.b && String(m.c) === String(here.c)) go.classList.add('here');
+    go.innerHTML = '<strong>' + esc(spotLabel(m)) + '</strong><span>' + esc(bmDate(m.at)) + '</span>';
+    go.addEventListener('click', function() { goToBookmark(m); });
+    var del = document.createElement('button');
+    del.type = 'button'; del.className = 'bm-del';
+    del.setAttribute('aria-label', 'Remove bookmark ' + spotLabel(m));
+    del.innerHTML = '&#10005;';
+    del.addEventListener('click', function() {
+      var cur = loadBookmarks();
+      cur = cur.filter(function(o) { return !(sameSpot(o, m) && o.at === m.at); });
+      storeSet(BM_KEY, cur);
+      renderBookmarks(); updateBmBtn();
+    });
+    li.appendChild(go); li.appendChild(del);
+    bmList.appendChild(li);
+  });
+  if (!bmCanStore) {
+    bmFoot.textContent = 'This browser isn’t letting the reader save anything, which private browsing can do. Bookmarks need a regular browser window.';
+  }
+}
+
+function goToBookmark(m) {
+  var x = findSpot(m);
+  closeBookmarks();
+  if (!x) return;
+  unpin();
+  navigateTo(x.ti, x.bi, x.ci);
+  if (m.v) scrollToVerse(m.v);
+  closeNav();
+}
+
+function openBookmarks() {
+  closeNotePop(true);
+  renderBookmarks();
+  bmBackdrop.classList.add('open');
+  try { (bmAdd.disabled ? bmClose : bmAdd).focus({ preventScroll: true }); } catch (e) {}
+}
+function closeBookmarks() {
+  if (!bmBackdrop.classList.contains('open')) return;
+  bmBackdrop.classList.remove('open');
+  try { bmBtn.focus({ preventScroll: true }); } catch (e) {}
+}
+
+bmAdd.addEventListener('click', function() {
+  var s = currentSpot();
+  if (!s) return;
+  var list = loadBookmarks().filter(function(m) { return !sameSpot(m, s); });
+  s.at = Date.now();
+  list.unshift(s);
+  storeSet(BM_KEY, list);
+  renderBookmarks(); updateBmBtn();
+});
+bmBtn.addEventListener('click', openBookmarks);
+bmClose.addEventListener('click', closeBookmarks);
+bmBackdrop.addEventListener('click', function(e) { if (e.target === bmBackdrop) closeBookmarks(); });
+document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeBookmarks(); });
 
 /* ── Go ─────────────────────────────────────────────────────────────── */
 init();
