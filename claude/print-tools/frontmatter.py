@@ -5,7 +5,8 @@
 # The contents page reads each book's first page from the hidden "BK<n>" title marks in the body.
 # Wording that only Pop can supply is set in FM below; bracketed text there is a placeholder.
 import sys, re, json, subprocess, io, html
-from pypdf import PdfReader, PdfWriter
+from pypdf import PdfReader, PdfWriter, Transformation
+from pypdf.generic import ContentStream
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import inch
 from reportlab.pdfbase import pdfmetrics
@@ -25,7 +26,11 @@ addMapping('G', 0, 0, 'G'); addMapping('G', 1, 0, 'GB'); addMapping('G', 0, 1, '
 
 GOLD, BROWN, DARK, BODYC = '9B7B52', '5C3A1E', '2C1A0E', '1A1A1A'
 W, H = 7 * inch, 10 * inch
-MI, MO, MT, MB = 0.875 * inch, 0.5 * inch, 0.75 * inch, 0.75 * inch
+# KDP wants an inside margin of at least 0.875" for 701-828 pages. The body is laid out at 0.875" inside, 0.5" outside,
+# and justified lines can poke about 0.01" into that, which KDP rejected (Dec 5). So every page is moved 0.1" toward
+# the outside edge: 0.975" inside, 0.4" outside (KDP minimum 0.25"). The text block keeps its width, so nothing reflows.
+GUTTER_EXTRA = 0.1 * inch
+MI, MO, MT, MB = 0.875 * inch + GUTTER_EXTRA, 0.5 * inch - GUTTER_EXTRA, 0.75 * inch, 0.75 * inch
 TW = W - MI - MO
 rgb = lambda c: tuple(int(c[k:k + 2], 16) / 255 for k in (0, 2, 4))
 
@@ -53,8 +58,8 @@ ABBREV = [
     ('YHWH', 'the divine name'),
     ('v., vv.', 'verse, verses'),
 ]
-NOTES_HOWTO = ('The notes stand at the foot of the page. A small letter in the text (a, b, c, starting again on each page) '
-               'points to its note, which opens with the chapter and verse.')
+NOTES_HOWTO = ('The notes stand at the foot of the page. Each note opens with the chapter and verse it belongs to; '
+               'there are no marks in the text itself, so the page reads clean.')
 
 # ---- book start pages from the body ----------------------------------------------------------
 books = json.load(open(BL))
@@ -184,12 +189,37 @@ if FM['abbrev']:
 if pageno[0] % 2 == 1: endpage(False)  # page 1 of the Bible must fall on a right-hand page
 cv.save(); buf.seek(0)
 
+STRIPPED = [0, 0]
+def strip(w, pg):
+    fonts = pg['/Resources']['/Font']
+    cs = ContentStream(pg.get_contents(), w)
+    font = size = None; rgb = None; keep = []
+    for args, op in cs.operations:
+        if op == b'Tf': font, size = str(fonts[args[0]].get_object()['/BaseFont']), float(args[1])
+        elif op == b'rg': rgb = tuple(round(float(v), 2) for v in args)
+        elif op in (b'Tj', b'TJ', b"'", b'"'):
+            if size is not None and size < 4 and 'Italic' in font: STRIPPED[0] += 1; continue
+            if rgb == (1.0, 1.0, 1.0): STRIPPED[1] += 1; continue
+        keep.append((args, op))
+    cs.operations = keep
+    pg.replace_contents(cs)
+
 # ---- join ------------------------------------------------------------------------------------
 wtr = PdfWriter()
 for pg in PdfReader(buf).pages: wtr.add_page(pg)
 nfm = len(wtr.pages)
 body = PdfReader(BODY)
 for pg in body.pages: wtr.add_page(pg)
+for i in range(nfm, len(wtr.pages)):
+    pg = wtr.pages[i]
+    # strip the note links LibreOffice adds: KDP removes them as non-printing markup and asks for a review
+    for k in ('/Annots', '/Tabs'):
+        if k in pg: del pg[k]
+    # drop the tiny italic note letters (in the text and at the head of each note; Pop, Dec 5: the note's own verse
+    # reference is enough) and the hidden white marks the build uses for running heads (KDP flags text that blends in)
+    strip(wtr, pg)
+    # odd physical page = right-hand page: gutter on the left, so move right; even = left-hand page, move left
+    pg.add_transformation(Transformation().translate(tx=GUTTER_EXTRA if (i + 1) % 2 == 1 else -GUTTER_EXTRA, ty=0))
 try:
     from pypdf.constants import PageLabelStyle
     wtr.set_page_label(0, nfm - 1, style=PageLabelStyle.LOWERCASE_ROMAN)
@@ -198,4 +228,20 @@ except Exception as e:
     print('page labels skipped:', e)
 wtr.add_metadata({'/Title': f'The Fireside Bible, {FM["volume"]}'})
 wtr.write(OUT)
+# check every page against KDP's margins (inside 0.875", others 0.25") and that no annotations are left
+x = subprocess.run(['pdftotext', '-bbox', OUT, '-'], capture_output=True, text=True).stdout
+worst = [9e9] * 4; bad = []
+for n, pm in enumerate(re.finditer(r'<page width="([\d.]+)" height="([\d.]+)">(.*?)</page>', x, re.S), 1):
+    PW, PH = float(pm.group(1)), float(pm.group(2))
+    bx = [tuple(map(float, b)) for b in re.findall(r'xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)"', pm.group(3))]
+    if not bx: continue
+    l, r = min(b[0] for b in bx), PW - max(b[2] for b in bx); t, b_ = min(b[1] for b in bx), PH - max(b[3] for b in bx)
+    ins, outs = (l, r) if n % 2 == 1 else (r, l)
+    for k, v in enumerate((ins, outs, t, b_)): worst[k] = min(worst[k], v)
+    if ins < 0.875 * 72 or min(outs, t, b_) < 0.25 * 72: bad.append(n)
+print(f'removed {STRIPPED[0]} note letters and {STRIPPED[1]} hidden marks')
+nann = sum(1 for pg in PdfReader(OUT).pages if '/Annots' in pg)
+print('smallest margins (in): inside %.3f, outside %.3f, top %.3f, bottom %.3f; pages under KDP minimum: %s; pages with annotations: %d'
+      % (*(v / 72 for v in worst), bad[:20] or 'none', nann))
+assert not bad and not nann
 print(f'Vol. {VOL}: front matter {nfm} pages + body {len(body.pages)} = {len(wtr.pages)} pages ({828 - len(wtr.pages)} under 828)')
