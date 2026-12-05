@@ -17,6 +17,13 @@
   })();
 </script>
 <title>Fireside Bible</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Fireside Bible" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..800;1,14..32,400..700&display=swap" rel="stylesheet" />
@@ -707,6 +714,24 @@
     #topbar { gap: 6px; }
     .nav-btn { padding: 0 14px; }
   }
+  /* ── "Update ready" banner (installed app) ────────────────────────── */
+  #update-bar {
+    position: fixed; left: 50%; transform: translateX(-50%);
+    bottom: calc(var(--footer-h) + env(safe-area-inset-bottom) + 12px);
+    display: none; align-items: center; gap: 10px;
+    padding: 6px 6px 6px 16px; border-radius: 999px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); box-shadow: 0 6px 24px rgba(0,0,0,.12);
+    font-size: .82rem; font-weight: 600; white-space: nowrap; z-index: 150;
+  }
+  #update-bar.show { display: flex; }
+  #update-bar button {
+    border: 0; cursor: pointer; font-size: .8rem; font-weight: 700;
+    border-radius: 999px; height: 32px; -webkit-tap-highlight-color: transparent;
+  }
+  #update-reload { background: var(--accent); color: #fff; padding: 0 14px; }
+  #update-dismiss { background: none; color: var(--sidebar-dim); width: 32px; font-size: .9rem; }
+  html[data-theme="dark"] #update-bar { background: #161616; box-shadow: 0 6px 24px rgba(0,0,0,.6); }
 </style>
 </head>
 <body class="nav-closed">
@@ -763,6 +788,12 @@
     Next <span class="arrow">&#8594;</span>
   </button>
 </footer>
+
+<div id="update-bar" role="status" aria-live="polite">
+  <span>Update ready</span>
+  <button id="update-reload" type="button">Reload</button>
+  <button id="update-dismiss" type="button" aria-label="Not now">&#10005;</button>
+</div>
 
 <div id="devo-backdrop">
   <div id="devo-panel">
@@ -1774,6 +1805,68 @@ bmBtn.addEventListener('click', openBookmarks);
 bmClose.addEventListener('click', closeBookmarks);
 bmBackdrop.addEventListener('click', function(e) { if (e.target === bmBackdrop) closeBookmarks(); });
 document.addEventListener('keydown', function(e) { if (e.key === 'Escape') closeBookmarks(); });
+
+/* ── Installable app: offline copy and quiet updates ────────────────── */
+(function() {
+  if (!('serviceWorker' in navigator)) return;
+  var bar = document.getElementById('update-bar');
+  var reloading = false, applying = false;
+  function showBar() { if (!reloading) bar.classList.add('show'); }
+  function ask(type) {
+    var c = navigator.serviceWorker.controller;
+    if (c) c.postMessage({ type: type });
+  }
+  function reloadNow() { if (!reloading) { reloading = true; location.reload(); } }
+  // Put the downloaded update in place, then switch to a newer worker if one is waiting.
+  function finish() {
+    navigator.serviceWorker.getRegistration().then(function(reg) {
+      if (reg && reg.waiting) reg.waiting.postMessage({ type: 'fsb-skip-waiting' });
+      else reloadNow();
+    }, reloadNow);
+  }
+  navigator.serviceWorker.addEventListener('message', function(e) {
+    var t = e.data && e.data.type;
+    if (t === 'fsb-update-ready') showBar();
+    if (t === 'fsb-applied' && applying) finish();
+  });
+  navigator.serviceWorker.addEventListener('controllerchange', function() {
+    if (applying) reloadNow();
+  });
+  document.getElementById('update-dismiss').addEventListener('click', function() {
+    bar.classList.remove('show');
+  });
+  document.getElementById('update-reload').addEventListener('click', function() {
+    applying = true;
+    bar.classList.remove('show');
+    if (navigator.serviceWorker.controller) ask('fsb-apply'); else finish();
+    // If nothing answers, reload anyway.
+    setTimeout(reloadNow, 5000);
+  });
+  window.addEventListener('load', function() {
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(function(reg) {
+      function watch(w) {
+        if (!w) return;
+        w.addEventListener('statechange', function() {
+          if (w.state === 'installed' && navigator.serviceWorker.controller) showBar();
+        });
+      }
+      if (reg.waiting && navigator.serviceWorker.controller) showBar();
+      watch(reg.installing);
+      reg.addEventListener('updatefound', function() { watch(reg.installing); });
+      ask('fsb-status');
+      ask('fsb-check');
+      document.addEventListener('visibilitychange', function() {
+        if (document.visibilityState !== 'visible') return;
+        reg.update().catch(function() {});
+        ask('fsb-check');
+      });
+    }).catch(function() {});
+    // In the installed app, ask the phone to keep the saved Bible.
+    if (navigator.storage && navigator.storage.persist && matchMedia('(display-mode: standalone)').matches) {
+      navigator.storage.persist().catch(function() {});
+    }
+  });
+})();
 
 /* ── Go ─────────────────────────────────────────────────────────────── */
 init();
