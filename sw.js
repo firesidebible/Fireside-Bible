@@ -2,7 +2,7 @@
  *
  * What it does
  *   - On first visit it saves the reader, the whole Bible, the notes, the
- *     devotional and the Inter font, so the app opens and reads
+ *     devotional, the chronological reading order and the Inter font, so the app opens and reads
  *     with no connection.
  *   - Every time the app opens (or comes back to the front) while online, it
  *     quietly asks GitHub Pages whether any of those files changed. Changed
@@ -28,7 +28,8 @@ const CORE = [
   './index.html',
   './fsb-content.json',
   './fsb-notes.json',
-  './fsb-devotional.json'
+  './fsb-devotional.json',
+  './fsb-chrono.json'
 ];
 // The app manifest and icons are left to the browser on purpose. iPhone
 // fetches the home-screen icon itself when you tap Add to Home Screen, and if

@@ -377,6 +377,34 @@
   #sidebar-inner::-webkit-scrollbar { width: 4px; }
   #sidebar-inner::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 2px; }
 
+  /* Book order or chronological order: a two-way switch above the list */
+  #order-switch {
+    display: flex; gap: 0; margin: 12px 18px 4px 22px; padding: 3px;
+    border: 1px solid var(--rule); border-radius: 10px; flex-shrink: 0;
+  }
+  #order-switch button {
+    flex: 1; background: none; border: 0; border-radius: 7px;
+    color: var(--sidebar-text); font: inherit; font-size: .8rem; font-weight: 600;
+    padding: 8px 6px; cursor: pointer; transition: background .15s, color .15s;
+  }
+  #order-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  #order-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #order-switch button:disabled { opacity: .5; cursor: default; }
+
+  /* Chronological order: each part opens to its passages, one to a row */
+  .psg-list { display: none; padding: 2px 18px 12px 22px; }
+  .psg-list.open { display: block; }
+  .psg-btn {
+    display: block; width: 100%; text-align: left;
+    background: none; border: 0; border-radius: 8px;
+    color: var(--ink); font: inherit; font-size: .88rem; font-weight: 500;
+    padding: 9px 10px; min-height: 38px; cursor: pointer;
+    font-variant-numeric: tabular-nums; transition: background .15s;
+  }
+  .psg-btn:active { background: var(--hover); }
+  @media (hover: hover) { .psg-btn:hover { background: var(--hover); } }
+  .psg-btn.active { background: var(--accent); color: #fff; font-weight: 700; }
+
   .testament-group { margin-bottom: 8px; }
   .testament-label {
     font-size: .66rem; font-weight: 700;
@@ -753,6 +781,10 @@
 <div id="overlay"></div>
 
 <nav id="sidebar" aria-label="Bible navigation">
+  <div id="order-switch" role="group" aria-label="Reading order">
+    <button type="button" data-order="canon" aria-pressed="true">Book order</button>
+    <button type="button" data-order="chrono" aria-pressed="false">Chronological</button>
+  </div>
   <div id="sidebar-inner"></div>
 </nav>
 
@@ -839,6 +871,8 @@
 const DATA_URL   = './fsb-content.json';
 const NOTES_URL  = './fsb-notes.json';
 const DEVO_URL   = './fsb-devotional.json';
+const CHRONO_URL = './fsb-chrono.json';
+const ORDER_KEY  = 'fsb-order';   // 'canon' (book order) or 'chrono'
 const README_URL = 'https://raw.githubusercontent.com/firesidebible/Fireside-Bible/main/README.md';
 
 /* ── Paragraph rendering ────────────────────────────────────────────── */
@@ -870,7 +904,7 @@ function versify(text, segs, state) {
   });
   return out.join('');
 }
-function renderParagraphs(paras, verses) {
+function renderParagraphs(paras, verses, opts) {
   var byP = {};
   (verses || []).forEach(function(m) { (byP[m[0]] = byP[m[0]] || []).push([m[1], m[2]]); });
   var items = [];
@@ -903,7 +937,9 @@ function renderParagraphs(paras, verses) {
     i = j;
   }
   var out = [], leadDone = false, hasVerses = !!(verses && verses.length);
-  var state = { v: null, first: true };
+  // The first verse's number is left off, since the chapter heading says where
+  // it starts; a page that starts partway into a chapter shows it.
+  var state = { v: null, first: !(opts && opts.showFirst) };
   items.forEach(function(it) {
     if (it.head) {
       state.v = null;   // a section never continues the verse before it (Greek additions, prologues)
@@ -923,6 +959,7 @@ function renderParagraphs(paras, verses) {
 
 /* ── State ──────────────────────────────────────────────────────────── */
 let bible = null, flatIndex = [], currentFlat = -1, readmeLoaded = false;
+let chrono = null, chronoPromise = null, bookLoc = {}, orderMode = 'canon';
 let notesData = null, notesPromise = null;
 let devoData = null, devoPromise = null, devoKeys = [], devoIndex = -1;
 
@@ -957,8 +994,15 @@ async function init() {
     const res = await fetch(DATA_URL);
     if (!res.ok) throw new Error('HTTP ' + res.status);
     bible = await res.json();
+    bible.testaments.forEach(function(t, ti) {
+      t.books.forEach(function(b, bi) { bookLoc[b.name] = { ti: ti, bi: bi }; });
+    });
+    if (storeGet(ORDER_KEY, 'canon') === 'chrono') {
+      try { await loadChrono(); orderMode = 'chrono'; } catch (e) { orderMode = 'canon'; }
+    }
     buildIndex();
     buildSidebar();
+    showOrderSwitch();
     loadNotes(); // fetch notes in the background; don't block the reader
     resumeLastSpot();
   } catch (e) {
@@ -966,8 +1010,117 @@ async function init() {
   }
 }
 
+/* ── Chronological order ────────────────────────────────────────────────
+   fsb-chrono.json lists the reading order as parts, each a run of passages
+   ({ book, from: [chapter, verse], to: [chapter, verse] }). Every passage
+   starts at a section heading and ends where a section ends, so a page is
+   one chapter of a passage, or the part of a chapter the passage covers. */
+function loadChrono() {
+  if (!chronoPromise) {
+    chronoPromise = fetch(CHRONO_URL)
+      .then(function(res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function(data) { chrono = data; return data; })
+      .catch(function(e) { chronoPromise = null; throw e; });
+  }
+  return chronoPromise;
+}
+function verseSpan(ch) {
+  var lo = Infinity, hi = -Infinity;
+  (ch.verses || []).forEach(function(m) { if (m[2] < lo) lo = m[2]; if (m[2] > hi) hi = m[2]; });
+  return lo === Infinity ? null : [lo, hi];
+}
+function passageLabel(ps) {
+  var loc = bookLoc[ps.book], book = bible.testaments[loc.ti].books[loc.bi];
+  var chs = book.chapters, f = ps.from, t = ps.to;
+  var chOf = function(n) { for (var i = 0; i < chs.length; i++) if (chs[i].number === n) return chs[i]; return null; };
+  var fs = verseSpan(chOf(f[0]) || {}) || [f[1], f[1]], ts = verseSpan(chOf(t[0]) || {}) || [t[1], t[1]];
+  var wholeFrom = f[1] <= fs[0], wholeTo = t[1] >= ts[1];
+  var name = book.name;
+  if (f[0] === chs[0].number && t[0] === chs[chs.length - 1].number && wholeFrom && wholeTo) return name;
+  if (name === 'Psalms' && f[0] === t[0]) name = 'Psalm';
+  if (f[0] === t[0]) return name + ' ' + f[0] + (wholeFrom && wholeTo ? '' : ':' + f[1] + '\u2013' + t[1]);
+  if (wholeFrom && wholeTo) return name + ' ' + f[0] + '\u2013' + t[0];
+  return name + ' ' + f[0] + ':' + f[1] + '\u2013' + t[0] + ':' + t[1];
+}
+function buildChronoIndex() {
+  chrono.parts.forEach(function(part, pi) {
+    part.passages.forEach(function(ps, qi) {
+      var loc = bookLoc[ps.book];
+      if (!loc) return;
+      var book = bible.testaments[loc.ti].books[loc.bi];
+      book.chapters.forEach(function(ch, ci) {
+        var n = ch.number;
+        if (n < ps.from[0] || n > ps.to[0]) return;
+        var span = verseSpan(ch) || [1, 1];
+        var a = n === ps.from[0] ? ps.from[1] : span[0];
+        var b = n === ps.to[0] ? ps.to[1] : span[1];
+        var partial = a > span[0] || b < span[1];
+        flatIndex.push({ ti: loc.ti, bi: loc.bi, ci: ci, pi: pi, qi: qi,
+                         vFrom: a, vTo: b, partial: partial, startsMid: a > span[0],
+                         label: (book.name === 'Psalms' ? 'Psalm' : book.name) + ' ' + n +
+                                (partial ? ':' + a + '\u2013' + b : '') });
+      });
+    });
+  });
+}
+// The paragraphs and verse markers of one chapter from verse a to verse b,
+// with the section heading in front and none trailing after.
+function isHeadPara(ch, i) {
+  var k = ch.kinds && ch.kinds[i];
+  if (k) return k === 'heading' || k === 'label';
+  var p = String(ch.paragraphs[i] || '').trim();
+  return p.length < 130 && !/[.,;!?”"]$/.test(p) && SECTION_RE.test(p);
+}
+function sliceChapter(ch, a, b) {
+  var vs = ch.verses || [], paras = ch.paragraphs || [];
+  var before = function(m, n) { return m[0] < n[0] || (m[0] === n[0] && m[1] < n[1]); };
+  var start = null;
+  vs.forEach(function(m) { if (m[2] >= a && m[2] <= b && (!start || before(m, start))) start = m; });
+  if (!start) return ch;
+  var stop = null;   // the first marker after the start that falls outside a..b
+  vs.forEach(function(m) {
+    if ((m[2] < a || m[2] > b) && before(start, m) && (!stop || before(m, stop))) stop = m;
+  });
+  // Paragraphs with no verse in them that sit between the section heading and
+  // its first verse (a heading, a speaker label, a short note such as the one
+  // before Mark's longer ending) belong to the section that follows them.
+  var marked = {};
+  vs.forEach(function(m) { marked[m[0]] = 1; });
+  var sectionTop = function(p) {   // the heading that opens the section at paragraph p, or p
+    for (var h = p - 1; h >= 0 && !marked[h]; h--) {
+      if (isHeadPara(ch, h)) { while (h > 0 && !marked[h - 1] && isHeadPara(ch, h - 1)) h--; return h; }
+    }
+    return p;
+  };
+  var ps = start[0], cutHead = start[1] > 0;
+  if (!cutHead) ps = sectionTop(ps);
+  var pe, cutTail = !!(stop && stop[1] > 0);
+  if (!stop) pe = paras.length - 1;
+  else if (cutTail) pe = stop[0];
+  else pe = Math.max(ps, sectionTop(stop[0]) - 1);
+  var out = { number: ch.number, paragraphs: [], kinds: [], verses: [] };
+  for (var i = ps; i <= pe; i++) {
+    var t = String(paras[i]), from = (cutHead && i === start[0]) ? start[1] : 0;
+    if (cutTail && i === stop[0]) t = t.slice(0, stop[1]);
+    out.paragraphs.push(t.slice(from));
+    if (ch.kinds) out.kinds.push(ch.kinds[i]);
+  }
+  vs.forEach(function(m) {
+    if (m[0] < ps || m[0] > pe) return;
+    if (cutHead && m[0] === start[0] && m[1] < start[1]) return;
+    if (cutTail && m[0] === stop[0] && m[1] >= stop[1]) return;
+    var off = (cutHead && m[0] === start[0]) ? m[1] - start[1] : m[1];
+    out.verses.push([m[0] - ps, off, m[2]]);
+  });
+  return out;
+}
+
 function buildIndex() {
   flatIndex = [];
+  if (orderMode === 'chrono' && chrono) { buildChronoIndex(); return; }
   bible.testaments.forEach(function(t, ti) {
     t.books.forEach(function(b, bi) {
       b.chapters.forEach(function(c, ci) {
@@ -977,8 +1130,61 @@ function buildIndex() {
   });
 }
 
+function buildChronoSidebar() {
+  var group = null, lastTi = -1;
+  chrono.parts.forEach(function(part, pi) {
+    var first = null;
+    for (var k = 0; k < part.passages.length && !first; k++) first = bookLoc[part.passages[k].book];
+    if (!first) return;
+    if (first.ti !== lastTi) {
+      lastTi = first.ti;
+      group = document.createElement('div');
+      group.className = 'testament-group';
+      var lbl = document.createElement('div');
+      lbl.className = 'testament-label';
+      lbl.textContent = bible.testaments[first.ti].name;
+      group.appendChild(lbl);
+      sidebarInner.appendChild(group);
+    }
+    var row = document.createElement('div');
+    row.className = 'book-row';
+    row.dataset.pi = pi;
+    row.innerHTML = '<span>' + esc(part.title) + '</span><span class="book-chevron">&#9658;</span>';
+    var list = document.createElement('div');
+    list.className = 'psg-list';
+    list.id = 'pl-' + pi;
+    part.passages.forEach(function(ps, qi) {
+      if (!bookLoc[ps.book]) return;
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'psg-btn';
+      btn.textContent = passageLabel(ps);
+      btn.dataset.pi = pi; btn.dataset.qi = qi;
+      btn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var i = flatIndex.findIndex(function(x) { return x.pi === pi && x.qi === qi; });
+        if (i >= 0) { navigateFlat(i); closeNav(); }
+      });
+      list.appendChild(btn);
+    });
+    row.addEventListener('click', function() {
+      var isOpen = list.classList.contains('open');
+      document.querySelectorAll('.psg-list.open').forEach(function(el) {
+        el.classList.remove('open');
+        if (el.previousElementSibling) el.previousElementSibling.classList.remove('open');
+      });
+      list.classList.toggle('open', !isOpen);
+      row.classList.toggle('open', !isOpen);
+      if (!isOpen) setTimeout(function() { row.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 50);
+    });
+    group.appendChild(row);
+    group.appendChild(list);
+  });
+}
+
 function buildSidebar() {
   sidebarInner.innerHTML = '';
+  if (orderMode === 'chrono' && chrono) { buildChronoSidebar(); return; }
   bible.testaments.forEach(function(testament, ti) {
     var group = document.createElement('div');
     group.className = 'testament-group';
@@ -1044,11 +1250,20 @@ function buildSidebar() {
 
 /* ── Navigation ─────────────────────────────────────────────────────── */
 function navigateTo(ti, bi, ci) {
+  var i = flatIndex.findIndex(function(x) { return x.ti === ti && x.bi === bi && x.ci === ci; });
+  if (i >= 0) navigateFlat(i);
+}
+function navigateFlat(i) {
+  var x = flatIndex[i];
+  if (!x) return;
+  var ti = x.ti, bi = x.bi, ci = x.ci;
   var testament = bible.testaments[ti];
   var book      = testament.books[bi];
   var chapter   = book.chapters[ci];
+  var chronoPage = orderMode === 'chrono' && x.pi !== undefined;
+  var src = chronoPage && x.partial ? sliceChapter(chapter, x.vFrom, x.vTo) : chapter;
 
-  currentFlat = flatIndex.findIndex(function(x) { return x.ti === ti && x.bi === bi && x.ci === ci; });
+  currentFlat = i;
 
   splash.style.display = 'none';
   chapterView.style.display = 'block';
@@ -1056,19 +1271,25 @@ function navigateTo(ti, bi, ci) {
   void chapterView.offsetWidth;
   chapterView.classList.add('fadein');
 
-  document.getElementById('chapter-where').textContent = testament.name + '  \u00b7  ' + book.name;
+  document.getElementById('chapter-where').textContent =
+    (chronoPage ? chrono.parts[x.pi].title : testament.name) + '  \u00b7  ' + book.name;
   chapterTitle.textContent   = chapter.title ? chapter.number + '. ' + chapter.title : 'Chapter ' + chapter.number;
+  // In chronological order the books take turns, so every page's title names
+  // its book: "Job 1", "Psalm 59", "1 Kings 2:1–12".
+  if (chronoPage) chapterTitle.textContent = (book.name === 'Psalms' ? 'Psalm' : book.name) + ' ' + chapter.number +
+    (x.partial ? ':' + x.vFrom + '\u2013' + x.vTo : '');
   closeNotePop(true); curNotes = null;
-  chapterBody.innerHTML      = renderParagraphs(chapter.paragraphs || [], chapter.verses);
+  chapterBody.innerHTML      = renderParagraphs(src.paragraphs || [], src.verses,
+                                                { showFirst: chronoPage && x.startsMid });
 
-  var label = book.name + ' ' + chapter.number;
+  var label = chronoPage ? x.label : book.name + ' ' + chapter.number;
   chapterRef.textContent  = label;
   navLabel.innerHTML      = '<strong>' + label + '</strong>';
 
-  updateSidebarActive(ti, bi, ci);
+  updateSidebarActive();
   renderVerseGrid(ti, bi, ci);
   updateNavButtons();
-  setupNotes(book.name, chapter.number);
+  setupNotes(book.name, chapter.number, chronoPage && x.partial ? [x.vFrom, x.vTo] : null);
   reader.scrollTo({ top: 0, behavior: 'instant' });
   bmAfterNavigate();
 }
@@ -1380,7 +1601,7 @@ window.addEventListener('resize', function() { if (popAnchor) positionNotePop(tr
 /* Notes load in the background. Once they are in, the chapter on screen gets
    its note letters, and the Chapter notes button when it has any. */
 var notesSeq = 0;
-async function setupNotes(bookName, chNum) {
+async function setupNotes(bookName, chNum, range) {
   var seq = ++notesSeq;
   chapterNotesBtn.hidden = true;
   if (!notesData) {
@@ -1390,6 +1611,12 @@ async function setupNotes(bookName, chNum) {
   }
   var found = findNotesEntry(bookName, chNum), whole = [];
   var letters = chapterNoteLetters(found, chNum, whole);
+  if (range) {
+    // a page with part of the chapter carries only its own verses' notes,
+    // lettered from a again
+    letters = letters.filter(function(n) { return n.v >= range[0] && n.v <= range[1]; });
+    letters.forEach(function(n, i) { n.letter = noteLetterName(i); });
+  }
   curNotes = { html: hasChapterNotes(found, whole) ? chapterNotesHTML(bookName, found, whole) : '' };
   placeNoteLetters(bookName + ' ' + chNum, letters);
   chapterNotesBtn.hidden = !curNotes.html;
@@ -1497,7 +1724,27 @@ devoToday.addEventListener('click', function() {
   }
 })();
 
-function updateSidebarActive(ti, bi, ci) {
+function updateSidebarActive() {
+  var x = flatIndex[currentFlat];
+  if (!x) return;
+  var ti = x.ti, bi = x.bi, ci = x.ci;
+  if (x.pi !== undefined) {
+    document.querySelectorAll('.book-row.active, .psg-btn.active').forEach(function(el) { el.classList.remove('active'); });
+    var row = document.querySelector('.book-row[data-pi="' + x.pi + '"]');
+    if (row) row.classList.add('active');
+    var pb = document.querySelector('.psg-btn[data-pi="' + x.pi + '"][data-qi="' + x.qi + '"]');
+    if (pb) pb.classList.add('active');
+    var pl = document.getElementById('pl-' + x.pi);
+    if (pl && !pl.classList.contains('open')) {
+      document.querySelectorAll('.psg-list.open').forEach(function(el) {
+        el.classList.remove('open');
+        if (el.previousElementSibling) el.previousElementSibling.classList.remove('open');
+      });
+      pl.classList.add('open');
+      if (row) row.classList.add('open');
+    }
+    return;
+  }
   document.querySelectorAll('.book-row.active').forEach(function(el) { el.classList.remove('active'); });
   document.querySelectorAll('.ch-btn.active').forEach(function(el) { el.classList.remove('active'); });
   document.querySelectorAll('.book-row[data-ti="' + ti + '"][data-bi="' + bi + '"]').forEach(function(r) { r.classList.add('active'); });
@@ -1518,10 +1765,10 @@ function updateNavButtons() {
 }
 
 btnPrev.addEventListener('click', function() {
-  if (currentFlat > 0) { var x = flatIndex[currentFlat - 1]; navigateTo(x.ti, x.bi, x.ci); }
+  if (currentFlat > 0) navigateFlat(currentFlat - 1);
 });
 btnNext.addEventListener('click', function() {
-  if (currentFlat < flatIndex.length - 1) { var x = flatIndex[currentFlat + 1]; navigateTo(x.ti, x.bi, x.ci); }
+  if (currentFlat < flatIndex.length - 1) navigateFlat(currentFlat + 1);
 });
 
 document.addEventListener('keydown', function(e) {
@@ -1649,16 +1896,23 @@ function currentSpot() {
     if (marks[i].getBoundingClientRect().top <= limit) v = Number(marks[i].id.slice(2)) || marks[i].id.slice(2);
     else break;
   }
+  if (v === null && x.startsMid) v = x.vFrom;   // part of a chapter: say which part
   return { t: t.name, b: b.name, c: c.number, v: v };
 }
 function spotLabel(s) { return s.b + ' ' + s.c + (s.v ? ':' + s.v : ''); }
 function sameSpot(a, b) { return a.b === b.b && String(a.c) === String(b.c) && String(a.v || '') === String(b.v || ''); }
+// The page that holds a spot, as an index into flatIndex (-1 if none). In
+// chronological order a chapter can be split over pages; the verse decides.
 function findSpot(s) {
+  var hit = -1, v = Number(s.v) || 0;
   for (var i = 0; i < flatIndex.length; i++) {
     var x = flatIndex[i], t = bible.testaments[x.ti], b = t.books[x.bi], c = b.chapters[x.ci];
-    if (b.name === s.b && String(c.number) === String(s.c) && (!s.t || t.name === s.t)) return x;
+    if (b.name === s.b && String(c.number) === String(s.c) && (!s.t || t.name === s.t)) {
+      if (!x.partial || !v || (v >= x.vFrom && v <= x.vTo)) return i;
+      if (hit < 0) hit = i;
+    }
   }
-  return null;
+  return hit;
 }
 
 // Last spot read: saved on every chapter change and as the reader scrolls.
@@ -1697,9 +1951,9 @@ function unpin() { pinV = null; }
 
 function resumeLastSpot() {
   var s = storeGet(LAST_KEY, null);
-  var x = s && s.b ? findSpot(s) : null;
-  if (!x) return;
-  navigateTo(x.ti, x.bi, x.ci);
+  var i = s && s.b ? findSpot(s) : -1;
+  if (i < 0) return;
+  navigateFlat(i);
   if (!s.v) return;
   pinV = s.v;
   pinVerse();
@@ -1771,14 +2025,58 @@ function renderBookmarks() {
 }
 
 function goToBookmark(m) {
-  var x = findSpot(m);
+  var i = findSpot(m);
   closeBookmarks();
-  if (!x) return;
+  if (i < 0) return;
   unpin();
-  navigateTo(x.ti, x.bi, x.ci);
+  navigateFlat(i);
   if (m.v) scrollToVerse(m.v);
   closeNav();
 }
+
+/* ── Reading order switch ───────────────────────────────────────────── */
+// Book order or chronological order, remembered on this device. Switching
+// keeps the reader on the verse they were reading.
+var orderSwitch = document.getElementById('order-switch');
+function showOrderSwitch() {
+  orderSwitch.querySelectorAll('button').forEach(function(b) {
+    b.setAttribute('aria-pressed', String(b.dataset.order === orderMode));
+  });
+}
+async function setOrder(mode) {
+  if (mode === orderMode || !bible) return;
+  var here = currentFlat >= 0 ? currentSpot() : null;
+  if (mode === 'chrono' && !chrono) {
+    var btn = orderSwitch.querySelector('[data-order="chrono"]');
+    btn.disabled = true;
+    try { await loadChrono(); }
+    catch (e) { btn.disabled = false; return; }   // offline before it was saved: stay as we are
+    btn.disabled = false;
+  }
+  orderMode = mode;
+  storeSet(ORDER_KEY, mode);
+  showOrderSwitch();
+  buildIndex();
+  buildSidebar();
+  currentFlat = -1;
+  if (here) {
+    var i = findSpot(here);
+    if (i >= 0) {
+      navigateFlat(i);
+      if (here.v) {
+        pinV = here.v; pinVerse(); requestAnimationFrame(pinVerse);
+        setTimeout(unpin, 1500);
+      }
+    }
+  }
+  var act = sidebarInner.querySelector('.psg-btn.active, .ch-btn.active');
+  if (act) setTimeout(function() { act.scrollIntoView({ block: 'center' }); }, 60);
+  else sidebarInner.scrollTop = 0;
+}
+orderSwitch.addEventListener('click', function(e) {
+  var b = e.target.closest('button[data-order]');
+  if (b) setOrder(b.dataset.order);
+});
 
 function openBookmarks() {
   closeNotePop(true);
