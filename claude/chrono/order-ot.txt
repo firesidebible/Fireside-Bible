@@ -1,0 +1,273 @@
+# Fireside Bible, chronological edition: Old Testament reading order
+# Our own arrangement on the general plan of a chronological Bible (no outside narration).
+# One passage per line: Book ch, Book ch-ch, or Book ch:v-ch:v. "## " starts a new part.
+# Text after " | " on a passage line is a reason kept for the record; it is not printed.
+
+## The Beginning
+Genesis 1-11
+Job 1-42 | set in the age of the patriarchs (wealth in flocks, Job offers sacrifice himself)
+## The Patriarchs
+Genesis 12-50
+## Out of Egypt
+Exodus 1-40
+Leviticus 1-27
+Numbers 1-14
+Psalms 90 | "a prayer of Moses"; set after the forty-year sentence of Numbers 14
+Numbers 15-36
+Deuteronomy 1-34
+## Into the Land
+Joshua 1-24
+Judges 1-21
+Ruth 1-4 | "in the days when the judges judged"
+## The First Kings
+1 Samuel 1-18
+1 Samuel 19
+Psalms 59 | "when Saul sends men, and they watch the house"
+1 Samuel 20-21
+Psalms 56 | "when the Philistines seize him in Gath"
+Psalms 34 | "when he changes his behavior before Abimelech"
+1 Samuel 22
+Psalms 142 | "when he is in the cave"
+Psalms 52 | "when Doeg the Edomite comes and tells Saul"
+1 Samuel 23
+Psalms 54 | "when the Ziphites come and say to Saul"
+1 Samuel 24
+Psalms 57 | "when he runs from Saul into the cave"
+1 Samuel 25-30
+1 Chronicles 1-9 | the Chronicler's genealogies, read where his history begins
+1 Samuel 31
+1 Chronicles 10
+## David’s Kingdom
+2 Samuel 1-5
+1 Chronicles 11-12
+1 Chronicles 13-14
+2 Samuel 6
+1 Chronicles 15-16
+Psalms 96 | sung in 1 Chronicles 16
+Psalms 105 | sung in 1 Chronicles 16
+Psalms 106 | its close is sung in 1 Chronicles 16
+2 Samuel 7
+1 Chronicles 17
+Psalms 1-2 | Psalm 2 on the king YHWH sets on Zion (Acts 4:25 calls it David's)
+Psalms 4-6
+Psalms 8-17
+Psalms 19-29
+Psalms 31
+Psalms 33
+Psalms 35-41
+Psalms 53
+Psalms 55
+Psalms 58
+Psalms 61-62
+Psalms 64-65
+Psalms 68-70
+2 Samuel 8
+1 Chronicles 18
+Psalms 60 | "when he fights Aram-naharaim and Aram-zobah"
+2 Samuel 9
+2 Samuel 10
+1 Chronicles 19
+2 Samuel 11-12
+Psalms 51 | "when Nathan the prophet comes to him"
+Psalms 32 | David's song of forgiveness, read with Psalm 51
+1 Chronicles 20
+2 Samuel 13-15
+Psalms 3 | "when he runs from Absalom his son"
+Psalms 63 | "when he is in the wilderness of Judah"
+2 Samuel 16
+Psalms 7 | "concerning the words of Cush, a Benjaminite"
+2 Samuel 17-22
+Psalms 18 | the same song as 2 Samuel 22
+2 Samuel 23-24
+1 Chronicles 21
+Psalms 30 | "a song for the dedication of the house"
+1 Chronicles 22-25
+Psalms 42-45 | the temple singers David appoints in 1 Chronicles 25
+Psalms 47
+Psalms 49-50
+Psalms 66-67
+Psalms 73
+Psalms 75
+Psalms 77-78
+Psalms 81-82
+Psalms 84
+Psalms 87-88
+Psalms 91-95
+Psalms 97-100
+Psalms 104
+1 Chronicles 26-27
+1 Kings 1
+1 Chronicles 28
+1 Chronicles 29:1-20
+Psalms 71 | a prayer from old age
+Psalms 86
+Psalms 101
+Psalms 103
+Psalms 108-110
+Psalms 138-141
+Psalms 143-145
+1 Kings 2:1-12
+1 Chronicles 29:21-30
+## Solomon
+1 Kings 2:13-46
+1 Kings 3
+2 Chronicles 1
+Psalms 72 | "of Solomon"
+1 Kings 4
+Proverbs 1-31
+Song of Songs 1-8
+1 Kings 5
+2 Chronicles 2
+1 Kings 6
+2 Chronicles 3
+1 Kings 7
+2 Chronicles 4
+1 Kings 8
+2 Chronicles 5-7
+Psalms 120-134 | the songs of ascents, for pilgrims going up to the temple
+1 Kings 9
+2 Chronicles 8
+1 Kings 10
+2 Chronicles 9:1-28
+1 Kings 11:1-40
+Ecclesiastes 1-12 | the Teacher looks back on a life of wealth and wisdom
+1 Kings 11:41-43
+2 Chronicles 9:29-31
+## The Kingdom Divided
+1 Kings 12
+2 Chronicles 10-11
+1 Kings 13-14
+2 Chronicles 12
+1 Kings 15:1-8
+2 Chronicles 13
+1 Kings 15:9-24
+2 Chronicles 14-16
+1 Kings 15:25-34
+1 Kings 16-21
+2 Chronicles 17
+1 Kings 22
+2 Chronicles 18-20
+Psalms 83 | the nations band together against Judah, as in 2 Chronicles 20
+2 Kings 1-8
+2 Chronicles 21
+2 Kings 9-10
+2 Chronicles 22
+2 Kings 11
+2 Chronicles 23
+2 Kings 12
+2 Chronicles 24
+Joel 1-3 | read here in the early, traditional dating
+2 Kings 13-14
+2 Chronicles 25
+Jonah 1-4 | Jonah son of Amittai serves under Jeroboam II (2 Kings 14:25)
+Amos 1-9 | "in the days of Jeroboam son of Joash"
+Hosea 1-14 | from Jeroboam II to Hezekiah
+2 Kings 15
+2 Chronicles 26-27
+Isaiah 1-6 | Isaiah 6 comes "in the year King Uzziah dies"
+2 Kings 16
+2 Chronicles 28
+Isaiah 7-12 | Isaiah meets King Ahaz
+Micah 1-7 | in the days of Jotham, Ahaz and Hezekiah; he foretells Samaria's fall
+2 Kings 17
+Psalms 80 | a plea for Ephraim and Manasseh, read at the fall of Samaria
+## Hezekiah to Josiah
+2 Kings 18:1-12
+2 Chronicles 29-31
+Isaiah 13-35
+2 Kings 18:13-37
+2 Kings 19
+2 Chronicles 32:1-23
+Isaiah 36-37
+Psalms 46 | God is in the city; the bow is broken
+Psalms 48 | the kings come against Zion and flee
+Psalms 76 | God breaks the arrows at Salem
+2 Kings 20
+2 Chronicles 32:24-33
+Isaiah 38-39
+Isaiah 40-66
+2 Kings 21
+2 Chronicles 33
+Nahum 1-3 | Nineveh's fall foretold, after Thebes has fallen (Nahum 3:8)
+2 Kings 22:1-23:27
+2 Chronicles 34-35
+Zephaniah 1-3 | "in the days of Josiah"
+Jeremiah 1-6 | Jeremiah's call in Josiah's thirteenth year
+Jeremiah 11-12
+## The Last Kings of Judah
+2 Kings 23:28-37
+2 Kings 24:1-7
+Jeremiah 26 | "at the beginning of the reign of Jehoiakim"
+Jeremiah 7-10 | the temple sermon of Jeremiah 26, given in full
+Jeremiah 14-20
+Jeremiah 22-23
+Jeremiah 25 | "in the fourth year of Jehoiakim"
+Jeremiah 35 | "in the days of Jehoiakim"
+Jeremiah 36 | "in the fourth year of Jehoiakim"
+Jeremiah 45 | "in the fourth year of Jehoiakim"
+Jeremiah 46:1-49:33
+Habakkuk 1-3 | the Babylonians are on the rise
+Daniel 1 | "in the third year of the reign of Jehoiakim"
+Daniel 13 | Susanna, while Daniel is still young
+2 Kings 24:8-17
+Jeremiah 13 | "say to the king and the queen mother"
+2 Kings 24:18-20
+2 Chronicles 36:1-14 | the Chronicler tells the last four kings in one passage
+Jeremiah 24 | after Jeconiah is taken away
+Jeremiah 27-29 | the yoke, Hananiah, and the letter to the exiles
+Jeremiah 49:34-39 | "at the beginning of the reign of Zedekiah"
+Jeremiah 50-51 | sent to Babylon in Zedekiah's fourth year (51:59)
+Ezekiel 1-23 | the visions from the fifth to the seventh year of exile
+Ezekiel 24 | the day the siege begins
+Jeremiah 21
+Jeremiah 34
+Jeremiah 37
+Jeremiah 30-33 | the book of comfort, with the field bought "in the tenth year of Zedekiah"
+Jeremiah 38
+## Jerusalem Falls
+2 Kings 25:1-21
+Jeremiah 39
+Jeremiah 52
+2 Chronicles 36:15-21
+Lamentations 1-5
+Psalms 74 | the enemy burns the sanctuary
+Psalms 79 | "they have laid Jerusalem in ruins"
+Psalms 89 | the crown of David cast to the ground
+Obadiah 1 | Edom gloats on the day of Jerusalem's ruin
+2 Kings 25:22-26
+Jeremiah 40-44
+Ezekiel 33 | the news reaches Ezekiel: "The city has fallen"
+Ezekiel 25-32
+Ezekiel 34-39
+## In Exile
+Psalms 137 | "by the rivers of Babylon"
+Psalms 102 | a prayer for Zion while it lies in dust
+Ezekiel 40-48 | "in the twenty-fifth year of our exile"
+2 Kings 25:27-30
+Daniel 2-4
+Daniel 7-8 | in the first and third years of Belshazzar
+Daniel 5
+Daniel 9 | "in the first year of Darius"
+Daniel 6
+## The Return
+2 Chronicles 36:22-23
+Ezra 1-2
+Psalms 107 | "gathered from the lands"
+Psalms 85 | "you restore the fortunes of Jacob"
+Ezra 3
+Psalms 135-136 | "his steadfast love endures forever," sung at the temple's foundation
+Daniel 10-12 | "in the third year of Cyrus"
+Daniel 14 | Bel and the dragon, in the reign of Cyrus
+Ezra 4
+Haggai 1-2
+Zechariah 1-14
+Ezra 5-6
+Psalms 111-118 | the Hallel, sung at Passover, read with Ezra 6
+Esther 1-10 | in the days of Xerxes, between the temple and Ezra's journey
+Ezra 7-10
+Nehemiah 1-8
+Psalms 119 | the great psalm on the Torah, read with Ezra's reading of it
+Nehemiah 9-12
+Psalms 146-150 | the closing praises, read with the dedication of the wall
+Nehemiah 13
+Malachi 1-4 | the last prophet, in Nehemiah's day

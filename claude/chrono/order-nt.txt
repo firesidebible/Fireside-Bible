@@ -1,0 +1,278 @@
+# Fireside Bible, chronological edition: New Testament reading order
+# The four Gospels are woven into one account in the order of events, with every verse kept:
+# where two or more Gospels tell the same event, their accounts are read back to back.
+# Each Gospel passage is a whole section of the Fireside text (it starts and ends at a heading).
+
+## The Word Made Flesh
+John 1:1-18
+Luke 1
+Matthew 1
+Luke 2:1-38
+Matthew 2
+Luke 2:39-52
+## The Voice in the Wilderness
+Mark 1:1-8
+Matthew 3:1-12
+Luke 3:1-18
+Mark 1:9-11
+Matthew 3:13-17
+Luke 3:21-38
+Mark 1:12-13
+Matthew 4:1-11
+Luke 4:1-13
+John 1:19-51
+John 2-3
+John 4:1-42
+## Jesus in Galilee
+Luke 3:19-20 | Luke tells of John's arrest early; read here, where it happens
+Mark 1:14-15
+Matthew 4:12-17
+Luke 4:14-15
+John 4:43-54
+Luke 4:16-30
+Mark 1:16-20
+Matthew 4:18-22
+Luke 5:1-11
+Mark 1:21-28
+Luke 4:31-37
+Mark 1:29-39
+Matthew 8:14-17
+Luke 4:38-44
+Matthew 4:23-25
+Mark 1:40-45
+Matthew 8:1-4
+Luke 5:12-16
+Mark 2:1-12
+Matthew 9:1-8
+Luke 5:17-26
+Mark 2:13-17
+Matthew 9:9-13
+Luke 5:27-32
+Mark 2:18-22
+Matthew 9:14-17
+Luke 5:33-39
+John 5
+Mark 2:23-28
+Matthew 12:1-8
+Luke 6:1-5
+Mark 3:1-6
+Matthew 12:9-14
+Luke 6:6-11
+Mark 3:7-12
+Matthew 12:15-21
+Mark 3:13-19
+Luke 6:12-16
+Matthew 5-7
+Luke 6:17-49
+Matthew 8:5-13
+Luke 7:1-10
+Luke 7:11-17
+Matthew 11:1-19
+Luke 7:18-35
+Matthew 11:20-30
+Luke 7:36-50
+Luke 8:1-3
+Mark 3:20-30
+Matthew 12:22-45
+Mark 3:31-35
+Matthew 12:46-50
+Luke 8:19-21
+Mark 4:1-34
+Matthew 13:1-52
+Luke 8:4-18
+Mark 4:35-41
+Matthew 8:18-27
+Luke 8:22-25
+Mark 5:1-20
+Matthew 8:28-34
+Luke 8:26-39
+Mark 5:21-43
+Matthew 9:18-26
+Luke 8:40-56
+Matthew 9:27-34
+Mark 6:1-6
+Matthew 13:53-58
+Matthew 9:35-38
+Matthew 10
+Mark 6:7-13
+Luke 9:1-6
+Mark 6:14-29
+Matthew 14:1-12
+Luke 9:7-9
+Mark 6:30-44
+Matthew 14:13-21
+Luke 9:10-17
+John 6:1-15
+Mark 6:45-56
+Matthew 14:22-36
+John 6:16-71
+Mark 7:1-23
+Matthew 15:1-20
+Mark 7:24-30
+Matthew 15:21-28
+Mark 7:31-37
+Mark 8:1-10
+Matthew 15:29-39
+Mark 8:11-21
+Matthew 16:1-12
+Mark 8:22-26
+Mark 8:27-38
+Matthew 16:13-28
+Luke 9:18-27
+Mark 9:1-13
+Matthew 17:1-13
+Luke 9:28-36
+Mark 9:14-29
+Matthew 17:14-21
+Luke 9:37-45
+Mark 9:30-32
+Matthew 17:22-27
+Mark 9:33-50
+Matthew 18
+Luke 9:46-50
+John 7:1-10:21 | the Feast of Booths in Jerusalem
+## The Road to Jerusalem
+Luke 9:51-13:21
+John 10:22-42 | the Feast of Dedication, in winter
+Luke 13:22-17:10
+John 11 | Lazarus raised; Jesus withdraws to Ephraim
+Luke 17:11-18:14
+Mark 10:1-12
+Matthew 19:1-12
+Mark 10:13-16
+Matthew 19:13-15
+Luke 18:15-17
+Mark 10:17-31
+Matthew 19:16-30
+Luke 18:18-30
+Matthew 20:1-16
+Mark 10:32-45
+Matthew 20:17-28
+Luke 18:31-34
+Mark 10:46-52
+Matthew 20:29-34
+Luke 18:35-43
+Luke 19:1-27
+John 12:1-11 | "six days before the Passover"
+## The Last Week
+Mark 11:1-11
+Matthew 21:1-11
+Luke 19:28-44
+John 12:12-19
+Mark 11:12-19
+Matthew 21:12-17
+Luke 19:45-48
+Mark 11:20-26
+Matthew 21:18-22
+John 12:20-50
+Mark 11:27-33
+Matthew 21:23-32
+Luke 20:1-8
+Mark 12:1-12
+Matthew 21:33-22:14
+Luke 20:9-19
+Mark 12:13-17
+Matthew 22:15-22
+Luke 20:20-26
+Mark 12:18-27
+Matthew 22:23-33
+Luke 20:27-40
+Mark 12:28-34
+Matthew 22:34-40
+Mark 12:35-37
+Matthew 22:41-46
+Luke 20:41-44
+Mark 12:38-40
+Luke 20:45-47
+Matthew 23
+Mark 12:41-44
+Luke 21:1-4
+Mark 13
+Matthew 24-25
+Luke 21:5-38
+Mark 14:1-11
+Matthew 26:1-16
+Luke 22:1-6
+Mark 14:12-16
+Luke 22:7-13
+Matthew 26:17-30
+Mark 14:17-25
+Luke 22:14-30
+John 13
+Luke 22:31-38
+John 14-17
+Mark 14:26-42
+Matthew 26:31-46
+Luke 22:39-46
+Mark 14:43-52
+Matthew 26:47-56
+Luke 22:47-53
+John 18:1-11
+John 18:12-24
+Mark 14:53-72
+Matthew 26:57-75
+Luke 22:54-71
+John 18:25-27
+Mark 15:1-15
+Matthew 27:1-26
+Luke 23:1-25
+John 18:28-19:16
+Mark 15:16-20
+Matthew 27:27-31
+Mark 15:21-41
+Matthew 27:32-56
+Luke 23:26-49
+John 19:17-37
+Mark 15:42-47
+Matthew 27:57-66
+Luke 23:50-56
+John 19:38-42
+## He Is Risen
+Mark 16:1-8
+Matthew 28:1-15
+Luke 24:1-12
+John 20:1-18
+Luke 24:13-49
+John 20:19-31
+John 21
+Matthew 28:16-20
+Mark 16:9-20 | the longer ending, which closes with the ascension
+Luke 24:50-53
+
+## The Church Begins
+Acts 1-12
+James 1-5 | an early letter to the scattered believers, before the council of Acts 15
+## Paul’s Journeys
+Acts 13-14
+Galatians 1-6 | to the churches of the first journey, before the council
+Acts 15:1-35
+Acts 15:36-41
+Acts 16-17
+Acts 18:1-17
+1 Thessalonians 1-5 | written from Corinth, after Timothy arrives (Acts 18:5)
+2 Thessalonians 1-3 | written from Corinth soon after
+Acts 18:18-28
+Acts 19:1-22
+1 Corinthians 1-16 | written from Ephesus (1 Corinthians 16:8)
+Acts 19:23-41
+2 Corinthians 1-13 | written from Macedonia on the way to Corinth
+Romans 1-16 | written from Corinth before the trip to Jerusalem (Romans 15:25)
+Acts 20-28
+## Letters from Prison
+Ephesians 1-6 | written in chains (Ephesians 6:20)
+Colossians 1-4 | sent with Tychicus and Onesimus (Colossians 4:7-9)
+Philemon 1 | sent with Onesimus
+Philippians 1-4 | "those of Caesar's household" (Philippians 4:22)
+## The Last Letters
+1 Timothy 1-6
+Titus 1-3
+1 Peter 1-5 | "from Babylon," that is, Rome (1 Peter 5:13)
+Hebrews 1-13
+2 Timothy 1-4 | Paul's last letter: "the time of my departure has come"
+2 Peter 1-3 | Peter's last letter: "the putting off of my body will come soon"
+Jude 1
+1 John 1-5
+2 John 1
+3 John 1
+## The Revelation
+Revelation 1-22
